@@ -32,6 +32,8 @@ body { color: #292131; background: #bce8ff; }
 .download-button::after { content: ""; position: absolute; inset: 9px; border: 3px solid rgba(255,255,255,.65); border-radius: inherit; }
 .download-button span { position: relative; z-index: 2; font-size: clamp(31px, 6vw, 58px); font-weight: 900; letter-spacing: -.04em; -webkit-text-stroke: 3px #5a73bd; paint-order: stroke fill; text-shadow: 0 4px 0 #7d62c7, 0 0 8px #fff; }
 .download-button:hover { filter: brightness(1.07); transform: translateY(-3px) scale(1.015); }
+.download-button--disabled { cursor: wait; filter: grayscale(.25) saturate(.7); opacity: .78; }
+.download-button--disabled:hover { filter: grayscale(.25) saturate(.7); transform: none; }
 .download-button:active { transform: translateY(8px); box-shadow: 0 5px 0 #557bd2, 0 12px 24px rgba(80,83,168,.3); }
 .heart { position: absolute; z-index: 3; color: #f074bd; font-size: 56px; -webkit-text-stroke: 4px #a64fa9; filter: drop-shadow(0 5px 0 #795bc1); }
 .heart--a { left: -90px; top: -16px; transform: rotate(-12deg); }.heart--b { left: -130px; top: 60px; transform: rotate(9deg); color: #986be0; }

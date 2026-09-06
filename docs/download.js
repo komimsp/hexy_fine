@@ -18,13 +18,18 @@
       const asset = (release.assets || []).find(function (row) { return /^HexyFine-Setup-.+\.exe$/i.test(row.name || ""); });
       if (!asset) throw new Error("Brak instalatora w najnowszym wydaniu.");
       button.href = asset.browser_download_url;
+      button.classList.remove("download-button--disabled");
+      button.removeAttribute("aria-disabled");
       name.textContent = asset.name;
       size.textContent = formatBytes(asset.size);
       version.textContent = `Wersja ${String(release.tag_name || "").replace(/^v/i, "")}`;
       status.textContent = "Oficjalny instalator jest gotowy do pobrania.";
     })
     .catch(function () {
-      size.textContent = "sprawdź na GitHubie";
-      status.textContent = "Przycisk otworzy stronę najnowszego wydania GitHub.";
+      button.removeAttribute("href");
+      button.classList.add("download-button--disabled");
+      button.setAttribute("aria-disabled", "true");
+      size.textContent = "chwilowo niedostępny";
+      status.textContent = "Instalator będzie dostępny po opublikowaniu wydania.";
     });
 })();
