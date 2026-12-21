@@ -3,6 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Cache-Control" content="no-store, no-cache, must-revalidate" />
+  <meta http-equiv="Pragma" content="no-cache" />
   <title>Pobierz Hexy Fine</title>
   <style>
     @font-face {
@@ -717,7 +719,7 @@
 
     applyPageLang();
 
-    const BETA_STORE = "hexyfine.beta.unlock.v2";
+    const BETA_STORE = "hexyfine.beta.unlock.v3";
     const BETA_API = (location.hostname === "127.0.0.1" || location.hostname === "localhost")
       ? "http://127.0.0.1:8767/api/beta"
       : "/api/beta";
@@ -754,11 +756,43 @@
       }
     }
 
+    function showGate() {
+      const gate = document.getElementById("betaGate");
+      const btn = document.getElementById("downloadBtn");
+      const input = document.getElementById("betaCode");
+      const status = document.getElementById("betaStatus");
+      if (gate) gate.hidden = false;
+      if (btn) {
+        btn.hidden = true;
+        btn.removeAttribute("href");
+      }
+      if (input) input.value = "";
+      if (status) {
+        status.textContent = "";
+        status.classList.remove("is-ok");
+      }
+    }
+
+    function clearUnlock() {
+      sessionStorage.removeItem(BETA_STORE);
+      localStorage.removeItem(BETA_STORE);
+      localStorage.removeItem("hexyfine.beta.unlock.v1");
+      localStorage.removeItem("hexyfine.beta.unlock.v2");
+    }
+
     function currentCopy() {
       return PAGE_I18N[document.documentElement.lang] || PAGE_I18N.en;
     }
 
-    if (localStorage.getItem(BETA_STORE) === "1") showDownload();
+    localStorage.removeItem("hexyfine.beta.unlock.v1");
+    localStorage.removeItem("hexyfine.beta.unlock.v2");
+    if (sessionStorage.getItem(BETA_STORE) === "1") showDownload();
+    else showGate();
+
+    window.addEventListener("pageshow", () => {
+      if (sessionStorage.getItem(BETA_STORE) === "1") showDownload();
+      else showGate();
+    });
 
     const betaGate = document.getElementById("betaGate");
     if (betaGate) {
@@ -776,7 +810,7 @@
             }
             return;
           }
-          localStorage.setItem(BETA_STORE, "1");
+          sessionStorage.setItem(BETA_STORE, "1");
           if (status) {
             status.textContent = copy.okCode;
             status.classList.add("is-ok");
@@ -788,6 +822,25 @@
             status.classList.remove("is-ok");
           }
         }
+      });
+    }
+
+    const downloadBtn = document.getElementById("downloadBtn");
+    if (downloadBtn) {
+      downloadBtn.addEventListener("click", (event) => {
+        event.preventDefault();
+        const link = document.createElement("a");
+        link.href = installerUrl();
+        link.download = "HexyFine-Setup-0.1.2.exe";
+        link.rel = "noopener";
+        link.target = "_blank";
+        document.body.appendChild(link);
+        link.click();
+        link.remove();
+        clearUnlock();
+        window.setTimeout(() => {
+          location.reload();
+        }, 400);
       });
     }
 

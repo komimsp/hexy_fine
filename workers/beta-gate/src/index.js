@@ -49,13 +49,36 @@ async function hashBetaCode(value) {
   return Array.from(new Uint8Array(buf)).map((b) => b.toString(16).padStart(2, "0")).join("");
 }
 
+async function serveFreshPage(request) {
+  const url = new URL(request.url);
+  const originPath = url.pathname === "/" ? "/hexy_fine/" : "/hexy_fine" + url.pathname;
+  const upstream = await fetch("https://komimsp.github.io" + originPath + url.search, {
+    method: "GET",
+    headers: {
+      "User-Agent": request.headers.get("User-Agent") || "hexyfine-beta"
+    }
+  });
+  const headers = new Headers(upstream.headers);
+  headers.set("Cache-Control", "no-store, no-cache, must-revalidate");
+  headers.set("Pragma", "no-cache");
+  headers.delete("ETag");
+  return new Response(upstream.body, {
+    status: upstream.status,
+    statusText: upstream.statusText,
+    headers
+  });
+}
+
 export default {
   async fetch(request, env) {
     const origin = request.headers.get("Origin") || "";
+    const url = new URL(request.url);
+    if (request.method === "GET" && (url.pathname === "/" || url.pathname === "/index.html")) {
+      return serveFreshPage(request);
+    }
     if (request.method === "OPTIONS") {
       return new Response(null, { status: 204, headers: corsHeaders(origin) });
     }
-    const url = new URL(request.url);
     if (request.method !== "POST" || (url.pathname !== "/api/beta" && url.pathname !== "/")) {
       return json({ ok: false, reason: "invalid" }, 404, origin);
     }

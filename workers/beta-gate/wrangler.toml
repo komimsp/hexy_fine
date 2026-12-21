@@ -4,7 +4,11 @@ compatibility_date = "2026-12-21"
 account_id = "3e3c097f982001d1a419d89cc5d2ca10"
 
 routes = [
+  { pattern = "hexyfine.cc/", zone_name = "hexyfine.cc" },
+  { pattern = "hexyfine.cc/index.html", zone_name = "hexyfine.cc" },
   { pattern = "hexyfine.cc/api/beta*", zone_name = "hexyfine.cc" },
+  { pattern = "www.hexyfine.cc/", zone_name = "hexyfine.cc" },
+  { pattern = "www.hexyfine.cc/index.html", zone_name = "hexyfine.cc" },
   { pattern = "www.hexyfine.cc/api/beta*", zone_name = "hexyfine.cc" }
 ]
 
