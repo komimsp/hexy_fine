@@ -1,36 +1,675 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="pl">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#bce8ff">
-  <meta name="description" content="Pobierz oficjalny instalator Hexy Fine dla Windows 10 i 11.">
-  <title>Hexy Fine — pobieranie</title>
-  <link rel="stylesheet" href="styles.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pobierz Hexy Fine</title>
+  <style>
+    @font-face {
+      font-family: "Fredoka";
+      src: url("data:font/woff2;base64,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") format("woff2");
+      font-weight: 700;
+      font-style: normal;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; min-height: 100%; }
+    body {
+      min-height: 100vh;
+      overflow: hidden;
+      font-family: "Segoe UI", system-ui, sans-serif;
+      background: linear-gradient(125deg, #d7efff, #eef2ff, #cde7fc, #e3ebff);
+      background-size: 300% 300%;
+      animation: hfBootGradient 14s ease infinite;
+    }
+    body::before {
+      content: "";
+      position: fixed; inset: 0;
+      background: radial-gradient(circle at 50% 45%, rgba(255, 255, 255, 0.9) 0%, rgba(255, 255, 255, 0) 50%);
+      animation: hfBootGlow 6s ease-in-out infinite;
+      pointer-events: none;
+      z-index: 0;
+    }
+    @keyframes hfBootGradient {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+    @keyframes hfBootGlow {
+      0%, 100% { opacity: 0.65; transform: scale(1); }
+      50% { opacity: 1; transform: scale(1.08); }
+    }
+    .hf-boot-decor {
+      position: fixed; inset: 0;
+      pointer-events: none; z-index: 0; overflow: hidden;
+    }
+    .hf-boot-hex {
+      position: absolute;
+      clip-path: polygon(50% 0%, 95% 25%, 95% 75%, 50% 100%, 5% 75%, 5% 25%);
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.65) 0%, rgba(255, 255, 255, 0.08) 100%);
+      animation: hfBootFloat 10s ease-in-out infinite;
+    }
+    .hf-boot-hex.h1 { width: 220px; height: 220px; top: -30px; right: 2%; animation-duration: 12s; }
+    .hf-boot-hex.h2 { width: 110px; height: 110px; top: 15%; right: 18%; opacity: 0.7; animation-duration: 9s; animation-delay: -2s; }
+    .hf-boot-hex.h3 { width: 260px; height: 260px; bottom: -40px; left: 4%; opacity: 0.8; animation-duration: 14s; animation-delay: -4s; }
+    .hf-boot-hex.h4 { width: 90px; height: 90px; top: 30%; left: 10%; opacity: 0.5; animation-duration: 8s; animation-delay: -1s; }
+    .hf-boot-hex.h5 { width: 140px; height: 140px; bottom: 15%; right: 10%; opacity: 0.45; animation-duration: 11s; animation-delay: -5s; }
+    .hf-boot-bubble {
+      position: absolute; bottom: -80px; border-radius: 50%;
+      background: radial-gradient(circle at 30% 30%, rgba(255, 255, 255, 0.8), rgba(255, 255, 255, 0.1));
+      animation: hfBootRise 16s linear infinite;
+    }
+    .hf-boot-bubble.b1 { width: 40px; height: 40px; left: 15%; animation-duration: 15s; animation-delay: -3s; }
+    .hf-boot-bubble.b2 { width: 25px; height: 25px; left: 35%; animation-duration: 19s; animation-delay: -8s; }
+    .hf-boot-bubble.b3 { width: 55px; height: 55px; left: 65%; animation-duration: 17s; animation-delay: -1s; }
+    .hf-boot-bubble.b4 { width: 30px; height: 30px; left: 82%; animation-duration: 13s; animation-delay: -6s; }
+    .hf-boot-sparkle {
+      position: absolute; background: #ffffff;
+      clip-path: polygon(50% 0%, 60% 40%, 100% 50%, 60% 60%, 50% 100%, 40% 60%, 0% 50%, 40% 40%);
+      opacity: 0.85;
+      animation: hfBootTwinkle 3.2s ease-in-out infinite;
+    }
+    .hf-boot-sparkle.s1 { width: 18px; height: 18px; top: 25%; left: 22%; }
+    .hf-boot-sparkle.s2 { width: 14px; height: 14px; bottom: 28%; right: 15%; animation-delay: -1.5s; }
+    .hf-boot-sparkle.s3 { width: 22px; height: 22px; top: 40%; right: 12%; animation-delay: -0.7s; }
+    .hf-boot-sparkle.s4 { width: 16px; height: 16px; bottom: 22%; left: 28%; animation-delay: -2.1s; }
+    @keyframes hfBootFloat {
+      0%, 100% { transform: translateY(0) rotate(0deg); }
+      50% { transform: translateY(-22px) rotate(6deg); }
+    }
+    @keyframes hfBootRise {
+      0% { transform: translateY(0) scale(0.8); opacity: 0; }
+      15% { opacity: 0.7; }
+      85% { opacity: 0.5; }
+      100% { transform: translateY(-115vh) scale(1.2); opacity: 0; }
+    }
+    @keyframes hfBootTwinkle {
+      0%, 100% { opacity: 0.25; transform: scale(0.75) rotate(0deg); }
+      50% { opacity: 1; transform: scale(1.15) rotate(12deg); }
+    }
+    .page {
+      position: relative;
+      z-index: 1;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 22px;
+      padding: 28px 16px;
+    }
+    .brand-logo {
+      --blue-outer: #69afff;
+      --blue-depth: #467fdf;
+      --purple-outline: #c16fe4;
+      --purple-soft: #d9a7f2;
+      --white: #fff9ff;
+      --heart-grad-1: #ffd9ee;
+      --heart-grad-2: #ff99cc;
+      --heart-grad-3: #f26ab3;
+      --hexy-grad-1: #ffe3f2;
+      --hexy-grad-2: #ffb4da;
+      --hexy-grad-3: #ef8bc7;
+      --fine-grad-1: #f2e8ff;
+      --fine-grad-2: #d2beff;
+      --fine-grad-3: #a887ef;
+      --stroke-highlight: rgba(255, 255, 255, 0.72);
+      --holo-opacity: 0.72;
+      --holo-speed: 4.4s;
+      --hf-heart-scale: 0.8;
+      width: min(420px, 86vw);
+      height: min(274px, 56vw);
+      overflow: visible;
+      user-select: none;
+    }
+    .brand-logo-svg {
+      display: block;
+      width: 100%;
+      height: 100%;
+      overflow: visible;
+    }
+    .brand-logo text {
+      font-family: "Fredoka", "Nunito", sans-serif;
+      font-weight: 700;
+      paint-order: stroke fill;
+      stroke-linejoin: round;
+      stroke-linecap: round;
+    }
+    .brand-logo .txt-depth,
+    .brand-logo .heart-depth {
+      fill: url(#hf-depthFill);
+      stroke: url(#hf-depthStroke);
+    }
+    .brand-logo .txt-depth-lip,
+    .brand-logo .heart-depth-lip {
+      fill: #2f66bc;
+      stroke: #2a5eae;
+    }
+    .brand-logo .txt-blue { fill: none; stroke: var(--blue-outer); }
+    .brand-logo .txt-purple { fill: none; stroke: var(--purple-outline); }
+    .brand-logo .txt-white { fill: none; stroke: var(--white); }
+    .brand-logo .hexy {
+      font-size: 252px;
+      letter-spacing: -14px;
+      text-anchor: middle;
+    }
+    .brand-logo .hexy.txt-depth,
+    .brand-logo .hexy.txt-depth-lip { stroke-width: 66px; }
+    .brand-logo .hexy.txt-blue { stroke-width: 58px; }
+    .brand-logo .hexy.txt-purple { stroke-width: 40px; }
+    .brand-logo .hexy.txt-white { stroke-width: 24px; }
+    .brand-logo .hexy.txt-fill {
+      fill: url(#hf-hexyFill);
+      stroke: var(--stroke-highlight);
+      stroke-width: 4px;
+    }
+    .brand-logo .fine {
+      font-size: 232px;
+      letter-spacing: -10px;
+      text-anchor: middle;
+    }
+    .brand-logo .fine.txt-depth,
+    .brand-logo .fine.txt-depth-lip { stroke-width: 62px; }
+    .brand-logo .fine.txt-blue { stroke-width: 56px; }
+    .brand-logo .fine.txt-purple { stroke: var(--purple-soft); stroke-width: 38px; }
+    .brand-logo .fine.txt-white { stroke-width: 22px; }
+    .brand-logo .fine.txt-fill {
+      fill: url(#hf-fineFill);
+      stroke: var(--stroke-highlight);
+      stroke-width: 4px;
+    }
+    .brand-logo .heart-blue { fill: none; stroke: var(--blue-outer); stroke-width: calc(56px / var(--hf-heart-scale, 0.8)); }
+    .brand-logo .heart-purple { fill: none; stroke: var(--purple-soft); stroke-width: calc(38px / var(--hf-heart-scale, 0.8)); }
+    .brand-logo .heart-white { fill: none; stroke: var(--white); stroke-width: calc(22px / var(--hf-heart-scale, 0.8)); }
+    .brand-logo .heart-depth,
+    .brand-logo .heart-depth-lip { stroke-width: calc(62px / var(--hf-heart-scale, 0.8)); }
+    .brand-logo .heart-main {
+      fill: url(#hf-dotHeartFill);
+      stroke: rgba(255, 255, 255, 0.9);
+      stroke-width: calc(3.2px / var(--hf-heart-scale, 0.8));
+    }
+    .brand-logo .heart-gloss { fill: rgba(255, 255, 255, 0.42); stroke: none; }
+    .brand-logo .holo-layer {
+      mix-blend-mode: screen;
+      opacity: var(--holo-opacity);
+      pointer-events: none;
+    }
+    .brand-logo .holo-mask {
+      fill: #fff;
+      stroke: #fff;
+      stroke-linejoin: round;
+      stroke-linecap: round;
+      paint-order: stroke fill;
+    }
+    .brand-logo .hexy.holo-mask { stroke-width: 58px; }
+    .brand-logo .fine.holo-mask { stroke-width: 56px; }
+    .brand-logo .holo-sweep {
+      animation: hf-holo-sweep var(--holo-speed) ease-in-out infinite;
+    }
+    @keyframes hf-holo-sweep {
+      0% { transform: translateX(-520px) skewX(-18deg); }
+      50% { transform: translateX(520px) skewX(-18deg); }
+      100% { transform: translateX(-520px) skewX(-18deg); }
+    }
+    .btn-outer-bezel {
+      position: relative;
+      display: inline-block;
+      padding: 8px;
+      border-radius: 9999px;
+      border: 2px solid #5b78c7;
+      background: linear-gradient(
+        180deg,
+        #eef6ff 0%,
+        #d6c4ff 26%,
+        #e9b8f5 52%,
+        #9db6ff 78%,
+        #708be0 100%
+      );
+      box-shadow:
+        inset 0 3px 3px rgba(255, 255, 255, 0.96),
+        inset 0 1px 0 rgba(255, 255, 255, 1),
+        inset 0 -4px 6px rgba(74, 100, 180, 0.5),
+        inset 3px 0 6px rgba(255, 255, 255, 0.55),
+        inset -3px 0 6px rgba(155, 120, 220, 0.35),
+        0 6px 0 #4a6fa5,
+        0 12px 24px rgba(74, 111, 165, 0.28),
+        0 6px 18px rgba(230, 82, 163, 0.22);
+      text-decoration: none;
+      color: inherit;
+      cursor: pointer;
+      -webkit-tap-highlight-color: transparent;
+      transition:
+        transform 0.22s cubic-bezier(0.34, 1.56, 0.64, 1),
+        box-shadow 0.22s ease;
+    }
+    .btn-outer-bezel::before {
+      content: "";
+      position: absolute;
+      top: 2px;
+      left: 24px;
+      right: 24px;
+      height: 6px;
+      border-radius: 9999px;
+      background: linear-gradient(
+        180deg,
+        rgba(255, 255, 255, 0.95) 0%,
+        rgba(220, 240, 255, 0.15) 100%
+      );
+      pointer-events: none;
+      z-index: 2;
+    }
+    .btn-inner-rim {
+      display: block;
+      padding: 3px;
+      border-radius: 9999px;
+      background: linear-gradient(180deg, #ffffff 0%, #f5f8ff 65%, #e1e9fb 100%);
+      box-shadow:
+        0 0 0 1px rgba(255, 255, 255, 0.9),
+        inset 0 2px 3px rgba(255, 255, 255, 1),
+        inset 0 -2px 3px rgba(100, 120, 195, 0.28),
+        0 2px 5px rgba(74, 100, 175, 0.22);
+    }
+    .hexy-download-btn {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.72rem;
+      min-width: 256px;
+      height: 66px;
+      padding: 0 2.6rem;
+      border: none;
+      border-radius: 9999px;
+      overflow: hidden;
+      color: #ffffff;
+      font-family: "Fredoka", sans-serif;
+      font-size: 1.7rem;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      text-shadow: 0 2px 3px rgba(175, 35, 105, 0.42);
+      background: linear-gradient(
+        180deg,
+        #ff9ed2 0%,
+        #ff69b4 50%,
+        #e652a3 100%
+      );
+      box-shadow:
+        inset 0 3px 4px rgba(255, 255, 255, 0.85),
+        inset 0 -6px 10px rgba(255, 190, 225, 0.38),
+        inset 0 -2px 5px rgba(170, 30, 100, 0.32),
+        0 2px 4px rgba(200, 55, 130, 0.26);
+      transition: transform 0.14s ease, filter 0.2s ease, box-shadow 0.14s ease;
+    }
+    .hexy-download-btn::before {
+      content: "";
+      position: absolute;
+      top: 4px;
+      left: 14px;
+      right: 14px;
+      height: 46%;
+      border-radius: 9999px;
+      background: linear-gradient(
+        180deg,
+        rgba(255, 255, 255, 0.88) 0%,
+        rgba(255, 255, 255, 0.22) 78%,
+        rgba(255, 255, 255, 0.04) 100%
+      );
+      pointer-events: none;
+      z-index: 1;
+    }
+    .hexy-download-btn::after {
+      content: "";
+      position: absolute;
+      top: -50%;
+      left: -75%;
+      width: 40%;
+      height: 200%;
+      background: linear-gradient(
+        105deg,
+        rgba(255, 255, 255, 0) 0%,
+        rgba(255, 255, 255, 0.55) 50%,
+        rgba(255, 255, 255, 0) 100%
+      );
+      transform: rotate(22deg);
+      pointer-events: none;
+      z-index: 2;
+    }
+    .btn-content {
+      position: relative;
+      z-index: 3;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.7rem;
+    }
+    .btn-icon {
+      width: 28px;
+      height: 28px;
+      flex-shrink: 0;
+      filter: drop-shadow(0 2px 2px rgba(175, 35, 105, 0.38));
+      transition: transform 0.2s ease;
+    }
+    .btn-outer-bezel:hover {
+      transform: translateY(-4px) scale(1.025);
+      box-shadow:
+        inset 0 3px 3px rgba(255, 255, 255, 1),
+        inset 0 1px 0 rgba(255, 255, 255, 1),
+        inset 0 -4px 6px rgba(74, 100, 180, 0.48),
+        inset 3px 0 6px rgba(255, 255, 255, 0.65),
+        inset -3px 0 6px rgba(155, 120, 220, 0.4),
+        0 10px 0 #4a6fa5,
+        0 18px 32px rgba(74, 111, 165, 0.32),
+        0 10px 24px rgba(230, 82, 163, 0.34);
+    }
+    .btn-outer-bezel:hover .hexy-download-btn {
+      filter: brightness(1.04);
+    }
+    .btn-outer-bezel:hover .hexy-download-btn::after {
+      animation: shimmerSweep 0.85s ease forwards;
+    }
+    .btn-outer-bezel:hover .btn-icon {
+      transform: translateY(2px);
+    }
+    @keyframes shimmerSweep {
+      0% { left: -75%; }
+      100% { left: 135%; }
+    }
+    .btn-outer-bezel:active {
+      transform: translateY(4px) scale(0.99);
+      box-shadow:
+        inset 0 2px 4px rgba(255, 255, 255, 0.85),
+        inset 0 -2px 4px rgba(74, 100, 180, 0.52),
+        0 2px 0 #4a6fa5,
+        0 5px 12px rgba(74, 111, 165, 0.32),
+        0 3px 10px rgba(230, 82, 163, 0.24);
+      transition: transform 0.08s ease, box-shadow 0.08s ease;
+    }
+    .btn-outer-bezel:active .hexy-download-btn {
+      transform: translateY(2px) scale(0.985);
+      box-shadow:
+        inset 0 4px 8px rgba(160, 25, 90, 0.36),
+        inset 0 -2px 4px rgba(255, 255, 255, 0.35);
+    }
+    html[lang="de"] .hexy-download-btn {
+      min-width: 292px;
+      padding: 0 2.1rem;
+      font-size: 1.42rem;
+    }
+    .download-badge {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+      margin-top: 2px;
+    }
+    .download-note {
+      margin: 0;
+      color: #6b7cb8;
+      font: 700 15px/1.35 Fredoka, "Segoe UI", sans-serif;
+      text-align: center;
+      text-shadow: 0 1px 2px rgba(255, 255, 255, 0.85);
+    }
+    .download-divider {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      width: min(280px, 72vw);
+    }
+    .download-divider-line {
+      flex: 1;
+      height: 1.5px;
+      border-radius: 999px;
+      background: linear-gradient(90deg, rgba(168, 184, 224, 0), #b7c4e6 18%, #c5b4ea 82%, rgba(197, 180, 234, 0));
+    }
+    .download-divider-line:last-child {
+      background: linear-gradient(90deg, rgba(197, 180, 234, 0), #c5b4ea 18%, #b7c4e6 82%, rgba(168, 184, 224, 0));
+    }
+    .download-hex {
+      width: 16px;
+      height: 16px;
+      flex: none;
+      filter: drop-shadow(0 1px 1px rgba(122, 140, 196, 0.28));
+    }
+    @media (prefers-reduced-motion: reduce) {
+      body, body::before, .hf-boot-hex, .hf-boot-bubble, .hf-boot-sparkle, .brand-logo .holo-sweep,
+      .btn-outer-bezel:hover .hexy-download-btn::after {
+        animation: none;
+      }
+    }
+  </style>
 </head>
 <body>
-  <main class="download-page">
-    <div class="sparkles" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-    <img class="download-logo" src="assets/hexy-fine-logo.png" alt="Hexy Fine">
-    <section class="download-card" aria-labelledby="download-heading">
-      <p id="download-heading">Przygotowujemy pobieranie dla:</p>
-      <strong id="download-name">Hexy Fine — instalator Windows</strong>
-      <span>Rozmiar pliku: <b id="download-size">sprawdzanie…</b></span>
-      <span>Zalecany system: Windows 10/11 (64-bit)</span>
-    </section>
-    <div class="download-action-wrap">
-      <span class="heart heart--a" aria-hidden="true">♥</span><span class="heart heart--b" aria-hidden="true">♥</span>
-      <a class="download-button" id="download-button" href="https://github.com/komimsp/hexy_fine/releases/latest" rel="nofollow">
-        <span>POBIERZ MNIE</span>
-      </a>
-      <span class="heart heart--c" aria-hidden="true">♥</span><span class="heart heart--d" aria-hidden="true">♥</span>
+  <div class="hf-boot-decor" aria-hidden="true">
+    <div class="hf-boot-hex h1"></div>
+    <div class="hf-boot-hex h2"></div>
+    <div class="hf-boot-hex h3"></div>
+    <div class="hf-boot-hex h4"></div>
+    <div class="hf-boot-hex h5"></div>
+    <div class="hf-boot-bubble b1"></div>
+    <div class="hf-boot-bubble b2"></div>
+    <div class="hf-boot-bubble b3"></div>
+    <div class="hf-boot-bubble b4"></div>
+    <div class="hf-boot-sparkle s1"></div>
+    <div class="hf-boot-sparkle s2"></div>
+    <div class="hf-boot-sparkle s3"></div>
+    <div class="hf-boot-sparkle s4"></div>
+  </div>
+
+  <main class="page">
+    <div class="brand-logo" id="brandLogo" aria-label="Hexy Fine">
+      <svg class="brand-logo-svg" viewBox="0 0 860 560" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <defs>
+          <linearGradient id="hf-hexyFill" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" style="stop-color: var(--hexy-grad-1, #FFE3F2);" />
+            <stop offset="42%" style="stop-color: var(--hexy-grad-2, #FFB4DA);" />
+            <stop offset="100%" style="stop-color: var(--hexy-grad-3, #EF8BC7);" />
+          </linearGradient>
+          <linearGradient id="hf-fineFill" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" style="stop-color: var(--fine-grad-1, #F2E8FF);" />
+            <stop offset="46%" style="stop-color: var(--fine-grad-2, #D2BEFF);" />
+            <stop offset="100%" style="stop-color: var(--fine-grad-3, #A887EF);" />
+          </linearGradient>
+          <linearGradient id="hf-dotHeartFill" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" style="stop-color: var(--heart-grad-1, #FFD9EE);" />
+            <stop offset="50%" style="stop-color: var(--heart-grad-2, #FF99CC);" />
+            <stop offset="100%" style="stop-color: var(--heart-grad-3, #F26AB3);" />
+          </linearGradient>
+          <linearGradient id="hf-depthFill" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#7eb4f2" />
+            <stop offset="45%" stop-color="#4a86dc" />
+            <stop offset="100%" stop-color="#2f66bc" />
+          </linearGradient>
+          <linearGradient id="hf-depthStroke" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#6aa6ee" />
+            <stop offset="50%" stop-color="#3d78cc" />
+            <stop offset="100%" stop-color="#2a5eae" />
+          </linearGradient>
+          <linearGradient id="hf-holoRainbow" gradientUnits="userSpaceOnUse" x1="80" y1="0" x2="780" y2="0">
+            <stop offset="0%" stop-color="#ffffff" stop-opacity="0" />
+            <stop offset="18%" stop-color="#ff8ad4" stop-opacity="0.7" />
+            <stop offset="34%" stop-color="#ffe066" stop-opacity="0.95" />
+            <stop offset="50%" stop-color="#7dffb2" stop-opacity="0.9" />
+            <stop offset="66%" stop-color="#6ad4ff" stop-opacity="0.95" />
+            <stop offset="82%" stop-color="#c9a0ff" stop-opacity="0.7" />
+            <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+          </linearGradient>
+          <mask id="hf-logoHoloMask" maskUnits="userSpaceOnUse" maskContentUnits="userSpaceOnUse" x="-200" y="-120" width="1260" height="820">
+            <rect x="-200" y="-120" width="1260" height="820" fill="black" />
+            <g transform="translate(430, 222)">
+              <text id="maskHexy" class="hexy holo-mask">Hexy</text>
+            </g>
+            <g transform="translate(430, 458)">
+              <text id="maskFine" class="fine holo-mask">F<tspan>&#305;</tspan>ne</text>
+            </g>
+            <path id="maskHeart" class="holo-mask" data-fine-heart d="M0 55 C-7 49 -35 33 -36 15 C-37 -4 -13 -12 0 5 C13 -12 37 -4 36 15 C35 33 7 49 0 55Z" />
+          </mask>
+        </defs>
+
+        <g transform="translate(430, 222)">
+          <text class="hexy txt-depth-lip" y="15">Hexy</text>
+          <text class="hexy txt-depth" y="10">Hexy</text>
+          <text class="hexy txt-blue">Hexy</text>
+          <text class="hexy txt-purple">Hexy</text>
+          <text class="hexy txt-white">Hexy</text>
+          <text class="hexy txt-fill">Hexy</text>
+        </g>
+
+        <g id="fineGroup" transform="translate(430, 458)">
+          <g transform="translate(0, 15)">
+            <text class="fine txt-depth-lip">F<tspan class="i-dotless">&#305;</tspan>ne</text>
+            <path data-fine-heart class="heart-depth-lip" d="M0 55 C-7 49 -35 33 -36 15 C-37 -4 -13 -12 0 5 C13 -12 37 -4 36 15 C35 33 7 49 0 55Z" />
+          </g>
+          <g transform="translate(0, 10)">
+            <text class="fine txt-depth">F<tspan class="i-dotless">&#305;</tspan>ne</text>
+            <path data-fine-heart class="heart-depth" d="M0 55 C-7 49 -35 33 -36 15 C-37 -4 -13 -12 0 5 C13 -12 37 -4 36 15 C35 33 7 49 0 55Z" />
+          </g>
+          <text class="fine txt-blue">F<tspan class="i-dotless">&#305;</tspan>ne</text>
+          <path data-fine-heart class="heart-blue" d="M0 55 C-7 49 -35 33 -36 15 C-37 -4 -13 -12 0 5 C13 -12 37 -4 36 15 C35 33 7 49 0 55Z" />
+          <text class="fine txt-purple">F<tspan class="i-dotless">&#305;</tspan>ne</text>
+          <path data-fine-heart class="heart-purple" d="M0 55 C-7 49 -35 33 -36 15 C-37 -4 -13 -12 0 5 C13 -12 37 -4 36 15 C35 33 7 49 0 55Z" />
+          <text class="fine txt-white">F<tspan class="i-dotless">&#305;</tspan>ne</text>
+          <path data-fine-heart class="heart-white" d="M0 55 C-7 49 -35 33 -36 15 C-37 -4 -13 -12 0 5 C13 -12 37 -4 36 15 C35 33 7 49 0 55Z" />
+          <text class="fine txt-fill" id="fineFillText">F<tspan id="iGlyph">&#305;</tspan>ne</text>
+          <path data-fine-heart class="heart-main" d="M0 55 C-7 49 -35 33 -36 15 C-37 -4 -13 -12 0 5 C13 -12 37 -4 36 15 C35 33 7 49 0 55Z" />
+          <ellipse data-fine-heart class="heart-gloss" cx="-12" cy="6" rx="5" ry="9" transform="rotate(-28 -12 6)" />
+        </g>
+
+        <g class="holo-layer" mask="url(#hf-logoHoloMask)">
+          <rect class="holo-sweep" x="-520" y="-160" width="1900" height="880" fill="url(#hf-holoRainbow)" />
+        </g>
+      </svg>
     </div>
-    <p class="download-status" id="download-status" role="status" aria-live="polite">Łączenie z serwerem pobierania…</p>
-    <section class="download-safety" aria-label="Informacje o bezpieczeństwie">
-      <span>✓ Oficjalny instalator</span><span>✓ Kontrola SHA-256</span><span>✓ Automatyczne aktualizacje</span>
-    </section>
-    <footer>© 2026 Hexy Fine Team. <span id="download-version">Wersja —</span></footer>
+
+    <a class="btn-outer-bezel" id="downloadBtn" href="HexyFine-Setup-0.1.2.exe" download="HexyFine-Setup-0.1.2.exe" aria-label="Pobierz">
+      <span class="btn-inner-rim">
+        <span class="hexy-download-btn">
+          <span class="btn-content">
+            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 4v11"/>
+              <path d="M7.5 10.5L12 15l4.5-4.5"/>
+              <path d="M5 19h14"/>
+            </svg>
+            <span id="downloadLabel">Pobierz</span>
+          </span>
+        </span>
+      </span>
+    </a>
+    <div class="download-badge">
+      <p class="download-note" id="downloadNote">Instalator Hexy Fine 0.1.2</p>
+      <div class="download-divider" aria-hidden="true">
+        <span class="download-divider-line"></span>
+        <svg class="download-hex" viewBox="0 0 24 24">
+          <path d="M12 2.4 20.2 7.1v9.8L12 21.6 3.8 16.9V7.1L12 2.4z" fill="#c9b6f0" stroke="#9aa8dc" stroke-width="1.4" stroke-linejoin="round"/>
+        </svg>
+        <span class="download-divider-line"></span>
+      </div>
+    </div>
   </main>
-  <script src="download.js" defer></script>
+
+  <script>
+    const PAGE_I18N = {
+      pl: {
+        title: "Pobierz Hexy Fine",
+        download: "Pobierz",
+        note: "Instalator Hexy Fine 0.1.2"
+      },
+      de: {
+        title: "Hexy Fine herunterladen",
+        download: "Herunterladen",
+        note: "Hexy Fine Installer 0.1.2"
+      },
+      en: {
+        title: "Download Hexy Fine",
+        download: "Download",
+        note: "Hexy Fine installer 0.1.2"
+      }
+    };
+
+    function detectPageLang() {
+      const forced = new URLSearchParams(location.search).get("lang");
+      const list = forced ? [forced] : [...(navigator.languages || []), navigator.language || "pl"];
+      for (const raw of list) {
+        const code = String(raw || "").toLowerCase();
+        if (code === "pl" || code.startsWith("pl-")) return "pl";
+        if (code === "de" || code.startsWith("de-")) return "de";
+        if (code === "en" || code.startsWith("en-")) return "en";
+      }
+      return "en";
+    }
+
+    function applyPageLang() {
+      const lang = detectPageLang();
+      const copy = PAGE_I18N[lang] || PAGE_I18N.en;
+      document.documentElement.lang = lang;
+      document.title = copy.title;
+      const btn = document.getElementById("downloadBtn");
+      const label = document.getElementById("downloadLabel");
+      const note = document.getElementById("downloadNote");
+      if (btn) btn.setAttribute("aria-label", copy.download);
+      if (label) label.textContent = copy.download;
+      if (note) note.textContent = copy.note;
+    }
+
+    applyPageLang();
+
+    (function applyDownloadTarget() {
+      const btn = document.getElementById("downloadBtn");
+      if (!btn) return;
+      const hosted = location.protocol === "http:" || location.protocol === "https:";
+      if (hosted) {
+        btn.href = "https://github.com/komimsp/hexy_fine/releases/download/v0.1.2/HexyFine-Setup-0.1.2.exe";
+      }
+    })();
+
+    function placeHeartOnI() {
+      const root = document.getElementById("brandLogo");
+      const text = document.getElementById("fineFillText");
+      const group = document.getElementById("fineGroup");
+      if (!root || !text || !group || typeof text.getStartPositionOfChar !== "function") return;
+      const start = text.getStartPositionOfChar(1);
+      const end = text.getEndPositionOfChar(1);
+      const canvas = document.createElement("canvas");
+      const ctx = canvas.getContext("2d");
+      ctx.font = "700 232px Fredoka";
+      const ink = ctx.measureText("\u0131");
+      const iWidth = Math.max(36, end.x - start.x);
+      const scale = Math.max(0.62, Math.min(0.92, (iWidth * 1.28) / 72));
+      const inkCenter = start.x + (ink.actualBoundingBoxRight - ink.actualBoundingBoxLeft) / 2;
+      const heart = group.querySelector(".heart-main");
+      const heartBox = heart && heart.getBBox ? heart.getBBox() : { x: -36, width: 72 };
+      const heartCenter = heartBox.x + heartBox.width / 2;
+      const cx = inkCenter - heartCenter * scale;
+      const inkTop = -ink.actualBoundingBoxAscent;
+      const heartBottom = 55 * scale;
+      const ty = inkTop - heartBottom - 4;
+      const transform = "translate(" + cx.toFixed(2) + " " + ty.toFixed(2) + ") scale(" + scale.toFixed(3) + ")";
+      root.style.setProperty("--hf-heart-scale", scale.toFixed(3));
+      group.querySelectorAll("[data-fine-heart]").forEach((node) => {
+        node.setAttribute("transform", node.classList.contains("heart-gloss")
+          ? transform + " rotate(-28 -12 6)"
+          : transform);
+      });
+      const maskHeart = document.getElementById("maskHeart");
+      if (maskHeart) {
+        maskHeart.setAttribute("transform", "translate(430 458) " + transform);
+        maskHeart.setAttribute("stroke-width", (56 / scale).toFixed(2));
+      }
+      const hexyFill = root.querySelector(".hexy.txt-fill");
+      const maskHexy = document.getElementById("maskHexy");
+      const maskFine = document.getElementById("maskFine");
+      if (hexyFill && maskHexy) {
+        maskHexy.setAttribute("x", hexyFill.getAttribute("x") || "0");
+        maskHexy.setAttribute("y", hexyFill.getAttribute("y") || "0");
+      }
+      if (maskFine) {
+        maskFine.setAttribute("x", text.getAttribute("x") || "0");
+        maskFine.setAttribute("y", text.getAttribute("y") || "0");
+      }
+    }
+
+    document.fonts.ready.then(() => {
+      requestAnimationFrame(placeHeartOnI);
+    });
+  </script>
 </body>
 </html>
