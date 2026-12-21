@@ -409,6 +409,66 @@
       padding: 0 2.1rem;
       font-size: 1.42rem;
     }
+    .beta-gate {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+      width: min(340px, 88vw);
+    }
+    .beta-gate[hidden],
+    .btn-outer-bezel[hidden] {
+      display: none;
+    }
+    .beta-gate label {
+      color: #5a6aa8;
+      font: 700 16px/1.3 Fredoka, "Segoe UI", sans-serif;
+      text-align: center;
+      text-shadow: 0 1px 2px rgba(255, 255, 255, 0.85);
+    }
+    .beta-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      width: 100%;
+    }
+    .beta-gate input {
+      flex: 1;
+      min-width: 0;
+      height: 48px;
+      padding: 0 16px;
+      border: 3px solid #fff9ff;
+      border-radius: 999px;
+      outline: 3px solid #69afff;
+      background: rgba(255, 255, 255, 0.88);
+      color: #4d5d9a;
+      font: 700 16px/1 Fredoka, "Segoe UI", sans-serif;
+      letter-spacing: 0.08em;
+      text-align: center;
+      text-transform: uppercase;
+    }
+    .beta-gate button {
+      height: 48px;
+      padding: 0 18px;
+      border: 3px solid #fff9ff;
+      border-radius: 999px;
+      outline: 3px solid #d9a7f2;
+      background: linear-gradient(180deg, #ffd0ea 0%, #ff9dcf 42%, #f07ab8 100%);
+      color: #fff;
+      font: 700 16px/1 Fredoka, "Segoe UI", sans-serif;
+      cursor: pointer;
+      box-shadow: 0 5px 0 #7eb4f2;
+    }
+    .beta-status {
+      min-height: 18px;
+      margin: 0;
+      color: #c24b86;
+      font: 700 14px/1.3 Fredoka, "Segoe UI", sans-serif;
+      text-align: center;
+    }
+    .beta-status.is-ok {
+      color: #3d8a62;
+    }
     .download-badge {
       display: flex;
       flex-direction: column;
@@ -555,7 +615,15 @@
       </svg>
     </div>
 
-    <a class="btn-outer-bezel" id="downloadBtn" href="HexyFine-Setup-0.1.2.exe" download="HexyFine-Setup-0.1.2.exe" aria-label="Pobierz">
+    <form class="beta-gate" id="betaGate" autocomplete="off">
+      <label id="betaLabel" for="betaCode">Wpisz kod beta testera</label>
+      <div class="beta-row">
+        <input id="betaCode" name="betaCode" maxlength="14" spellcheck="false" placeholder="HF-XXXX-XXXX" />
+        <button id="betaSubmit" type="submit">Odblokuj</button>
+      </div>
+      <p class="beta-status" id="betaStatus" role="status" aria-live="polite"></p>
+    </form>
+    <a class="btn-outer-bezel" id="downloadBtn" download="HexyFine-Setup-0.1.2.exe" aria-label="Pobierz" hidden>
       <span class="btn-inner-rim">
         <span class="hexy-download-btn">
           <span class="btn-content">
@@ -586,17 +654,29 @@
       pl: {
         title: "Pobierz Hexy Fine",
         download: "Pobierz",
-        note: "Instalator Hexy Fine 0.1.2"
+        note: "Instalator Hexy Fine 0.1.2",
+        codeLabel: "Wpisz kod beta testera",
+        unlock: "Odblokuj",
+        badCode: "Nieprawidłowy kod",
+        okCode: "Kod przyjęty"
       },
       de: {
         title: "Hexy Fine herunterladen",
         download: "Herunterladen",
-        note: "Hexy Fine Installer 0.1.2"
+        note: "Hexy Fine Installer 0.1.2",
+        codeLabel: "Beta-Tester-Code eingeben",
+        unlock: "Freischalten",
+        badCode: "Ungültiger Code",
+        okCode: "Code akzeptiert"
       },
       en: {
         title: "Download Hexy Fine",
         download: "Download",
-        note: "Hexy Fine installer 0.1.2"
+        note: "Hexy Fine installer 0.1.2",
+        codeLabel: "Enter beta tester code",
+        unlock: "Unlock",
+        badCode: "Invalid code",
+        okCode: "Code accepted"
       }
     };
 
@@ -620,21 +700,94 @@
       const btn = document.getElementById("downloadBtn");
       const label = document.getElementById("downloadLabel");
       const note = document.getElementById("downloadNote");
+      const betaLabel = document.getElementById("betaLabel");
+      const betaSubmit = document.getElementById("betaSubmit");
       if (btn) btn.setAttribute("aria-label", copy.download);
       if (label) label.textContent = copy.download;
       if (note) note.textContent = copy.note;
+      if (betaLabel) betaLabel.textContent = copy.codeLabel;
+      if (betaSubmit) betaSubmit.textContent = copy.unlock;
     }
 
     applyPageLang();
 
-    (function applyDownloadTarget() {
-      const btn = document.getElementById("downloadBtn");
-      if (!btn) return;
+    const BETA_HASHES = [
+      "b8fea09604849dc681ef6b1291983ace5532a4763b16d65861f4257f9e9ebd27",
+      "28c7af814412d27ec1b47ce7680c6bd26bf61605d11270d0d4cb0c9321965a4e",
+      "656244836253aa76f0be2135b4d9b87da986f6b7af32ab22af85fb7ca8520fa3",
+      "04d0ec7a973bbbe2bde439218513ad6e71014109de79f121b2a4c34e29c12a9f",
+      "c0b7d92dc8f213eb6754dfd07958294d11d4c951a84ed8bfde187ec173dd093b",
+      "8a4bc26c1c9619b1070899bdcee91c037cfa322b2f6eb50f075573f9a18ed3e3",
+      "2df3928862e6a487d7482df09e62505825898d82744960f7b83d73efe2a12082",
+      "ecd4d1b2495eabce99fdf06b89a0dddff75ba1c0ca4700a2a16be4ef859cecf8",
+      "990e3e97101e041980bcc093b3531279a111cef2b9a0fad1e4b86561c150ebcc",
+      "d60f6c3d0ced01b6a2b1958b7fd3659f2fbdf392e68285636e13e0e8c799f80e"
+    ];
+    const BETA_STORE = "hexyfine.beta.unlock.v1";
+
+    function installerUrl() {
       const hosted = location.protocol === "http:" || location.protocol === "https:";
-      if (hosted) {
-        btn.href = "https://github.com/komimsp/hexy_fine/releases/download/v0.1.2/HexyFine-Setup-0.1.2.exe";
+      return hosted
+        ? "https://github.com/komimsp/hexy_fine/releases/download/v0.1.2/HexyFine-Setup-0.1.2.exe"
+        : "HexyFine-Setup-0.1.2.exe";
+    }
+
+    function normalizeBetaCode(value) {
+      return String(value || "").toUpperCase().replace(/[^A-Z0-9]/g, "");
+    }
+
+    async function hashBetaCode(value) {
+      const data = new TextEncoder().encode(normalizeBetaCode(value));
+      const buf = await crypto.subtle.digest("SHA-256", data);
+      return Array.from(new Uint8Array(buf)).map((b) => b.toString(16).padStart(2, "0")).join("");
+    }
+
+    function showDownload() {
+      const gate = document.getElementById("betaGate");
+      const btn = document.getElementById("downloadBtn");
+      if (gate) gate.hidden = true;
+      if (btn) {
+        btn.hidden = false;
+        btn.href = installerUrl();
       }
-    })();
+    }
+
+    function currentCopy() {
+      return PAGE_I18N[document.documentElement.lang] || PAGE_I18N.en;
+    }
+
+    if (localStorage.getItem(BETA_STORE) === "1") showDownload();
+
+    const betaGate = document.getElementById("betaGate");
+    if (betaGate) {
+      betaGate.addEventListener("submit", async (event) => {
+        event.preventDefault();
+        const input = document.getElementById("betaCode");
+        const status = document.getElementById("betaStatus");
+        const copy = currentCopy();
+        try {
+          const hash = await hashBetaCode(input && input.value);
+          if (BETA_HASHES.indexOf(hash) === -1) {
+            if (status) {
+              status.textContent = copy.badCode;
+              status.classList.remove("is-ok");
+            }
+            return;
+          }
+          localStorage.setItem(BETA_STORE, "1");
+          if (status) {
+            status.textContent = copy.okCode;
+            status.classList.add("is-ok");
+          }
+          showDownload();
+        } catch (err) {
+          if (status) {
+            status.textContent = copy.badCode;
+            status.classList.remove("is-ok");
+          }
+        }
+      });
+    }
 
     function placeHeartOnI() {
       const root = document.getElementById("brandLogo");
