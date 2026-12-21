@@ -127,6 +127,21 @@
       height: 100%;
       overflow: visible;
     }
+    .beta-star {
+      pointer-events: none;
+    }
+    .beta-star text.beta-star-label {
+      font-family: Fredoka, Nunito, sans-serif;
+      font-weight: 700;
+      font-size: 22px;
+      letter-spacing: 0.04em;
+      text-anchor: middle;
+      fill: #fffdf4;
+      stroke: #d7a12a;
+      stroke-width: 3.2px;
+      paint-order: stroke fill;
+      stroke-linejoin: round;
+    }
     .brand-logo text {
       font-family: "Fredoka", "Nunito", sans-serif;
       font-weight: 700;
@@ -667,9 +682,35 @@
       }
     }
 
+    function placeBetaStar() {
+      const root = document.getElementById("brandLogo");
+      const text = document.getElementById("fineFillText");
+      const svg = root && root.querySelector(".brand-logo-svg");
+      if (!root || !text || !svg || typeof text.getEndPositionOfChar !== "function") return;
+      const old = svg.querySelector(".beta-star");
+      if (old) old.parentNode.removeChild(old);
+      const end = text.getEndPositionOfChar(3);
+      const star = document.createElementNS("http://www.w3.org/2000/svg", "g");
+      star.setAttribute("class", "beta-star");
+      star.setAttribute("aria-label", "BETA");
+      star.setAttribute("transform", "translate(" + (430 + end.x - 6).toFixed(2) + " " + (458 + 8).toFixed(2) + ") rotate(10) scale(1.38) translate(-60 -62)");
+      star.innerHTML = '<defs><linearGradient id="betaStarFill" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#fff8d4"/><stop offset="48%" stop-color="#ffe58f"/><stop offset="100%" stop-color="#f3c85a"/></linearGradient></defs>'
+        + '<path d="M55.82 22.82 Q60.00 16.00 64.18 22.82 L71.11 34.14 Q75.28 40.97 83.06 42.83 L95.97 45.92 Q103.75 47.79 98.55 53.87 L89.93 63.95 Q84.73 70.03 85.36 78.01 L86.41 91.24 Q87.04 99.21 79.65 96.15 L67.39 91.07 Q60.00 88.00 52.61 91.07 L40.35 96.15 Q32.96 99.21 33.59 91.24 L34.64 78.01 Q35.27 70.03 30.07 63.95 L21.45 53.87 Q16.25 47.79 24.03 45.92 L36.94 42.83 Q44.72 40.97 48.89 34.14 Z" fill="#fffdf6" stroke="#fffdf6" stroke-width="14" stroke-linejoin="round" stroke-linecap="round"/>'
+        + '<path d="M55.82 22.82 Q60.00 16.00 64.18 22.82 L71.11 34.14 Q75.28 40.97 83.06 42.83 L95.97 45.92 Q103.75 47.79 98.55 53.87 L89.93 63.95 Q84.73 70.03 85.36 78.01 L86.41 91.24 Q87.04 99.21 79.65 96.15 L67.39 91.07 Q60.00 88.00 52.61 91.07 L40.35 96.15 Q32.96 99.21 33.59 91.24 L34.64 78.01 Q35.27 70.03 30.07 63.95 L21.45 53.87 Q16.25 47.79 24.03 45.92 L36.94 42.83 Q44.72 40.97 48.89 34.14 Z" fill="url(#betaStarFill)" stroke="#f0c14e" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/>'
+        + '<ellipse cx="48" cy="46" rx="10" ry="6" fill="rgba(255,255,255,0.55)" transform="rotate(-28 48 46)"/>'
+        + '<text class="beta-star-label" x="60" y="68">BETA</text>';
+      svg.appendChild(star);
+    }
+
+    function placeLogoMarks() {
+      placeHeartOnI();
+      placeBetaStar();
+    }
+
     document.fonts.ready.then(() => {
-      requestAnimationFrame(placeHeartOnI);
+      requestAnimationFrame(placeLogoMarks);
     });
+    window.addEventListener("resize", placeLogoMarks);
   </script>
 </body>
 </html>
