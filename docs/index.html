@@ -678,7 +678,7 @@
       </div>
       <p class="beta-status" id="betaStatus" role="status" aria-live="polite"></p>
     </form>
-    <a class="btn-outer-bezel" id="downloadBtn" download="HexyFine-Setup-1.6.6.exe" aria-label="Pobierz" hidden>
+    <a class="btn-outer-bezel" id="downloadBtn" download="HexyFine-Setup-1.6.9.exe" aria-label="Pobierz" hidden>
       <span class="btn-inner-rim">
         <span class="hexy-download-btn">
           <span class="btn-content">
@@ -693,7 +693,7 @@
       </span>
     </a>
     <div class="download-badge">
-      <p class="download-note" id="downloadNote">Instalator Hexy Fine 1.6.6</p>
+      <p class="download-note" id="downloadNote">Instalator Hexy Fine 1.6.9</p>
       <div class="download-divider" aria-hidden="true">
         <span class="download-divider-line"></span>
         <svg class="download-hex" viewBox="0 0 24 24">
@@ -714,7 +714,7 @@
       pl: {
         title: "Pobierz Hexy Fine",
         download: "Pobierz",
-        note: "Instalator Hexy Fine 1.6.6",
+        note: "Instalator Hexy Fine 1.6.9",
         codeLabel: "Wpisz kod beta testera",
         unlock: "Odblokuj",
         badCode: "Nieprawidłowy kod",
@@ -725,7 +725,7 @@
       de: {
         title: "Hexy Fine herunterladen",
         download: "Herunterladen",
-        note: "Hexy Fine Installer 1.6.6",
+        note: "Hexy Fine Installer 1.6.9",
         codeLabel: "Beta-Tester-Code eingeben",
         unlock: "Freischalten",
         badCode: "Ungültiger Code",
@@ -736,7 +736,7 @@
       en: {
         title: "Download Hexy Fine",
         download: "Download",
-        note: "Hexy Fine installer 1.6.6",
+        note: "Hexy Fine installer 1.6.9",
         codeLabel: "Enter beta tester code",
         unlock: "Unlock",
         badCode: "Invalid code",
@@ -788,8 +788,8 @@
     function installerUrl() {
       const hosted = location.protocol === "http:" || location.protocol === "https:";
       return hosted
-        ? "https://github.com/komimsp/hexy_fine/releases/download/v1.6.6/HexyFine-Setup-1.6.6.exe"
-        : "HexyFine-Setup-1.6.6.exe";
+        ? "https://github.com/komimsp/hexy_fine/releases/download/v1.6.9/HexyFine-Setup-1.6.9.exe"
+        : "HexyFine-Setup-1.6.9.exe";
     }
 
     async function redeemBetaCode(value) {
@@ -892,7 +892,7 @@
         event.preventDefault();
         const link = document.createElement("a");
         link.href = installerUrl();
-        link.download = "HexyFine-Setup-1.6.6.exe";
+        link.download = "HexyFine-Setup-1.6.9.exe";
         link.rel = "noopener";
         link.target = "_blank";
         document.body.appendChild(link);
