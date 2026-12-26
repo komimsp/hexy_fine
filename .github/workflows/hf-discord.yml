@@ -39,37 +39,39 @@ jobs:
                   pl,en=notes.get('po') or notes.get('pl'),notes.get('en')
                   if pl and en:return emit([pl,en])
                   if len(body)>9000:raise ValueError('Shorten the release description')
-              subprocess.run([sys.executable,'-m','pip','install','--break-system-packages','--user','-q','ctranslate2==4.6.0','sentencepiece==0.2.1','langdetect==1.0.9'],check=True)
-              import site;site.addsitedir(site.getusersitepackages())
-              import ctranslate2,sentencepiece,langdetect
-              langdetect.DetectorFactory.seed=0
+
+              subprocess.run(['npm','install','--no-audit','--no-fund','@huggingface/transformers@3.8.1','franc-min@6.2.0'],check=True)
+              js='''
+          import {pipeline} from "@huggingface/transformers";
+          import {franc} from "franc-min";
+          import fs from "node:fs";
+          const input=JSON.parse(fs.readFileSync(0,'utf8'));
+          const model=await pipeline("translation","Xenova/m2m100_418M",{dtype:"q8",revision:"9c374f0b7aca709787cea97b047bfbbd1559d177"});
+          const src=input.src || (franc(input.txt,{only:["pol","eng"],minLength:2})==="pol"?"pl":"en");
+          let output=[];
+          for (let line of input.txt.split(/\\r?\\n/)){
+           line=line.replace(/^[-•*]\\s+/,"").trim();
+           while(line){
+              let part=line.slice(0,480);
+              if(line.length>480 && part.lastIndexOf(" ")>200)part=part.slice(0,part.lastIndexOf(" "));
+              const r=await model(part,{src_lang:src,tgt_lang:src==="pl"?"en":"pl",max_new_tokens:360});
+              output.push("• "+r[0].translation_text);
+              line=line.slice(part.length).trim();
+           }
+          }
+          fs.writeFileSync("out.json",JSON.stringify([src,output.join("\\n")]));
+          '''
               def translate(src,txt):
-                  dst='pl' if src=='en' else 'en'
-                  url='https://argos-net.com/v1/translate-'+src+'_'+dst+'-1_9.argosmodel'
-                  with tempfile.TemporaryDirectory() as folder:
-                      with urllib.request.urlopen(url,timeout=100) as response:
-                          with zipfile.ZipFile(io.BytesIO(response.read())) as archive:archive.extractall(folder)
-                      sp=sentencepiece.SentencePieceProcessor(model_file=str(next(Path(folder).rglob('sentencepiece.model'))))
-                      engine=ctranslate2.Translator(str(next(Path(folder).rglob('model.bin')).parent),device='cpu')
-                      output=[]
-                      for line in txt.splitlines():
-                          line=re.sub(r'^[-*•]\s+','',line.strip())
-                          if not line:continue
-                          tokens=sp.encode(line,out_type=str)
-                          for i in range(0,len(tokens),300):
-                              result=engine.translate_batch([tokens[i:i+300]],max_decoding_length=480)
-                              output.append('• '+sp.decode(result[0].hypotheses[0]))
-                      return '\n'.join(output)
+                  subprocess.run(['node','--input-type=module','-e',js],input=json.dumps(dict(src=src,txt=txt)).encode(),check=True)
+                  return json.loads(Path('out.json').read_text())
               if test:
                   for src,txt in [('pl','Poprawiono wyświetlanie ubrań w 34 pakietach.'),('en','Fixed a problem with 34 packages.')]:
-                      result=translate(src,txt)
+                      _,result=translate(src,txt)
                       print(src,result)
                       assert '34' in result and txt not in result
                   return
-              lang='pl' if pl else 'en' if en else langdetect.detect(body)
-              if lang not in ('pl','en'):lang='pl' if re.search('[ąćęłńóśźż]',body.lower()) else 'en'
               original=pl or en or body
-              translated=translate(lang,original)
+              lang,translated=translate('pl' if pl else 'en' if en else None,original)
               emit([original,translated] if lang=='pl' else [translated,original])
           main()
 
