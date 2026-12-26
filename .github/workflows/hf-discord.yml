@@ -40,6 +40,7 @@ jobs:
                   if pl and en:return emit([pl,en])
                   if len(body)>9000:raise ValueError('Shorten the release description')
               subprocess.run([sys.executable,'-m','pip','install','--break-system-packages','--user','-q','ctranslate2==4.6.0','sentencepiece==0.2.1','langdetect==1.0.9'],check=True)
+              import site;site.addsitedir(site.getusersitepackages())
               import ctranslate2,sentencepiece,langdetect
               langdetect.DetectorFactory.seed=0
               def translate(src,txt):
@@ -71,6 +72,7 @@ jobs:
               translated=translate(lang,original)
               emit([original,translated] if lang=='pl' else [translated,original])
           main()
+
 
 
   announce:
