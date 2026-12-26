@@ -249,7 +249,7 @@
         inset -3px 0 6px rgba(155, 120, 220, 0.35),
         0 6px 0 #4a6fa5,
         0 12px 24px rgba(74, 111, 165, 0.28),
-        0 6px 18px rgba(230, 82, 163, 0.22);
+        0 6px 18px rgba(var(--bezel-glow, 230, 82, 163), 0.22);
       text-decoration: none;
       color: inherit;
       cursor: pointer;
@@ -375,7 +375,7 @@
         inset -3px 0 6px rgba(155, 120, 220, 0.4),
         0 10px 0 #4a6fa5,
         0 18px 32px rgba(74, 111, 165, 0.32),
-        0 10px 24px rgba(230, 82, 163, 0.34);
+        0 10px 24px rgba(var(--bezel-glow, 230, 82, 163), 0.34);
     }
     .btn-outer-bezel:hover .hexy-download-btn {
       filter: brightness(1.04);
@@ -397,13 +397,13 @@
         inset 0 -2px 4px rgba(74, 100, 180, 0.52),
         0 2px 0 #4a6fa5,
         0 5px 12px rgba(74, 111, 165, 0.32),
-        0 3px 10px rgba(230, 82, 163, 0.24);
+        0 3px 10px rgba(var(--bezel-glow, 230, 82, 163), 0.24);
       transition: transform 0.08s ease, box-shadow 0.08s ease;
     }
     .btn-outer-bezel:active .hexy-download-btn {
       transform: translateY(2px) scale(0.985);
       box-shadow:
-        inset 0 4px 8px rgba(160, 25, 90, 0.36),
+        inset 0 4px 8px rgba(var(--press-shade, 160, 25, 90), 0.36),
         inset 0 -2px 4px rgba(255, 255, 255, 0.35);
     }
     html[lang="de"] .hexy-download-btn {
@@ -502,7 +502,7 @@
       color: #fff;
       text-decoration: none;
       overflow: hidden;
-      box-shadow: 0 8px 20px rgba(88,101,242,.35);
+      box-shadow: 0 8px 20px rgba(var(--discord-glow, 88,101,242),.35);
       transition: transform .25s cubic-bezier(.34,1.56,.64,1), box-shadow .25s ease, border-radius .25s ease;
     }
     .discord-square-btn::before {
@@ -516,12 +516,12 @@
     .discord-square-btn:hover {
       transform: translateY(-4px) scale(1.06);
       border-radius: 20px;
-      box-shadow: 0 14px 28px rgba(88,101,242,.55);
+      box-shadow: 0 14px 28px rgba(var(--discord-glow, 88,101,242),.55);
     }
     .discord-square-btn:hover::before { transform: translateX(100%); }
     .discord-square-btn:active {
       transform: translateY(-1px) scale(.97);
-      box-shadow: 0 6px 14px rgba(88,101,242,.4);
+      box-shadow: 0 6px 14px rgba(var(--discord-glow, 88,101,242),.4);
     }
     .discord-square-btn:focus-visible { outline: 3px solid white; outline-offset: 3px; }
     .discord-icon {
@@ -553,9 +553,9 @@
       --input-placeholder: #8ca0c9;
       --input-shadow: 0 4px 14px rgba(84, 120, 200, 0.16);
 
-      --btn-pink-top: #ffb2dc;
-      --btn-pink-mid: #ff85c9;
-      --btn-pink-bottom: #ee6dbd;
+      --btn-top: #ffb2dc;
+      --btn-mid: #ff85c9;
+      --btn-bottom: #ee6dbd;
       --btn-border-outer: #5584db;
 
       /* Zmienne przełącznika motywu */
@@ -567,6 +567,9 @@
 
     /* ===== CIEMNY MOTYW ===== */
     body.dark-theme {
+      --press-shade: 12, 38, 111;
+      --discord-glow: 53,170,255;
+      --bezel-glow: 62, 174, 255;
       --bg-top: #151b36;
       --bg-mid: #1d2247;
       --bg-bottom: #261e4a;
@@ -580,15 +583,15 @@
       --input-placeholder: #8ea2d6;
       --input-shadow: 0 4px 14px rgba(0, 0, 0, 0.3);
 
-      --btn-pink-top: #ffa6d6;
-      --btn-pink-mid: #ff7cc3;
-      --btn-pink-bottom: #e866b8;
-      --btn-border-outer: #2b4e9e;
+      --btn-top: #78dbff;
+      --btn-mid: #368adf;
+      --btn-bottom: #445cc4;
+      --btn-border-outer: #598dde;
 
       /* Zmienne przełącznika motywu */
       --toggle-bg: rgba(26, 33, 68, 0.62);
       --toggle-border: rgba(135, 168, 255, 0.28);
-      --toggle-icon: #f5d8ff;
+      --toggle-icon: #bdefff;
       --toggle-shadow: 0 4px 14px rgba(0, 0, 0, 0.28);
     }
     .theme-toggle {
@@ -686,7 +689,7 @@
       padding: 0 30px;
       border-radius: 999px;
       border: 2.5px solid #ffffff;
-      background: linear-gradient(180deg, var(--btn-pink-top) 0%, var(--btn-pink-mid) 52%, var(--btn-pink-bottom) 100%);
+      background: linear-gradient(180deg, var(--btn-top) 0%, var(--btn-mid) 52%, var(--btn-bottom) 100%);
       color: #ffffff;
       font-family: 'Fredoka', sans-serif;
       font-size: 1rem;
@@ -783,6 +786,25 @@
     .dark-theme #hf-depthStroke stop:nth-child(2) { stop-color: #2f74a0; }
     .dark-theme #hf-depthStroke stop:nth-child(3) { stop-color: #1a5278; }
     .dark-theme .hf-boot-decor { opacity: 0.23; }
+    .dark-theme .beta-gate button {
+      text-shadow: 0 2px 2px #153d89;
+      box-shadow: 0 0 0 2.5px var(--btn-border-outer), 0 6px 18px #3baaff59,
+                  inset 0 -3px 0 #173f9680;
+    }
+    .dark-theme .btn-outer-bezel {
+      border-color: #428bce;
+      background: linear-gradient(180deg, #e1fbff, #87dcff 30%, #70bdec 54%, #809ff7 78%, #4976ca);
+    }
+    .dark-theme .hexy-download-btn {
+      background: linear-gradient(180deg, var(--btn-top), var(--btn-mid) 50%, var(--btn-bottom));
+      text-shadow: 0 2px 3px #153d89;
+      box-shadow: inset 0 3px 4px #ffffffd9, inset 0 -6px 10px #95e0ff61,
+                  inset 0 -2px 5px #143b9952, 0 2px 4px #2254b542;
+    }
+    .dark-theme .btn-icon { filter: drop-shadow(0 2px 2px #153d8980); }
+    .dark-theme .discord-square-btn {
+      background: linear-gradient(135deg, #43b9ed, #426bd7 80%);
+    }
   </style>
 </head>
 <body>
