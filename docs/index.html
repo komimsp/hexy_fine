@@ -434,33 +434,6 @@
       gap: 8px;
       width: 100%;
     }
-    .beta-gate input {
-      flex: 1;
-      min-width: 0;
-      height: 48px;
-      padding: 0 16px;
-      border: 3px solid #fff9ff;
-      border-radius: 999px;
-      outline: 3px solid #69afff;
-      background: rgba(255, 255, 255, 0.88);
-      color: #4d5d9a;
-      font: 700 16px/1 Fredoka, "Segoe UI", sans-serif;
-      letter-spacing: 0.08em;
-      text-align: center;
-      text-transform: uppercase;
-    }
-    .beta-gate button {
-      height: 48px;
-      padding: 0 18px;
-      border: 3px solid #fff9ff;
-      border-radius: 999px;
-      outline: 3px solid #d9a7f2;
-      background: linear-gradient(180deg, #ffd0ea 0%, #ff9dcf 42%, #f07ab8 100%);
-      color: #fff;
-      font: 700 16px/1 Fredoka, "Segoe UI", sans-serif;
-      cursor: pointer;
-      box-shadow: 0 5px 0 #7eb4f2;
-    }
     .beta-status {
       min-height: 18px;
       margin: 0;
@@ -566,9 +539,239 @@
     @media (prefers-reduced-motion: reduce) {
       .discord-square-btn, .discord-square-btn::before, .discord-icon { transition: none; }
     }
+    :root {
+      --bg-top: #dcecff;
+      --bg-mid: #e6e9ff;
+      --bg-bottom: #f3e4ff;
+      --glow-1: rgba(255, 255, 255, 0.7);
+      --glow-2: rgba(255, 190, 230, 0.35);
+
+      --text-main: #3e528a;
+      --input-bg: #ffffff;
+      --input-border: #6694e8;
+      --input-text: #45588c;
+      --input-placeholder: #8ca0c9;
+      --input-shadow: 0 4px 14px rgba(84, 120, 200, 0.16);
+
+      --btn-pink-top: #ffb2dc;
+      --btn-pink-mid: #ff85c9;
+      --btn-pink-bottom: #ee6dbd;
+      --btn-border-outer: #5584db;
+
+      /* Zmienne przełącznika motywu */
+      --toggle-bg: rgba(255, 255, 255, 0.68);
+      --toggle-border: rgba(102, 148, 232, 0.42);
+      --toggle-icon: #5579c7;
+      --toggle-shadow: 0 4px 12px rgba(96, 130, 210, 0.18);
+    }
+
+    /* ===== CIEMNY MOTYW ===== */
+    body.dark-theme {
+      --bg-top: #151b36;
+      --bg-mid: #1d2247;
+      --bg-bottom: #261e4a;
+      --glow-1: rgba(114, 152, 255, 0.14);
+      --glow-2: rgba(255, 128, 198, 0.12);
+
+      --text-main: #dce4ff;
+      --input-bg: rgba(20, 26, 56, 0.85);
+      --input-border: #6b9bff;
+      --input-text: #f4f7ff;
+      --input-placeholder: #8ea2d6;
+      --input-shadow: 0 4px 14px rgba(0, 0, 0, 0.3);
+
+      --btn-pink-top: #ffa6d6;
+      --btn-pink-mid: #ff7cc3;
+      --btn-pink-bottom: #e866b8;
+      --btn-border-outer: #2b4e9e;
+
+      /* Zmienne przełącznika motywu */
+      --toggle-bg: rgba(26, 33, 68, 0.62);
+      --toggle-border: rgba(135, 168, 255, 0.28);
+      --toggle-icon: #f5d8ff;
+      --toggle-shadow: 0 4px 14px rgba(0, 0, 0, 0.28);
+    }
+    .theme-toggle {
+      position: fixed;
+      top: 20px;
+      right: 20px;
+      z-index: 10;
+      width: 44px;
+      height: 44px;
+      border-radius: 999px;
+      border: 2px solid var(--toggle-border);
+      background: var(--toggle-bg);
+      color: var(--toggle-icon);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.35),
+        var(--toggle-shadow);
+      transition:
+        background 0.3s ease,
+        border-color 0.3s ease,
+        color 0.3s ease,
+        transform 0.18s ease,
+        box-shadow 0.2s ease;
+    }
+
+    .theme-toggle:hover {
+      transform: translateY(-1px) scale(1.05);
+      border-color: var(--input-border);
+    }
+
+    .theme-toggle:active {
+      transform: translateY(1px) scale(0.95);
+    }
+
+    .theme-toggle svg {
+      width: 20px;
+      height: 20px;
+      position: absolute;
+      transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1), opacity 0.25s ease;
+    }
+
+    /* Jasny motyw -> pokazujemy księżyc */
+    .theme-toggle .icon-sun {
+      opacity: 0;
+      transform: rotate(-90deg) scale(0.5);
+    }
+    .theme-toggle .icon-moon {
+      opacity: 1;
+      transform: rotate(0deg) scale(1);
+    }
+
+    /* Ciemny motyw -> pokazujemy słońce */
+    body.dark-theme .theme-toggle .icon-sun {
+      opacity: 1;
+      transform: rotate(0deg) scale(1);
+    }
+    body.dark-theme .theme-toggle .icon-moon {
+      opacity: 0;
+      transform: rotate(90deg) scale(0.5);
+    }
+    .beta-gate input {
+      width: min(220px, 100%);
+      height: 46px;
+      padding: 0 20px;
+      border-radius: 999px;
+      border: 2.5px solid var(--input-border);
+      background: var(--input-bg);
+      color: var(--input-text);
+      font-family: 'Fredoka', sans-serif;
+      font-size: 1rem;
+      font-weight: 600;
+      text-align: center;
+      letter-spacing: 1px;
+      outline: none;
+      box-shadow: var(--input-shadow);
+      transition: background 0.3s ease, border-color 0.2s, color 0.3s ease, box-shadow 0.2s;
+    }
+
+    .beta-gate input::placeholder {
+      color: var(--input-placeholder);
+    }
+
+    .beta-gate input:focus {
+      box-shadow: 0 0 0 4px rgba(107, 155, 255, 0.22), var(--input-shadow);
+    }
+
+    .beta-gate button {
+      position: relative;
+      height: 46px;
+      padding: 0 30px;
+      border-radius: 999px;
+      border: 2.5px solid #ffffff;
+      background: linear-gradient(180deg, var(--btn-pink-top) 0%, var(--btn-pink-mid) 52%, var(--btn-pink-bottom) 100%);
+      color: #ffffff;
+      font-family: 'Fredoka', sans-serif;
+      font-size: 1rem;
+      font-weight: 700;
+      letter-spacing: 0.3px;
+      cursor: pointer;
+      overflow: hidden;
+      text-shadow: 0 2px 0 rgba(164, 52, 118, 0.5);
+      box-shadow:
+        0 0 0 2.5px var(--btn-border-outer),
+        0 6px 18px rgba(255, 110, 190, 0.38),
+        inset 0 -3px 0 rgba(196, 62, 145, 0.35);
+      transition: transform 0.15s ease, box-shadow 0.2s ease, filter 0.15s ease;
+    }
+
+    .beta-gate button::before {
+      content: '';
+      position: absolute;
+      top: 4px;
+      left: 12px;
+      right: 12px;
+      height: 42%;
+      border-radius: 999px;
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.62) 0%, rgba(255, 255, 255, 0.08) 100%);
+      pointer-events: none;
+    }
+
+    .beta-gate button:hover {
+      transform: translateY(-2px) scale(1.03);
+      filter: brightness(1.05);
+    }
+
+    .beta-gate button:active {
+      transform: translateY(1px) scale(0.98);
+    }
+  
+    body.dark-theme {
+      color-scheme: dark;
+      background-image: linear-gradient(125deg, var(--bg-top), var(--bg-mid), var(--bg-bottom), #19294c);
+    }
+    body.dark-theme::before {
+      background: radial-gradient(ellipse at 48% 38%, var(--glow-1), transparent 55%),
+                  radial-gradient(ellipse at 55% 65%, var(--glow-2), transparent 54%);
+    }
+    body { overflow-y: auto; overflow-x: hidden; }
+    .theme-toggle { padding: 0; top: max(16px, env(safe-area-inset-top)); right: max(20px, env(safe-area-inset-right)); }
+    .theme-toggle:focus-visible, .beta-gate button:focus-visible {
+      outline: 3px solid var(--text-main); outline-offset: 5px;
+    }
+    .beta-gate { width: min(440px, 100%); gap: 14px; }
+    .beta-row { justify-content: center; flex-wrap: wrap; gap: 14px; }
+    .beta-gate input { text-transform: uppercase; }
+    .beta-gate button { display: grid; place-items: center; isolation: isolate; }
+    .beta-gate button::before { z-index: -1; }
+    .beta-gate label { color: var(--text-main); }
+    .dark-theme :is(.beta-gate label, .download-note) { color: var(--text-main); text-shadow: 0 2px 4px #0e1233; }
+    .dark-theme .beta-status { color: #ffadd7; }
+    .dark-theme .beta-status.is-ok { color: #87f4cb; }
+    @media (max-width: 470px) {
+      .theme-toggle { right: 12px; top: max(12px, env(safe-area-inset-top)); }
+      .page { padding-block: 70px 82px; }
+      .beta-row { flex-direction: column; }
+      .beta-gate button { width: min(220px, 100%); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .theme-toggle, .theme-toggle svg, .beta-gate button, .beta-gate input { transition: none; }
+      .theme-toggle:hover, .beta-gate button:hover { transform: none; }
+    }
   </style>
 </head>
 <body>
+  <script>
+    try { document.body.classList.toggle("dark-theme", localStorage.getItem("hexy-theme") === "dark"); } catch {}
+  </script>
+  <button type="button" class="theme-toggle" id="themeToggle" aria-label="Przełącz motyw" title="Zmień motyw">
+    <!-- Ikonka księżyca (tryb jasny -> kliknij, by włączyć ciemny) -->
+    <svg aria-hidden="true" class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+    </svg>
+    <!-- Ikonka słońca (tryb ciemny -> kliknij, by włączyć jasny) -->
+    <svg aria-hidden="true" class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="12" cy="12" r="4"/>
+      <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+    </svg>
+  </button>
   <div class="hf-boot-decor" aria-hidden="true">
     <div class="hf-boot-hex h1"></div>
     <div class="hf-boot-hex h2"></div>
@@ -758,10 +961,28 @@
       return "en";
     }
 
+    const themeToggle = document.getElementById("themeToggle");
+    function refreshThemeLabel() {
+      const dark = document.body.classList.contains("dark-theme");
+      const labels = {
+        pl: ["Włącz ciemny motyw", "Włącz jasny motyw"],
+        de: ["Dunkles Design aktivieren", "Helles Design aktivieren"],
+        en: ["Switch to dark mode", "Switch to light mode"]
+      };
+      themeToggle.title = labels[document.documentElement.lang][Number(dark)];
+      themeToggle.setAttribute("aria-label", themeToggle.title);
+    }
+    themeToggle.addEventListener("click", () => {
+      const dark = document.body.classList.toggle("dark-theme");
+      refreshThemeLabel();
+      try { localStorage.setItem("hexy-theme", dark ? "dark" : "light"); } catch {}
+    });
+
     function applyPageLang() {
       const lang = detectPageLang();
       const copy = PAGE_I18N[lang] || PAGE_I18N.en;
       document.documentElement.lang = lang;
+      refreshThemeLabel();
       const discord = document.querySelector(".discord-square-btn");
       discord.title = {pl:"Dołącz do Discorda",en:"Join our Discord",de:"Unserem Discord beitreten"}[lang];
       discord.setAttribute("aria-label", discord.title);
