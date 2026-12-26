@@ -755,6 +755,34 @@
       .theme-toggle, .theme-toggle svg, .beta-gate button, .beta-gate input { transition: none; }
       .theme-toggle:hover, .beta-gate button:hover { transform: none; }
     }
+    .dark-theme .brand-logo {
+      --blue-outer: #69d1ed;
+      --blue-depth: #286ea8;
+      --purple-outline: #6075d1;
+      --purple-soft: #8199e2;
+      --white: #eaf7ff;
+      --heart-grad-1: #e8fbff;
+      --heart-grad-2: #7ed4f0;
+      --heart-grad-3: #3aafd0;
+      --hexy-grad-1: #ddf6ff;
+      --hexy-grad-2: #85cfee;
+      --hexy-grad-3: #3da6c9;
+      --fine-grad-1: #e4f4ff;
+      --fine-grad-2: #8199e2;
+      --fine-grad-3: #4d9fce;
+      --holo-opacity: 0.8;
+    }
+    .dark-theme .brand-logo :is(.txt-depth-lip, .heart-depth-lip) {
+      fill: #1b527c;
+      stroke: #17486e;
+    }
+    .dark-theme #hf-depthFill stop:nth-child(1) { stop-color: #7ec8e6; }
+    .dark-theme #hf-depthFill stop:nth-child(2) { stop-color: #3d86b4; }
+    .dark-theme #hf-depthFill stop:nth-child(3) { stop-color: #1f5f8c; }
+    .dark-theme #hf-depthStroke stop:nth-child(1) { stop-color: #6eb8d8; }
+    .dark-theme #hf-depthStroke stop:nth-child(2) { stop-color: #2f74a0; }
+    .dark-theme #hf-depthStroke stop:nth-child(3) { stop-color: #1a5278; }
+    .dark-theme .hf-boot-decor { opacity: 0.23; }
   </style>
 </head>
 <body>
