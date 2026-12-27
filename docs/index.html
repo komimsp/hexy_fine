@@ -805,6 +805,203 @@
     .dark-theme .discord-square-btn {
       background: linear-gradient(135deg, #43b9ed, #426bd7 80%);
     }
+#hf-info .note-wrapper {
+            position: relative;
+            max-width: 490px;
+            width: 100%;
+            z-index: 1;
+        }
+
+        #hf-info .note-wrapper::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: #ffeef6;
+            border-radius: 16px;
+            transform: rotate(3.2deg) translate(8px, 6px);
+            box-shadow: 0 12px 30px rgba(190, 24, 93, 0.08);
+            border: 1px solid #fbcfe8;
+            z-index: -1;
+            transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        #hf-info .note-wrapper:hover::before {
+            transform: rotate(1.5deg) translate(4px, 4px);
+        }
+
+        /* Główna karteczka */
+        #hf-info .pinned-note {
+            position: relative;
+            background: rgba(255, 255, 255, 0.96);
+            backdrop-filter: blur(8px);
+            padding: 46px 34px 32px;
+            border-radius: 16px;
+            border: 1px solid #fce7f3;
+            box-shadow: 
+                0 20px 40px rgba(131, 24, 67, 0.10),
+                0 4px 12px rgba(0, 0, 0, 0.03),
+                inset 0 0 0 6px #fff8fb;
+            transform: rotate(-1.5deg);
+            transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.4s ease;
+        }
+
+        #hf-info .note-wrapper:hover .pinned-note {
+            transform: rotate(0deg) translateY(-6px);
+            box-shadow: 
+                0 28px 50px rgba(131, 24, 67, 0.14),
+                0 8px 18px rgba(0, 0, 0, 0.04),
+                inset 0 0 0 6px #fff8fb;
+        }
+
+        /* Efekt taśmy ozdobnej (Washi Tape) na górze */
+        #hf-info .washi-tape {
+            position: absolute;
+            top: -16px;
+            left: 50%;
+            transform: translateX(-50%) rotate(-1.5deg);
+            width: 130px;
+            height: 32px;
+            background: repeating-linear-gradient(
+                -45deg,
+                rgba(255, 182, 213, 0.72),
+                rgba(255, 182, 213, 0.72) 8px,
+                rgba(255, 224, 238, 0.72) 8px,
+                rgba(255, 224, 238, 0.72) 16px
+            );
+            border-left: 2px dotted rgba(255, 255, 255, 0.8);
+            border-right: 2px dotted rgba(255, 255, 255, 0.8);
+            box-shadow: 0 3px 8px rgba(190, 24, 93, 0.12);
+            z-index: 3;
+            backdrop-filter: blur(2px);
+        }
+
+        /* Mała perełkowa pinezka na taśmie */
+        #hf-info .pin {
+            position: absolute;
+            top: -8px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 16px;
+            height: 16px;
+            background: radial-gradient(circle at 35% 30%, #ff99c2, #e11d48);
+            border-radius: 50%;
+            box-shadow: 
+                0 3px 5px rgba(136, 19, 55, 0.35),
+                inset 0 -2px 3px rgba(0, 0, 0, 0.15);
+            z-index: 4;
+        }
+
+        #hf-info .pin::before {
+            content: '';
+            position: absolute;
+            top: 3px;
+            left: 4px;
+            width: 5px;
+            height: 5px;
+            background: rgba(255, 255, 255, 0.8);
+            border-radius: 50%;
+        }
+
+        /* Nagłówek z ikonką tarczy w kółku */
+        #hf-info .header {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            margin-bottom: 18px;
+        }
+
+        #hf-info .icon-badge {
+            flex-shrink: 0;
+            width: 46px;
+            height: 46px;
+            background: linear-gradient(135deg, #ffe4e6, #fce7f3);
+            border: 1px solid #fbcfe8;
+            border-radius: 14px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 1.45rem;
+            box-shadow: 0 4px 10px rgba(219, 39, 119, 0.12);
+        }
+
+        #hf-info h2 {
+            color: #3b1d2e;
+            font-size: 1.25rem;
+            line-height: 1.35;
+            font-weight: 700;
+            letter-spacing: -0.01em;
+        }
+
+        #hf-info p {
+            color: #5c4352;
+            font-size: 0.98rem;
+            line-height: 1.65;
+            margin-bottom: 16px;
+        }
+
+        #hf-info p strong {
+            color: #9d174d;
+            font-weight: 700;
+        }
+
+        /* Wyróżniona ramka */
+        #hf-info .highlight {
+            position: relative;
+            background: linear-gradient(135deg, #fff1f2 0%, #fdf2f8 100%);
+            border: 1px solid #fbcfe8;
+            border-left: 4px solid #ec4899;
+            padding: 14px 16px;
+            border-radius: 10px;
+            font-size: 0.93rem;
+            line-height: 1.55;
+            color: #4c233a;
+            margin: 18px 0 20px;
+            box-shadow: 0 4px 12px rgba(236, 72, 153, 0.06);
+        }
+
+        /* Stopka z hasłem */
+        #hf-info .footer-tagline {
+            margin-top: 20px;
+            padding-top: 16px;
+            border-top: 1.5px dashed #f9a8d4;
+            font-weight: 700;
+            font-size: 1.05rem;
+            color: #be185d;
+            text-align: center;
+            margin-bottom: 0;
+            letter-spacing: 0.01em;
+        }
+
+        #hf-info .footer-pill {
+            display: inline-block;
+            background: #fdf2f8;
+            border: 1px solid #fbcfe8;
+            padding: 6px 16px;
+            border-radius: 999px;
+            box-shadow: 0 2px 6px rgba(190, 24, 93, 0.06);
+        }
+    
+#hf-info{width:min(490px,94%);font-family:Fredoka,"Segoe UI",sans-serif;isolation:isolate;margin:3px 0 12px}
+#hf-info .note-wrapper{width:100%;margin:0;position:relative;isolation:isolate}
+#hf-info .pinned-note{padding:24px 22px 18px;transform:rotate(-.7deg)}
+#hf-info .note-wrapper::before{transform:rotate(1.7deg) translate(4px,4px)}
+#hf-info .header{list-style:none;margin:0;cursor:pointer;gap:12px}
+#hf-info summary::-webkit-details-marker{display:none}
+#hf-info summary:focus-visible{outline:3px solid #ac54c2;outline-offset:4px;border-radius:10px}
+#hf-info summary::after{content:'';flex:none;width:9px;height:9px;border:solid #be4488;border-width:0 3px 3px 0;transform:rotate(45deg);margin:0 6px 4px auto}
+#hf-info [open] summary::after{transform:rotate(225deg);margin-bottom:-4px}
+#hf-info h2{font-size:clamp(16px,3vw,18px);margin:0}
+#hf-info .icon-badge{width:38px;height:38px;font-size:21px}
+#hf-info p{margin:14px 0 0}#hf-info :is(p:not(.footer-tagline),.highlight){font-family:"Segoe UI",sans-serif;font-weight:500}
+#hf-info .highlight{margin:12px 0}
+#hf-info .footer-pill{white-space:normal}
+.dark-theme #hf-info .pinned-note{background:#242952;border-color:#96abed;box-shadow:0 12px 30px #10102b66,inset 0 0 0 5px #303768}
+.dark-theme #hf-info .note-wrapper::before,.dark-theme #hf-info .icon-badge{background:#414b86;border-color:#8ba4ef}
+.dark-theme #hf-info .washi-tape,.dark-theme #hf-info .pin{filter:hue-rotate(260deg)}
+.dark-theme #hf-info :is(h2,p){color:#f5f4ff}
+.dark-theme #hf-info :is(.highlight,.footer-pill){background:#323e71;color:#e3f3ff;border-color:#88cbff}
+.dark-theme #hf-info summary::after{border-color:#88cbff}
+@media(max-width:720px){.page{padding-bottom:100px}#hf-info .pinned-note{padding:24px 15px 16px}}
   </style>
 </head>
 <body>
@@ -955,6 +1152,11 @@
         <span class="download-divider-line"></span>
       </div>
     </div>
+    <aside id="hf-info"><div class="note-wrapper"><details class="pinned-note">
+      <summary class="header"><span class="washi-tape" aria-hidden="true"></span><span class="pin" aria-hidden="true"></span><span class="icon-badge" aria-hidden="true">🛡️</span><h2 data-info>Dlaczego Windows wyświetla ostrzeżenie?</h2></summary>
+      <p data-info>Instalator Hexy Fine nie ma jeszcze podpisu cyfrowego. Dlatego Microsoft Defender SmartScreen może wyświetlić ostrzeżenie o nierozpoznanej aplikacji.</p><div class="highlight" data-info>Samo ostrzeżenie nie oznacza wykrycia wirusa. Pobieraj Hexy Fine tylko przez oficjalną stronę hexyfine.cc.</div>
+      <p class="footer-tagline"><span class="footer-pill" data-info>Tworzymy stylizacje, nie wirusy! 💗</span></p>
+    </details></div></aside>
   </main>
 
   <a href="https://discord.gg/yMPmwczZkU" target="_blank" rel="noopener noreferrer" class="discord-square-btn" aria-label="Dołącz do Discorda">
@@ -1032,6 +1234,9 @@
       const lang = detectPageLang();
       const copy = PAGE_I18N[lang] || PAGE_I18N.en;
       document.documentElement.lang = lang;
+      const info={"pl": ["Dlaczego Windows wyświetla ostrzeżenie?", "Instalator Hexy Fine nie ma jeszcze podpisu cyfrowego. Dlatego Microsoft Defender SmartScreen może wyświetlić ostrzeżenie o nierozpoznanej aplikacji.", "Samo ostrzeżenie nie oznacza wykrycia wirusa. Pobieraj Hexy Fine tylko przez oficjalną stronę hexyfine.cc.", "Tworzymy stylizacje, nie wirusy! 💗"], "en": ["Why does Windows show a warning?", "The Hexy Fine installer isn’t digitally signed yet. Microsoft Defender SmartScreen may therefore flag it as an unrecognized app.", "This warning alone doesn’t mean a virus was detected. Always download Hexy Fine through our official website, hexyfine.cc.", "We create outfits, not viruses! 💗"], "de": ["Warum zeigt Windows eine Warnung an?", "Das Installationsprogramm von Hexy Fine ist noch nicht digital signiert. Deshalb kann Microsoft Defender SmartScreen vor einer unbekannten App warnen.", "Diese Warnung allein bedeutet keinen Virenfund. Lade Hexy Fine nur über unsere offizielle Website hexyfine.cc herunter.", "Wir kreieren Outfits, keine Viren! 💗"]};
+      document.querySelectorAll("#hf-info [data-info]").forEach((el,i)=>el.textContent=(info[lang]||info.en)[i]);
+
       refreshThemeLabel();
       const discord = document.querySelector(".discord-square-btn");
       discord.title = {pl:"Dołącz do Discorda",en:"Join our Discord",de:"Unserem Discord beitreten"}[lang];
