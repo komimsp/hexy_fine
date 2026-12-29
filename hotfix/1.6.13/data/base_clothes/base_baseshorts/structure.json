@@ -1,0 +1,471 @@
+{
+  "cancelAnimationsBehaviour": 0,
+  "Layer": "BottomsTight",
+  "TesterGender": 0,
+  "UseSpineCarriableRotateTimeline": 0,
+  "Name": "baseshorts",
+  "bones": [],
+  "slots": [
+    {
+      "name": "baseshorts.BaseShorts_LeftUpperLeg_col1",
+      "bone": "LeftUpperLeg",
+      "attachment": "BaseShorts_LeftUpperLeg_col1",
+      "position": "LEFT_UPPER_LEG",
+      "color1": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      },
+      "color2": {
+        "r": 0.0,
+        "g": 0.0,
+        "b": 0.0,
+        "a": 1.0
+      },
+      "blendMode": 0
+    },
+    {
+      "name": "baseshorts.BaseShorts_LeftUpperLeg_nocol",
+      "bone": "LeftUpperLeg",
+      "attachment": "BaseShorts_LeftUpperLeg_nocol",
+      "position": "baseshorts.BaseShorts_LeftUpperLeg_col1",
+      "color1": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      },
+      "color2": {
+        "r": 0.0,
+        "g": 0.0,
+        "b": 0.0,
+        "a": 1.0
+      },
+      "blendMode": 0
+    },
+    {
+      "name": "baseshorts.BaseShorts_HipsTight_col1",
+      "bone": "Hips",
+      "attachment": "BaseShorts_HipsTight_col1",
+      "position": "BODY_LOWER",
+      "color1": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      },
+      "color2": {
+        "r": 0.0,
+        "g": 0.0,
+        "b": 0.0,
+        "a": 1.0
+      },
+      "blendMode": 0
+    },
+    {
+      "name": "baseshorts.BaseShorts_HipsTight_nocol",
+      "bone": "Hips",
+      "attachment": "_Scene/Girl/BaseShorts_HipsTight_nocol",
+      "position": "baseshorts.BaseShorts_HipsTight_col1",
+      "color1": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      },
+      "color2": {
+        "r": 0.0,
+        "g": 0.0,
+        "b": 0.0,
+        "a": 1.0
+      },
+      "blendMode": 0
+    },
+    {
+      "name": "baseshorts.BaseShorts_RightUpperLeg_col1",
+      "bone": "RightUpperLeg",
+      "attachment": "BaseShorts_RightUpperLeg_col1",
+      "position": "RIGHT_UPPER_LEG",
+      "color1": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      },
+      "color2": {
+        "r": 0.0,
+        "g": 0.0,
+        "b": 0.0,
+        "a": 1.0
+      },
+      "blendMode": 0
+    },
+    {
+      "name": "baseshorts.BaseShorts_RightUpperLeg_nocol",
+      "bone": "RightUpperLeg",
+      "attachment": "BaseShorts_RightUpperLeg_nocol",
+      "position": "baseshorts.BaseShorts_RightUpperLeg_col1",
+      "color1": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      },
+      "color2": {
+        "r": 0.0,
+        "g": 0.0,
+        "b": 0.0,
+        "a": 1.0
+      },
+      "blendMode": 0
+    }
+  ],
+  "slotOrder": [],
+  "iks": [],
+  "transforms": [],
+  "paths": [],
+  "skins": [
+    {
+      "name": "default",
+      "slots": [
+        {
+          "name": "baseshorts.BaseShorts_RightUpperLeg_col1",
+          "attachments": [
+            {
+              "name": "BaseShorts_RightUpperLeg_col1",
+              "key": "BaseShorts_RightUpperLeg_col1",
+              "path": "baseshorts/BaseShorts_RightUpperLeg_col1",
+              "bakeGroupName": "baseshorts|RightUpperLeg",
+              "attachmentType": 0,
+              "x": 5.860000133514404,
+              "y": -0.9900000095367432,
+              "scaleX": 0.20000000298023224,
+              "scaleY": 0.20000000298023224,
+              "rotation": 89.30999755859375,
+              "width": 225.0,
+              "height": 190.0,
+              "attachmentColor": {
+                "r": 0.800000011920929,
+                "g": 0.800000011920929,
+                "b": 0.800000011920929,
+                "a": 1.0
+              },
+              "parent": "",
+              "deform": 0,
+              "uvs": [],
+              "vertices": [],
+              "triangles": [],
+              "hull": 0,
+              "edges": []
+            }
+          ]
+        },
+        {
+          "name": "baseshorts.BaseShorts_RightUpperLeg_nocol",
+          "attachments": [
+            {
+              "name": "BaseShorts_RightUpperLeg_nocol",
+              "key": "BaseShorts_RightUpperLeg_nocol",
+              "path": "baseshorts/BaseShorts_RightUpperLeg_nocol",
+              "bakeGroupName": "baseshorts|RightUpperLeg",
+              "attachmentType": 0,
+              "x": 5.860000133514404,
+              "y": -0.9900000095367432,
+              "scaleX": 0.20000000298023224,
+              "scaleY": 0.20000000298023224,
+              "rotation": 89.30999755859375,
+              "width": 225.0,
+              "height": 190.0,
+              "attachmentColor": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+              },
+              "parent": "",
+              "deform": 0,
+              "uvs": [],
+              "vertices": [],
+              "triangles": [],
+              "hull": 0,
+              "edges": []
+            }
+          ]
+        },
+        {
+          "name": "baseshorts.BaseShorts_HipsTight_col1",
+          "attachments": [
+            {
+              "name": "BaseShorts_HipsTight_col1",
+              "key": "BaseShorts_HipsTight_col1",
+              "path": "baseshorts/BaseShorts_HipsTight_col1",
+              "bakeGroupName": "baseshorts|HipsTight",
+              "attachmentType": 0,
+              "x": -4.269999980926514,
+              "y": 3.8399999141693115,
+              "scaleX": 0.20000000298023224,
+              "scaleY": 0.20000000298023224,
+              "rotation": -82.01000213623047,
+              "width": 370.0,
+              "height": 235.0,
+              "attachmentColor": {
+                "r": 0.800000011920929,
+                "g": 0.800000011920929,
+                "b": 0.800000011920929,
+                "a": 1.0
+              },
+              "parent": "",
+              "deform": 0,
+              "uvs": [],
+              "vertices": [],
+              "triangles": [],
+              "hull": 0,
+              "edges": []
+            }
+          ]
+        },
+        {
+          "name": "baseshorts.BaseShorts_HipsTight_nocol",
+          "attachments": [
+            {
+              "name": "_Scene/Girl/BaseShorts_HipsTight_nocol",
+              "key": "_Scene/Girl/BaseShorts_HipsTight_nocol",
+              "path": "baseshorts/_Scene/Girl/BaseShorts_HipsTight_nocol",
+              "bakeGroupName": "baseshorts|HipsTight",
+              "attachmentType": 0,
+              "x": -4.269999980926514,
+              "y": 3.8399999141693115,
+              "scaleX": 0.20000000298023224,
+              "scaleY": 0.20000000298023224,
+              "rotation": -82.01000213623047,
+              "width": 370.0,
+              "height": 235.0,
+              "attachmentColor": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+              },
+              "parent": "",
+              "deform": 0,
+              "uvs": [],
+              "vertices": [],
+              "triangles": [],
+              "hull": 0,
+              "edges": []
+            }
+          ]
+        },
+        {
+          "name": "baseshorts.BaseShorts_LeftUpperLeg_nocol",
+          "attachments": [
+            {
+              "name": "BaseShorts_LeftUpperLeg_nocol",
+              "key": "BaseShorts_LeftUpperLeg_nocol",
+              "path": "baseshorts/BaseShorts_LeftUpperLeg_nocol",
+              "bakeGroupName": "baseshorts|LeftUpperLeg",
+              "attachmentType": 0,
+              "x": 2.1700000762939453,
+              "y": 1.4199999570846558,
+              "scaleX": 0.20000000298023224,
+              "scaleY": 0.20000000298023224,
+              "rotation": 90.27999877929688,
+              "width": 240.0,
+              "height": 250.0,
+              "attachmentColor": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+              },
+              "parent": "",
+              "deform": 0,
+              "uvs": [],
+              "vertices": [],
+              "triangles": [],
+              "hull": 0,
+              "edges": []
+            }
+          ]
+        },
+        {
+          "name": "baseshorts.BaseShorts_LeftUpperLeg_col1",
+          "attachments": [
+            {
+              "name": "BaseShorts_LeftUpperLeg_col1",
+              "key": "BaseShorts_LeftUpperLeg_col1",
+              "path": "baseshorts/BaseShorts_LeftUpperLeg_col1",
+              "bakeGroupName": "baseshorts|LeftUpperLeg",
+              "attachmentType": 0,
+              "x": 2.1700000762939453,
+              "y": 1.4199999570846558,
+              "scaleX": 0.20000000298023224,
+              "scaleY": 0.20000000298023224,
+              "rotation": 90.27999877929688,
+              "width": 240.0,
+              "height": 250.0,
+              "attachmentColor": {
+                "r": 0.800000011920929,
+                "g": 0.800000011920929,
+                "b": 0.800000011920929,
+                "a": 1.0
+              },
+              "parent": "",
+              "deform": 0,
+              "uvs": [],
+              "vertices": [],
+              "triangles": [],
+              "hull": 0,
+              "edges": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "events": [],
+  "animations": [],
+  "MovementSpeedScaler": 1.0,
+  "slotGroups": [],
+  "atlasPages": [
+    {
+      "name": "baseshorts_hd.png",
+      "format": 6,
+      "minFilter": 1,
+      "magFilter": 1,
+      "uWrap": 1,
+      "vWrap": 1,
+      "width": 246,
+      "height": 292
+    }
+  ],
+  "atlasRegions": [
+    {
+      "pageIndex": 0,
+      "name": "baseshorts/BaseShorts_LeftUpperLeg_col1",
+      "x": 98,
+      "y": 192,
+      "width": 96,
+      "height": 100,
+      "u": 0.3983739912509918,
+      "v": 0.34246575832366943,
+      "u2": 0.7886179089546204,
+      "v2": 0.0,
+      "offsetX": 0.0,
+      "offsetY": 0.0,
+      "originalWidth": 96,
+      "originalHeight": 100,
+      "index": -1,
+      "rotate": 0,
+      "splits": [],
+      "pads": []
+    },
+    {
+      "pageIndex": 0,
+      "name": "baseshorts/BaseShorts_LeftUpperLeg_nocol",
+      "x": 0,
+      "y": 192,
+      "width": 96,
+      "height": 100,
+      "u": 0.0,
+      "v": 0.34246575832366943,
+      "u2": 0.39024388790130615,
+      "v2": 0.0,
+      "offsetX": 0.0,
+      "offsetY": 0.0,
+      "originalWidth": 96,
+      "originalHeight": 100,
+      "index": -1,
+      "rotate": 0,
+      "splits": [],
+      "pads": []
+    },
+    {
+      "pageIndex": 0,
+      "name": "baseshorts/BaseShorts_HipsTight_col1",
+      "x": 0,
+      "y": 96,
+      "width": 148,
+      "height": 94,
+      "u": 0.0,
+      "v": 0.6712328791618347,
+      "u2": 0.6016260385513306,
+      "v2": 0.3493150472640991,
+      "offsetX": 0.0,
+      "offsetY": 0.0,
+      "originalWidth": 148,
+      "originalHeight": 94,
+      "index": -1,
+      "rotate": 0,
+      "splits": [],
+      "pads": []
+    },
+    {
+      "pageIndex": 0,
+      "name": "baseshorts/_Scene/Girl/BaseShorts_HipsTight_nocol",
+      "x": 0,
+      "y": 0,
+      "width": 148,
+      "height": 94,
+      "u": 0.0,
+      "v": 1.0,
+      "u2": 0.6016260385513306,
+      "v2": 0.6780822277069092,
+      "offsetX": 0.0,
+      "offsetY": 0.0,
+      "originalWidth": 148,
+      "originalHeight": 94,
+      "index": -1,
+      "rotate": 0,
+      "splits": [],
+      "pads": []
+    },
+    {
+      "pageIndex": 0,
+      "name": "baseshorts/BaseShorts_RightUpperLeg_col1",
+      "x": 150,
+      "y": 78,
+      "width": 90,
+      "height": 76,
+      "u": 0.6097561120986938,
+      "v": 0.732876718044281,
+      "u2": 0.9756097793579102,
+      "v2": 0.4726027250289917,
+      "offsetX": 0.0,
+      "offsetY": 0.0,
+      "originalWidth": 90,
+      "originalHeight": 76,
+      "index": -1,
+      "rotate": 0,
+      "splits": [],
+      "pads": []
+    },
+    {
+      "pageIndex": 0,
+      "name": "baseshorts/BaseShorts_RightUpperLeg_nocol",
+      "x": 150,
+      "y": 0,
+      "width": 90,
+      "height": 76,
+      "u": 0.6097561120986938,
+      "v": 1.0,
+      "u2": 0.9756097793579102,
+      "v2": 0.7397260665893555,
+      "offsetX": 0.0,
+      "offsetY": 0.0,
+      "originalWidth": 90,
+      "originalHeight": 76,
+      "index": -1,
+      "rotate": 0,
+      "splits": [],
+      "pads": []
+    }
+  ],
+  "material": {
+    "m_FileID": 0,
+    "m_PathID": 44
+  },
+  "m_Name": "baseshorts_asset",
+  "scriptName": "SpineAttachmentAsset"
+}

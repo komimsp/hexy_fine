@@ -1,0 +1,326 @@
+{
+  "data/avatar_base/BaseAvatar.json": [
+    211597,
+    "3d64490dd0f4c1526d236b164091e490e4d185ef7ccf352db465345caa25c8ac"
+  ],
+  "data/avatar_base/BaseAvatar_hd.atlas.txt": [
+    18314,
+    "3cb42b363772c9c133d74d9c88bfffc04e66e74c5b9b1ebef6382fb419dfb5c5"
+  ],
+  "data/avatar_base/BaseAvatar_hd.png": [
+    423589,
+    "2e21e2b3b6767da5d28aaa38a8316737fa7f7f9a91732527c618197389e62708"
+  ],
+  "data/base_clothes/base_baseshorts/manifest.json": [
+    933,
+    "1494c2321ef29a1739f65a7ef9a9907fd14db13cd85899ac826fdfb126f290ca"
+  ],
+  "data/base_clothes/base_baseshorts/structure.json": [
+    12789,
+    "7c19ed217e2527c6f777b49474b371099bbff3190201ee5be670024c31cc5262"
+  ],
+  "data/base_clothes/base_baseshorts/texture_0.png": [
+    9966,
+    "2dd44832851fae650ae8bc78a07321b4df674381df38b6f8b92b780a6147d044"
+  ],
+  "data/base_clothes/base_baseshorts/texture_hd.png": [
+    9966,
+    "2dd44832851fae650ae8bc78a07321b4df674381df38b6f8b92b780a6147d044"
+  ],
+  "data/base_clothes/base_basetop/manifest.json": [
+    893,
+    "6b049df85276d51d9907a01cb30a69ddb875056b59ff14b5873f8ebf13db5d86"
+  ],
+  "data/base_clothes/base_basetop/structure.json": [
+    4559,
+    "1ee0322c02f2d7995bb3dfecee99442539411b60fdbf4713c620f1f97c2ca20a"
+  ],
+  "data/base_clothes/base_basetop/texture_0.png": [
+    8888,
+    "1f52fb027832405c540150e76204952c21a8604b2790e538d018eaf6499c6c25"
+  ],
+  "data/base_clothes/base_basetop/texture_hd.png": [
+    8888,
+    "1f52fb027832405c540150e76204952c21a8604b2790e538d018eaf6499c6c25"
+  ],
+  "data/base_clothes/base_boy_baseshorts/manifest.json": [
+    952,
+    "77ffc054a36f83dfada3e1414b085672492d134c3ad403a3b31fc9b6754732f8"
+  ],
+  "data/base_clothes/base_boy_baseshorts/structure.json": [
+    12260,
+    "e22a71c3a3cdd489b5aafa2ac4d40116ebaf6b2072f14319f7b56a55cfe9e9ee"
+  ],
+  "data/base_clothes/base_boy_baseshorts/texture_0.png": [
+    12386,
+    "31cb8932b815b8f4084f378099bd00757449dc4733a0b55153f27943e79402fe"
+  ],
+  "data/base_clothes/base_boy_baseshorts/texture_hd.png": [
+    12386,
+    "31cb8932b815b8f4084f378099bd00757449dc4733a0b55153f27943e79402fe"
+  ],
+  "data/beauty_item_names.json": [
+    108193,
+    "48a448dba59b2378ec4f8011c47bef7f7f887d8c8f103261f988c13bb252167d"
+  ],
+  "data/beauty_shopinventory.json": [
+    4164,
+    "f9ff7ff93c8848274b0c990918dc633d830a3f4204594eb7762ff0c3ab7be881"
+  ],
+  "data/home_package.json": [
+    7155,
+    "9b7a66b46cd15aa9c644ac6ae867021ab330ca44741bdcac79d2f95427990b15"
+  ],
+  "data/layer-rules/msp2_layer_map.json": [
+    11137,
+    "ca2203225c01c8b59557931622a89ce18bba91dad8699e961978170cfa817745"
+  ],
+  "data/layer-rules/msp2_spine_config.json": [
+    7433,
+    "aa80fed11eb77a9af001ac4bb4b950abd7185c172fc7b709e5e6929031d986cf"
+  ],
+  "data/layout_presets.json": [
+    118113,
+    "b0db261756d7b1a9ea04de252c78596da384e46ee570e9ea11c0a3304c06e498"
+  ],
+  "data/msp2/msp2_gradient_profile.json": [
+    2150,
+    "22d495b2955f98627955ce1c58ba9658c67718e8a270a2dcb6f7f06238755a89"
+  ],
+  "data/news.json": [
+    442,
+    "6ba4a8267b0b8e21e916fb6f6ae6e2ce97c9b0a41bc26bee8c56263aa3d14973"
+  ],
+  "data/user_packs.json": [
+    1048773,
+    "ebe068bce9e784e25bb135e8a1c9a4765f47610c279060468329dd23598bbbfa"
+  ],
+  "data/user_quests.json": [
+    8228,
+    "9a32d5e2c6579d9fdc95549f558be2f6eb91cf8976597bb3fd2e396654090470"
+  ],
+  "data/user_rewards.json": [
+    22553,
+    "1fb95982cddd0c5ba3a0d200f7493ef82cc28e2b79335841ec9b4ac0f1893e9d"
+  ],
+  "web/assets/beauty/img_feature_beauty.png": [
+    8060,
+    "3398f7c898e3695b20e21ede459be7af4d0284ae92ef94365434d4a97a2ced59"
+  ],
+  "web/assets/beauty/img_icon_adjust.png": [
+    933,
+    "87276a070bca271bec075398f37c2ac67d6f6040bb0d24ff32f8ea1d2fcba331"
+  ],
+  "web/assets/beauty/img_icon_shop_all.png": [
+    496,
+    "b047006060f02dc0865133e2d02b312094144801ef2460f9810d5909d86d50ae"
+  ],
+  "web/assets/beauty/img_icon_shop_brows.png": [
+    640,
+    "9ab508dbe92e790b5294c3a52266dd86965dfe8475f01299bf532b7708e8fad2"
+  ],
+  "web/assets/beauty/img_icon_shop_crown.png": [
+    3183,
+    "6337c6cbbea30be3534e7b7aa8d2cf7f5a30093cce3f757f99a3f2a341eb0024"
+  ],
+  "web/assets/beauty/img_icon_shop_eyes.png": [
+    893,
+    "88fc2861032411d866f28c1d76613fd113346147954e34a412f9e92e652dbe78"
+  ],
+  "web/assets/beauty/img_icon_shop_faceshapes.png": [
+    986,
+    "46fcb679f6b5ded4c350751da59f16881f017ccdb7e91c187b2d8de00a9f7ed0"
+  ],
+  "web/assets/beauty/img_icon_shop_hair.png": [
+    1121,
+    "620d9eb94d08ac78b1c8c1fdf1790d7e59ee11ed2dd0d7f8e1b061cf7bec318f"
+  ],
+  "web/assets/beauty/img_icon_shop_heart.png": [
+    2378,
+    "dcda4760aa5aa13965844852911c6d5f1eafc14dfb0c959a0825a54177b09ec7"
+  ],
+  "web/assets/beauty/img_icon_shop_makeup.png": [
+    1105,
+    "dba41f59b9a030f5e787e9f5d29d942492bdd0f44a321fdf8896b91708b7917a"
+  ],
+  "web/assets/beauty/img_icon_shop_mouths.png": [
+    798,
+    "4741de801a4a5a0d8484b6a1a616b9acd89178f88a7e598ad76711c216b61ff0"
+  ],
+  "web/assets/beauty/img_icon_shop_nails.png": [
+    898,
+    "70f731e47916473831f6156623881bfc4f9565f96b81e41f1a50dbca85d9db67"
+  ],
+  "web/assets/beauty/img_icon_shop_nails_b.png": [
+    789,
+    "13342b7bd619cfa92a33d79834d4bf1a7e3d86235d6b59e005d5ebb071bcde1b"
+  ],
+  "web/assets/beauty/img_icon_shop_noses.png": [
+    891,
+    "9de9129e7deb9044845b26aca744074c1d94845948d29ef28d0312498ac3ec7b"
+  ],
+  "web/assets/beauty/img_icon_shop_skincolor.png": [
+    837,
+    "8f84b7121c7a49cc324c9d1c7eda28376b40be19fe9eb46a94d42da093315271"
+  ],
+  "web/assets/beauty/img_panel_browser_bg.png": [
+    1072,
+    "4da6f09ceb51d89510815aed63a7e4de73b8563024d20bfe399f64b1a0a3ee30"
+  ],
+  "web/assets/beauty/img_shop_bg.png": [
+    1129,
+    "c878a2e6b149b96f4ff3f075a84ea86d96061f0a2eca5c8c5a9a611f1f2992cc"
+  ],
+  "web/assets/beauty/img_shop_bg_shadow.png": [
+    3554,
+    "b3fec2866db37c0451f9f704729b0bd4ed35694cff61ebd01d99fdb743101fb4"
+  ],
+  "web/assets/beauty/img_shop_itemrenderer_bg.png": [
+    1051,
+    "3e286ba954a9cda83fe92a0c504682db71373fb2fa8726fb0a2d2fdb3797e36a"
+  ],
+  "web/assets/beauty/img_shop_itemrenderer_bg_150.png": [
+    1280,
+    "22c2473e9053342eeaf32935b9b1f39e0fad381beb8993c99c719351da02f664"
+  ],
+  "web/assets/beauty/img_shop_itemrenderer_emptyslot.png": [
+    1725,
+    "95031bce0f2eadc8dcbcc0f84c740e601e39e55fce9d1f29081eb89b4e917c56"
+  ],
+  "web/assets/beauty/img_shop_itemrenderer_frame.png": [
+    1657,
+    "f1735379c3a151d9be3040dcbb234cfb97a128c7bee44a550979ca2dd4e920da"
+  ],
+  "web/assets/beauty/img_shop_itemrenderer_frame_off_150.png": [
+    1905,
+    "6b1721622df5d7e67396f3e1b1ddf99d3170454ba3bcf6aa1bdd42bf7d02272e"
+  ],
+  "web/assets/beauty/img_shop_itemrenderer_frame_on_150.png": [
+    1893,
+    "4672223d036f0aa06f2c0d73e0756ea04340416d8c20cf0d3da57e730ec6b692"
+  ],
+  "web/assets/beauty/img_shop_sidebar_tab.png": [
+    1553,
+    "455c1793a75c76f0884b40d83cf5a1610a2fedf7287758a42869a7085b63e751"
+  ],
+  "web/assets/beauty/img_shop_subcategory_bg.png": [
+    644,
+    "ea142cb63de1fa18ba53b8be9b65489fa26834183c5838e1ecd16f1d65e2fd35"
+  ],
+  "web/assets/beauty/img_shop_tab.png": [
+    1455,
+    "802ae45131e36a62892672f3f96bbfe2458bd258b3bf0705e213833de3d88cab"
+  ],
+  "web/assets/beauty/img_shop_tabbed_topbar_bg.png": [
+    436,
+    "f3c9baf26e6febd558385fa7acedbad4d7cfa45cbdf731b868cf89ae5423fb11"
+  ],
+  "web/assets/halloween-quest/pumpkin.svg": [
+    80190,
+    "53ab1c851aeb4c343dd885b2fe58aeed4d4c32dca4eae45bb13a1893ed32a7df"
+  ],
+  "web/assets/home/dressing_room_background_01.png": [
+    424095,
+    "778610e352da81cd7cc843bbfd7ec11c33ba49f06a62c904319acca6a458fd9a"
+  ],
+  "web/assets/home/dressing_room_background_night.jpeg": [
+    416850,
+    "86b28fbe4c5ef6e76f38008b51bedbe76220ea8068d8e29640c0eef11fbdb062"
+  ],
+  "web/assets/pack-backgrounds.bin": [
+    4827475,
+    "f570b6c74bf96c0ae363d3adcb3af495c51dce4ff49005b76390b71f0a44efd0"
+  ],
+  "web/assets/pack-thumbnail-loader/logo.png": [
+    114282,
+    "e396639660bb2c2773cfad23ca361a879d917f1ab6444bf19b362136b759de8f"
+  ],
+  "web/assets/reward-night.svg": [
+    15035,
+    "b043063b67cb37e1d9df869476a408eb9bc7672d964406a2f308165fec54b771"
+  ],
+  "web/assets/sfx/click.m4a": [
+    6252,
+    "d1f45d8615e2ee58bb2c04dfd8d6a799bf16496d9c512382b50148a23f58cc74"
+  ],
+  "web/assets/sfx/popup.m4a": [
+    8104,
+    "9bb9e7a416df3c266afda80435741b47efe227accac54a24809bfc9768200c2c"
+  ],
+  "web/assets/sfx/snd_add_to_fav.m4a": [
+    15138,
+    "1cf21d3db19de8cef6cbf949a6e4366062b06f979287c370d7d660313a300a01"
+  ],
+  "web/assets/sfx/snd_backclick.m4a": [
+    7109,
+    "d96301ad2c2491f65bf05f218f9bb12300844e09ac47000cea49ccc1ccc6a872"
+  ],
+  "web/assets/sfx/snd_buy_item.m4a": [
+    39346,
+    "4ff2604ea291dcee9ab95fac6452c0d9a899f8dca305d0efa0e4871b3549fb7e"
+  ],
+  "web/assets/sfx/snd_click_02.m4a": [
+    7316,
+    "fa91877a5b3c665724b80d4e13ec047b502a7d03c60b4b263556a8ed98b728b8"
+  ],
+  "web/assets/sfx/snd_delete_from_fav.m4a": [
+    11197,
+    "23ccac767ced07c61613f40ed78a01e8d56dbe4e430ec6b00ce3dc4bf2e64b1b"
+  ],
+  "web/assets/sfx/snd_dressup_rating_button.m4a": [
+    17968,
+    "0ce59146fb373f74b1c45b01e199a450b5865c4a7b80bc089b5308ce84cb1009"
+  ],
+  "web/assets/sfx/snd_friend_update_popup.m4a": [
+    21675,
+    "eecc3dcdca157c4f3f90a5da886bcbb1f5064d66466f671785355286d205c173"
+  ],
+  "web/assets/sfx/snd_gift_interact.m4a": [
+    24919,
+    "da6c79e2674373b6887a10a11976273dc121a6addb0bce76c28403b4743af7c8"
+  ],
+  "web/assets/sfx/snd_loveit.m4a": [
+    40382,
+    "c3c2cd2bab8c1458fed280e02743140e26fb6e1c0f8c30008aae953a23320533"
+  ],
+  "web/assets/sfx/snd_map_button.m4a": [
+    7095,
+    "0be78637709852c2ef35cc16a4780dfcaaec2174d0204944271f12956ebe3c3c"
+  ],
+  "web/assets/sfx/snd_open.m4a": [
+    6802,
+    "bb5862ac50891701e54cc940a5b2c611f6e6d1a84ddf29b869cb36d47590b0eb"
+  ],
+  "web/assets/sfx/snd_quizgame_buttonpress.m4a": [
+    18174,
+    "d550d52c731d7c32f951ac2f62742c8a0711c3c47ba86afe2ac21175ad8aa418"
+  ],
+  "web/assets/sfx/snd_remove.m4a": [
+    6174,
+    "1d087f02dbb10f6513ad6f94dd08cce94df0735cc49a92ee3e3260b2d476dc2c"
+  ],
+  "web/assets/sfx/snd_reset.m4a": [
+    24919,
+    "da6c79e2674373b6887a10a11976273dc121a6addb0bce76c28403b4743af7c8"
+  ],
+  "web/assets/sfx/snd_shop_selection_clothes.m4a": [
+    14729,
+    "4f605fde6c570e0f57d6e6cfb08c5082337799bee60702f75e9d7e9128a75a72"
+  ],
+  "web/assets/sfx/snd_shop_selection_item.m4a": [
+    6520,
+    "99a11f6062b3990a3d57d16dd10eba55d0e9ae0238594d07a4ac49454faadb9b"
+  ],
+  "web/fonts/BadaBoomProBB.ttf": [
+    61892,
+    "f80b22a4e541ed0e7590f9fedac10f195439de5b5a057683208d30c5d9d2f993"
+  ],
+  "web/fonts/Fredoka-700.woff2": [
+    15900,
+    "ee61b48acab42fcfee4e1c398b03bbae7e09d1be8471779c440a97dc85118c16"
+  ],
+  "web/src/logo/hexy-fine.svg": [
+    12634,
+    "55c632f4173d105bd8b09a81d5d06d558e35c0ca7ef1b4c6f5c7f0a654e4faae"
+  ]
+}

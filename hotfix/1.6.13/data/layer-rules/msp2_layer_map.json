@@ -1,0 +1,509 @@
+{
+  "source": "MSP2.data Il2Cpp metadata + BaseAvatar.json + item structure.json",
+  "drawOrder": "Spine slots later in the list render in front. Clothing slots insert after slots[].position.",
+  "baseSlotDrawOrder": [
+    "shadow",
+    "BACK",
+    "leftupperarm_skincol1",
+    "LEFT_UPPER_ARM",
+    "leftlowerarm_skincol1",
+    "lefthand_skincol1",
+    "lefthand_skincol2",
+    "LEFT_LOWER_ARM",
+    "leftfootside_skincol1",
+    "leftlowerleg_skincol1",
+    "leftupperleg_skincol1",
+    "LEFT_LOWER_LEG",
+    "LEFT_UPPER_LEG",
+    "hips_skincol1",
+    "BODY_LOWER",
+    "rightfootside_skincol1",
+    "rightlowerleg_skincol1",
+    "rightupperleg_skincol1",
+    "RIGHT_LOWER_LEG",
+    "RIGHT_UPPER_LEG",
+    "SKIRT",
+    "torso_skincol1",
+    "neck_skincol1",
+    "BODY_UPPER",
+    "rightupperarm_skincol1",
+    "RIGHT_UPPER_ARM",
+    "SHOULDERS",
+    "headfront_skincol1",
+    "FACE",
+    "HAIR",
+    "rightlowerarm_skincol1",
+    "righthand_skincol1",
+    "righthand_skincol2",
+    "RIGHT_LOWER_ARM",
+    "proxy_jaw",
+    "proxy_mouth",
+    "proxy_nose",
+    "proxy_lefteye",
+    "proxy_righteye",
+    "proxy_brow_left",
+    "proxy_brow_right",
+    "Girl/torso_boytop_skincol1"
+  ],
+  "decalInsertAfter": {
+    "torsodecal": "torso_skincol1",
+    "neckdecal": "neck_skincol1",
+    "leftarmdecal": "leftupperarm_skincol1",
+    "rightarmdecal": "rightupperarm_skincol1",
+    "leftlegdecal": "leftupperleg_skincol1",
+    "rightlegdecal": "rightupperleg_skincol1",
+    "facedecal": "headfront_skincol1",
+    "tattoo": "torso_skincol1",
+    "bodyart": "torso_skincol1"
+  },
+  "decalCoveredBy": {
+    "torsodecal": [
+      "top",
+      "jacket",
+      "dress"
+    ],
+    "neckdecal": [
+      "top",
+      "jacket",
+      "dress",
+      "scarf"
+    ],
+    "leftarmdecal": [
+      "top",
+      "jacket",
+      "dress"
+    ],
+    "rightarmdecal": [
+      "top",
+      "jacket",
+      "dress"
+    ],
+    "leftlegdecal": [
+      "pants",
+      "skirt",
+      "dress",
+      "tights",
+      "socks",
+      "shoes"
+    ],
+    "rightlegdecal": [
+      "pants",
+      "skirt",
+      "dress",
+      "tights",
+      "socks",
+      "shoes"
+    ],
+    "facedecal": [],
+    "tattoo": [
+      "top",
+      "jacket",
+      "dress"
+    ]
+  },
+  "skinColorSlots": [
+    "leftupperarm_skincol1",
+    "leftlowerarm_skincol1",
+    "lefthand_skincol1",
+    "lefthand_skincol2",
+    "leftfootside_skincol1",
+    "leftlowerleg_skincol1",
+    "leftupperleg_skincol1",
+    "hips_skincol1",
+    "rightfootside_skincol1",
+    "rightlowerleg_skincol1",
+    "rightupperleg_skincol1",
+    "torso_skincol1",
+    "neck_skincol1",
+    "rightupperarm_skincol1",
+    "headfront_skincol1",
+    "rightlowerarm_skincol1",
+    "righthand_skincol1",
+    "righthand_skincol2",
+    "Girl/torso_boytop_skincol1"
+  ],
+  "nailColorSlots": [
+    "lefthand_skincol2",
+    "righthand_skincol2"
+  ],
+  "clothingAnchors": {
+    "BACK": "back",
+    "LEFT_UPPER_ARM": "left_arm",
+    "LEFT_LOWER_ARM": "left_arm",
+    "LEFT_HAND": "left_hand",
+    "LEFT_FOOT": "left_foot",
+    "LEFT_LOWER_LEG": "left_leg",
+    "LEFT_UPPER_LEG": "left_leg",
+    "BODY_LOWER": "hips",
+    "RIGHT_FOOT": "right_foot",
+    "RIGHT_LOWER_LEG": "right_leg",
+    "RIGHT_UPPER_LEG": "right_leg",
+    "SKIRT": "skirt",
+    "BODY_UPPER": "torso",
+    "SHOULDERS": "shoulders",
+    "RIGHT_UPPER_ARM": "right_arm",
+    "RIGHT_LOWER_ARM": "right_arm",
+    "RIGHT_HAND": "right_hand",
+    "FACE": "face",
+    "HAIR": "hair",
+    "HEAD": "hair"
+  },
+  "avatarItemTypes": [
+    "TypeBackAccessory",
+    "TypeTorsoDecal",
+    "TypeLeftArmDecal",
+    "TypeRightArmDecal",
+    "TypeLeftLegDecal",
+    "TypeRightLegDecal",
+    "TypeNeckDecal",
+    "TypeSocks",
+    "TypeTights",
+    "TypeBottom",
+    "TypeShoe",
+    "TypeTop",
+    "TypeJacket",
+    "TypeTorsoAccessory",
+    "TypeNeckAccessory",
+    "TypeNecklace",
+    "TypeComplexion",
+    "TypeJaw",
+    "TypeMouth",
+    "TypeNose",
+    "TypeEyes",
+    "TypeBrows",
+    "TypeMakeup",
+    "TypeFaceDecal",
+    "TypeFacePiercing",
+    "TypeFacialHair",
+    "TypeHair",
+    "TypeEarrings",
+    "TypeGlasses",
+    "TypeFaceAccessory",
+    "TypeHeadAccessory",
+    "TypeHeadWear",
+    "TypeHandBag"
+  ],
+  "categoryTags": [
+    "CategoryTagTattoos",
+    "CategoryTagSkinColor",
+    "CategoryTagComplexion",
+    "CategoryTagMakeUp",
+    "CategoryTagFaceparts",
+    "CategoryTagAdjustableFaceparts",
+    "CategoryTagEyeBrows",
+    "CategoryTagEyes",
+    "CategoryTagNose",
+    "CategoryTagMouth",
+    "CategoryTagJaw",
+    "CategoryTagHair",
+    "CategoryTagTops",
+    "CategoryTagBottoms",
+    "CategoryTagSkirts",
+    "CategoryTagDresses",
+    "CategoryTagShoes",
+    "CategoryTagAccessories",
+    "CategoryTagNailColor",
+    "CategoryTagAllClothes",
+    "CategoryTagAllBeauty",
+    "CategoryTagCarriables"
+  ],
+  "wardrobeLayerOrder": {
+    "backaccessory": 5,
+    "bodyart": 8,
+    "torsodecal": 8,
+    "leftarmdecal": 8,
+    "rightarmdecal": 8,
+    "leftlegdecal": 8,
+    "rightlegdecal": 8,
+    "neckdecal": 8,
+    "tattoo": 8,
+    "tat": 8,
+    "skincolor": 0,
+    "nailcolor": 9,
+    "complexion": 61.2,
+    "sock": 18,
+    "socks": 18,
+    "stocking": 18,
+    "stockings": 18,
+    "legging": 18,
+    "leggings": 18,
+    "tights": 18,
+    "bottom": 20,
+    "bottomsregular": 20,
+    "pants": 20,
+    "skirt": 22,
+    "shoe": 30,
+    "shoes": 30,
+    "footwearregular": 30,
+    "footwearover": 32,
+    "top": 40,
+    "toploose": 40,
+    "jacket": 45,
+    "dress": 48,
+    "torsoaccessory": 52,
+    "necklace": 56,
+    "neckaccessory": 56,
+    "scarf": 56,
+    "face": 60,
+    "jaw": 61,
+    "makeup": 61.4,
+    "facedecal": 61.5,
+    "mouth": 62,
+    "nose": 63,
+    "eyes": 64,
+    "brows": 65,
+    "brow": 65,
+    "facialhair": 66,
+    "facepiercing": 67,
+    "hair": 72,
+    "earrings": 74,
+    "glasses": 76,
+    "faceaccessory": 77,
+    "headaccessory": 78,
+    "headwear": 80,
+    "hat": 80,
+    "accessory": 90,
+    "handbag": 90,
+    "bag": 90
+  },
+  "unityLayerHints": {
+    "BackAccessory": "backaccessory",
+    "BodyArt": "tattoo",
+    "Tattoo": "tattoo",
+    "TorsoDecal": "torsodecal",
+    "LeftArmDecal": "leftarmdecal",
+    "RightArmDecal": "rightarmdecal",
+    "LeftLegDecal": "leftlegdecal",
+    "RightLegDecal": "rightlegdecal",
+    "NeckDecal": "neckdecal",
+    "FaceDecal": "facedecal",
+    "SkinColor": "skincolor",
+    "NailColor": "nailcolor",
+    "Complexion": "complexion",
+    "Makeup": "makeup",
+    "Socks": "socks",
+    "Tights": "tights",
+    "Bottom": "pants",
+    "BottomsRegular": "pants",
+    "Skirt": "skirt",
+    "Shoe": "shoes",
+    "Shoes": "shoes",
+    "FootwearRegular": "shoes",
+    "FootwearOver": "shoes",
+    "Top": "top",
+    "Toploose": "top",
+    "TopLoose": "top",
+    "Jacket": "jacket",
+    "Dress": "dress",
+    "TorsoAccessory": "torsoaccessory",
+    "Necklace": "necklace",
+    "NeckAccessory": "scarf",
+    "Accessory": "scarf",
+    "Face": "mouth",
+    "Jaw": "jaw",
+    "Mouth": "mouth",
+    "Nose": "nose",
+    "Eyes": "eyes",
+    "Brows": "brow",
+    "FacialHair": "facialhair",
+    "Hair": "hair",
+    "Earrings": "earrings",
+    "Glasses": "glasses",
+    "FaceAccessory": "faceaccessory",
+    "HeadAccessory": "headaccessory",
+    "HeadWear": "hat",
+    "Hat": "hat",
+    "HandBag": "handbag"
+  },
+  "typeToSlot": {
+    "TypeBackAccessory": "backaccessory",
+    "TypeTorsoDecal": "torsodecal",
+    "TypeLeftArmDecal": "leftarmdecal",
+    "TypeRightArmDecal": "rightarmdecal",
+    "TypeLeftLegDecal": "leftlegdecal",
+    "TypeRightLegDecal": "rightlegdecal",
+    "TypeNeckDecal": "neckdecal",
+    "TypeSocks": "socks",
+    "TypeTights": "tights",
+    "TypeBottom": "pants",
+    "TypeShoe": "shoes",
+    "TypeTop": "top",
+    "TypeJacket": "jacket",
+    "TypeTorsoAccessory": "torsoaccessory",
+    "TypeNeckAccessory": "scarf",
+    "TypeNecklace": "necklace",
+    "TypeComplexion": "complexion",
+    "TypeJaw": "jaw",
+    "TypeMouth": "mouth",
+    "TypeNose": "nose",
+    "TypeEyes": "eyes",
+    "TypeBrows": "brow",
+    "TypeMakeup": "makeup",
+    "TypeFaceDecal": "facedecal",
+    "TypeFacePiercing": "faceaccessory",
+    "TypeFacialHair": "facialhair",
+    "TypeHair": "hair",
+    "TypeEarrings": "earrings",
+    "TypeGlasses": "glasses",
+    "TypeFaceAccessory": "faceaccessory",
+    "TypeHeadAccessory": "headaccessory",
+    "TypeHeadWear": "hat",
+    "TypeHandBag": "handbag"
+  },
+  "slotReplaces": {
+    "hair": [
+      "hair"
+    ],
+    "hat": [
+      "hat"
+    ],
+    "headaccessory": [
+      "headaccessory"
+    ],
+    "glasses": [
+      "glasses"
+    ],
+    "top": [
+      "top",
+      "dress"
+    ],
+    "jacket": [
+      "jacket"
+    ],
+    "pants": [
+      "pants",
+      "dress"
+    ],
+    "skirt": [
+      "skirt",
+      "dress"
+    ],
+    "dress": [
+      "dress",
+      "top",
+      "pants",
+      "skirt",
+      "jacket"
+    ],
+    "shoes": [
+      "shoes"
+    ],
+    "socks": [
+      "socks"
+    ],
+    "tights": [
+      "tights"
+    ],
+    "scarf": [
+      "scarf",
+      "necklace"
+    ],
+    "necklace": [
+      "necklace"
+    ],
+    "brow": [
+      "brow"
+    ],
+    "eyes": [
+      "eyes"
+    ],
+    "nose": [
+      "nose"
+    ],
+    "mouth": [
+      "mouth"
+    ],
+    "jaw": [
+      "jaw"
+    ],
+    "torsodecal": [
+      "torsodecal",
+      "tattoo"
+    ],
+    "leftarmdecal": [
+      "leftarmdecal"
+    ],
+    "rightarmdecal": [
+      "rightarmdecal"
+    ],
+    "leftlegdecal": [
+      "leftlegdecal"
+    ],
+    "rightlegdecal": [
+      "rightlegdecal"
+    ],
+    "neckdecal": [
+      "neckdecal"
+    ],
+    "facedecal": [
+      "facedecal"
+    ],
+    "tattoo": [
+      "tattoo",
+      "torsodecal"
+    ],
+    "complexion": [
+      "complexion"
+    ],
+    "makeup": [
+      "makeup"
+    ],
+    "skincolor": [
+      "skincolor"
+    ],
+    "nailcolor": [
+      "nailcolor"
+    ]
+  },
+  "genderBaseSkins": {
+    "girl": "Girl",
+    "boy": "Boy"
+  },
+  "crossDressSkins": {
+    "girl": {
+      "top": "Girl_BoyTop",
+      "pants": "Girl_BoyBottoms",
+      "shoes": "Girl_BoyFootwear"
+    },
+    "boy": {
+      "top": "Boy_GirlTop",
+      "pants": "Boy_GirlBottoms",
+      "shoes": "Boy_GirlFootwear"
+    }
+  },
+  "itemMaterial": {
+    "shader": "Spine/Skeleton",
+    "premultipliedAlpha": true,
+    "straightAlphaInput": 0.0,
+    "cutoff": 0.1,
+    "defaultBlendMode": 0
+  },
+  "shoeLayerModes": [
+    "under",
+    "over"
+  ],
+  "boardDrawOrder": [
+    "skincolor",
+    "tattoo",
+    "torsodecal",
+    "leftarmdecal",
+    "rightarmdecal",
+    "leftlegdecal",
+    "rightlegdecal",
+    "neckdecal",
+    "nailcolor",
+    "socks",
+    "tights",
+    "pants",
+    "skirt",
+    "shoes",
+    "top",
+    "dress",
+    "jacket",
+    "scarf",
+    "mouth",
+    "hair",
+    "hat",
+    "asset"
+  ]
+}

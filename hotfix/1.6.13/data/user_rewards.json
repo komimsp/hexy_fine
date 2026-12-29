@@ -1,0 +1,534 @@
+{
+  "format": "HexyFineUserRewards1",
+  "pageCount": 1,
+  "removed": [],
+  "packs": [
+    {
+      "id": "login_2026_november",
+      "name": "login_2026_november",
+      "title": "clothes from login in November 2026",
+      "subtitle": "",
+      "label": "clothes from login in November 2026",
+      "assetLinks": [
+        "https://msp2-content.mspcdns.com/blind/addressables/webgl/1851/msp2_login_2026_beanieu_mmj_asset.bundle",
+        "https://msp2-content.mspcdns.com/blind/addressables/webgl/1851/msp2_login_2026_hairb_mmj_asset.bundle",
+        "https://msp2-content.mspcdns.com/blind/addressables/webgl/1851/msp2_login_2026_hairg_mmj_asset.bundle",
+        "https://msp2-content.mspcdns.com/blind/addressables/webgl/1851/msp2_login_2026_pantsb_mmj_asset.bundle",
+        "https://msp2-content.mspcdns.com/blind/addressables/webgl/1851/msp2_login_2026_pantsg_mmj_asset.bundle",
+        "https://msp2-content.mspcdns.com/blind/addressables/webgl/1851/msp2_login_2026_topb_mmj_asset.bundle",
+        "https://msp2-content.mspcdns.com/blind/addressables/webgl/1851/msp2_login_2026_topg_mmj_asset.bundle"
+      ],
+      "thumbnail": {
+        "items": [
+          {
+            "id": "msp2_login_2026_pantsg_mmj",
+            "source": "https://msp2-content.mspcdns.com/blind/addressables/webgl/1851/msp2_login_2026_pantsg_mmj_asset.bundle",
+            "x": -83.78453961540666,
+            "y": 12.9293921975529,
+            "scale": 0.8398116144431763,
+            "rotation": -27.40637447294554,
+            "layer": 0,
+            "gender": "girl"
+          },
+          {
+            "id": "msp2_login_2026_hairb_mmj",
+            "source": "https://msp2-content.mspcdns.com/blind/addressables/webgl/1851/msp2_login_2026_hairb_mmj_asset.bundle",
+            "x": -1.1764705882352942,
+            "y": -62.35294117647059,
+            "scale": 0.9084705882352941,
+            "rotation": -5.1,
+            "layer": 1,
+            "gender": "boy"
+          },
+          {
+            "id": "msp2_login_2026_hairg_mmj",
+            "source": "https://msp2-content.mspcdns.com/blind/addressables/webgl/1851/msp2_login_2026_hairg_mmj_asset.bundle",
+            "x": -41.242175831514245,
+            "y": -12.182500502642455,
+            "scale": 0.9543529411764706,
+            "rotation": -15.794503234005493,
+            "layer": 2,
+            "gender": "girl"
+          },
+          {
+            "id": "msp2_login_2026_pantsb_mmj",
+            "source": "https://msp2-content.mspcdns.com/blind/addressables/webgl/1851/msp2_login_2026_pantsb_mmj_asset.bundle",
+            "x": -3.5294117647058822,
+            "y": 57.64705882352941,
+            "scale": 0.6811764705882353,
+            "rotation": 1.7,
+            "layer": 3,
+            "gender": "boy"
+          },
+          {
+            "id": "msp2_login_2026_topg_mmj",
+            "source": "https://msp2-content.mspcdns.com/blind/addressables/webgl/1851/msp2_login_2026_topg_mmj_asset.bundle",
+            "x": 24.411735983455884,
+            "y": -12.182492424460015,
+            "scale": 0.828150305366894,
+            "rotation": 14.428472257193398,
+            "layer": 4,
+            "gender": "girl"
+          },
+          {
+            "id": "msp2_login_2026_topb_mmj",
+            "source": "https://msp2-content.mspcdns.com/blind/addressables/webgl/1851/msp2_login_2026_topb_mmj_asset.bundle",
+            "x": 44.70588235294118,
+            "y": -3.5294117647058822,
+            "scale": 0.752,
+            "rotation": 14.2,
+            "layer": 5,
+            "gender": "boy"
+          },
+          {
+            "id": "msp2_login_2026_beanieu_mmj",
+            "source": "https://msp2-content.mspcdns.com/blind/addressables/webgl/1851/msp2_login_2026_beanieu_mmj_asset.bundle",
+            "x": 11.17647058823529,
+            "y": 46.570329553940724,
+            "scale": 0.6192941176470588,
+            "rotation": -5.2,
+            "layer": 6,
+            "gender": "unisex"
+          }
+        ],
+        "gender": "girl"
+      },
+      "pageTransform": {
+        "x": 423.0,
+        "y": -120.0,
+        "scale": 1.6311128085031172,
+        "rotation": 0.0
+      },
+      "builtin": false,
+      "beautyItems": [],
+      "galleryPage": 0,
+      "rewardPanel": true
+    },
+    {
+      "id": "january_2027",
+      "name": "january_2027",
+      "title": "JANUARY 2027",
+      "subtitle": "",
+      "label": "JANUARY 2027",
+      "assetLinks": [
+        "https://msp2-content.mspcdns.com/blindv2/webgl/1.0.0/1/msp2_login_jan_2027_bootsg_asb_asset.bundle",
+        "https://msp2-content.mspcdns.com/blindv2/webgl/1.0.0/1/msp2_login_jan_2027_dressg_asb_asset.bundle",
+        "https://msp2-content.mspcdns.com/blindv2/webgl/1.0.0/1/msp2_login_jan_2027_furjackb_asb_asset.bundle",
+        "https://msp2-content.mspcdns.com/blindv2/webgl/1.0.0/1/msp2_login_jan_2027_furjackg_asb_asset.bundle",
+        "https://msp2-content.mspcdns.com/blindv2/webgl/1.0.0/1/msp2_login_jan_2027_hairb_asb_asset.bundle",
+        "https://msp2-content.mspcdns.com/blindv2/webgl/1.0.0/1/msp2_login_jan_2027_hairg_asb_asset.bundle",
+        "https://msp2-content.mspcdns.com/blindv2/webgl/1.0.0/1/msp2_login_jan_2027_pantsb_asb_asset.bundle",
+        "https://msp2-content.mspcdns.com/blindv2/webgl/1.0.0/1/msp2_login_jan_2027_sweaterb_asb_asset.bundle"
+      ],
+      "thumbnail": {
+        "items": [
+          {
+            "id": "msp2_login_jan_2027_furjackg_asb",
+            "source": "https://msp2-content.mspcdns.com/blindv2/webgl/1.0.0/1/msp2_login_jan_2027_furjackg_asb_asset.bundle",
+            "x": 16.058823529411782,
+            "y": -48.529411764705884,
+            "scale": 0.772,
+            "rotation": 18.936453890666307,
+            "layer": 0,
+            "gender": "girl"
+          },
+          {
+            "id": "msp2_login_jan_2027_hairg_asb",
+            "source": "https://msp2-content.mspcdns.com/blindv2/webgl/1.0.0/1/msp2_login_jan_2027_hairg_asb_asset.bundle",
+            "x": -30.647058823529434,
+            "y": -74.35294117647054,
+            "scale": 0.6905202004754569,
+            "rotation": -17.04012352954656,
+            "layer": 1,
+            "gender": "girl"
+          },
+          {
+            "id": "msp2_login_jan_2027_furjackb_asb",
+            "source": "https://msp2-content.mspcdns.com/blindv2/webgl/1.0.0/1/msp2_login_jan_2027_furjackb_asb_asset.bundle",
+            "x": 96.11764705882354,
+            "y": -17.5294117647059,
+            "scale": 0.8320000000000001,
+            "rotation": 10.3,
+            "layer": 2,
+            "gender": "boy"
+          },
+          {
+            "id": "msp2_login_jan_2027_dressg_asb",
+            "source": "https://msp2-content.mspcdns.com/blindv2/webgl/1.0.0/1/msp2_login_jan_2027_dressg_asb_asset.bundle",
+            "x": 49.05882352941177,
+            "y": -4.823529411764696,
+            "scale": 0.9935502920854384,
+            "rotation": 14.504703273492323,
+            "layer": 3,
+            "gender": "girl"
+          },
+          {
+            "id": "msp2_login_jan_2027_hairb_asb",
+            "source": "https://msp2-content.mspcdns.com/blindv2/webgl/1.0.0/1/msp2_login_jan_2027_hairb_asb_asset.bundle",
+            "x": -22.35294117647059,
+            "y": -62.35294117647059,
+            "scale": 0.9314117647058824,
+            "rotation": -12.9,
+            "layer": 4,
+            "gender": "boy"
+          },
+          {
+            "id": "msp2_login_jan_2027_bootsg_asb",
+            "source": "https://msp2-content.mspcdns.com/blindv2/webgl/1.0.0/1/msp2_login_jan_2027_bootsg_asb_asset.bundle",
+            "x": -21.82352941176468,
+            "y": 5.8235294117647385,
+            "scale": 0.4824450450411384,
+            "rotation": -13.2,
+            "layer": 5,
+            "gender": "girl"
+          },
+          {
+            "id": "msp2_login_jan_2027_pantsb_asb",
+            "source": "https://msp2-content.mspcdns.com/blindv2/webgl/1.0.0/1/msp2_login_jan_2027_pantsb_asb_asset.bundle",
+            "x": 7.0588235294117645,
+            "y": 57.64705882352941,
+            "scale": 0.6988235294117647,
+            "rotation": 5.6,
+            "layer": 6,
+            "gender": "boy"
+          },
+          {
+            "id": "msp2_login_jan_2027_sweaterb_asb",
+            "source": "https://msp2-content.mspcdns.com/blindv2/webgl/1.0.0/1/msp2_login_jan_2027_sweaterb_asb_asset.bundle",
+            "x": -23.529411764705884,
+            "y": 1.1764705882352942,
+            "scale": 0.8075294117647059,
+            "rotation": -3.0,
+            "layer": 7,
+            "gender": "boy"
+          }
+        ],
+        "gender": "girl"
+      },
+      "pageTransform": {
+        "x": -389.0,
+        "y": -81.0,
+        "scale": 1.8086816619172903,
+        "rotation": 0.0
+      },
+      "builtin": false,
+      "beautyItems": [],
+      "galleryPage": 0,
+      "rewardPanel": true
+    },
+    {
+      "id": "december_2026",
+      "name": "december_2026",
+      "title": "DECEMBER 2026",
+      "subtitle": "",
+      "label": "DECEMBER 2026",
+      "assetLinks": [
+        "https://msp2-content.mspcdns.com/blindv2/webgl/1.0.0/1/msp2_login_december_2026_hatu_kals_asset.bundle",
+        "https://msp2-content.mspcdns.com/blindv2/webgl/1.0.0/1/msp2_login_december_2026_topg_kals_asset.bundle",
+        "https://msp2-content.mspcdns.com/blindv2/webgl/1.0.0/1/msp2_login_december_2026_topb_kals_asset.bundle",
+        "https://msp2-content.mspcdns.com/blindv2/webgl/1.0.0/1/msp2_login_december_2026_pantsg_kals_asset.bundle",
+        "https://msp2-content.mspcdns.com/blindv2/webgl/1.0.0/1/msp2_login_december_2026_pantsb_kals_asset.bundle",
+        "https://msp2-content.mspcdns.com/blindv2/webgl/1.0.0/1/msp2_login_december_2026_hairg_kals_asset.bundle",
+        "https://msp2-content.mspcdns.com/blindv2/webgl/1.0.0/1/msp2_login_december_2026_hairb_kals_asset.bundle"
+      ],
+      "thumbnail": {
+        "items": [
+          {
+            "id": "msp2_login_december_2026_hairg_kals",
+            "source": "https://msp2-content.mspcdns.com/blindv2/webgl/1.0.0/1/msp2_login_december_2026_hairg_kals_asset.bundle",
+            "x": -51.64705882352945,
+            "y": 0.6470588235294201,
+            "scale": 0.8625882352941177,
+            "rotation": -11.549843203021425,
+            "layer": 0,
+            "gender": "girl"
+          },
+          {
+            "id": "msp2_login_december_2026_hatu_kals",
+            "source": "https://msp2-content.mspcdns.com/blindv2/webgl/1.0.0/1/msp2_login_december_2026_hatu_kals_asset.bundle",
+            "x": -92.8235294117647,
+            "y": -85.88235294117645,
+            "scale": 0.7811606911780905,
+            "rotation": -23.175640105945767,
+            "layer": 1,
+            "gender": "unisex"
+          },
+          {
+            "id": "msp2_login_december_2026_topb_kals",
+            "source": "https://msp2-content.mspcdns.com/blindv2/webgl/1.0.0/1/msp2_login_december_2026_topb_kals_asset.bundle",
+            "x": -20.0,
+            "y": 1.1764705882352942,
+            "scale": 0.8075294117647059,
+            "rotation": -1.7,
+            "layer": 2,
+            "gender": "boy"
+          },
+          {
+            "id": "msp2_login_december_2026_topg_kals",
+            "source": "https://msp2-content.mspcdns.com/blindv2/webgl/1.0.0/1/msp2_login_december_2026_topg_kals_asset.bundle",
+            "x": 26.05882352941171,
+            "y": -14.823529411764667,
+            "scale": 0.7220819900030784,
+            "rotation": 15.750915590491463,
+            "layer": 3,
+            "gender": "girl"
+          },
+          {
+            "id": "msp2_login_december_2026_pantsb_kals",
+            "source": "https://msp2-content.mspcdns.com/blindv2/webgl/1.0.0/1/msp2_login_december_2026_pantsb_kals_asset.bundle",
+            "x": -10.588235294117647,
+            "y": 57.64705882352941,
+            "scale": 0.716470588235294,
+            "rotation": -0.9000000000000004,
+            "layer": 4,
+            "gender": "boy"
+          },
+          {
+            "id": "msp2_login_december_2026_pantsg_kals",
+            "source": "https://msp2-content.mspcdns.com/blindv2/webgl/1.0.0/1/msp2_login_december_2026_pantsg_kals_asset.bundle",
+            "x": 69.47058823529412,
+            "y": 0.647058823529477,
+            "scale": 0.751602417353735,
+            "rotation": 28.09185167657583,
+            "layer": 5,
+            "gender": "girl"
+          },
+          {
+            "id": "msp2_login_december_2026_hairb_kals",
+            "source": "https://msp2-content.mspcdns.com/blindv2/webgl/1.0.0/1/msp2_login_december_2026_hairb_kals_asset.bundle",
+            "x": -4.705882352941177,
+            "y": -62.35294117647059,
+            "scale": 0.9084705882352941,
+            "rotation": -6.4,
+            "layer": 6,
+            "gender": "boy"
+          }
+        ],
+        "gender": "girl"
+      },
+      "pageTransform": {
+        "x": -344.0,
+        "y": -118.0,
+        "scale": 1.4934514909253302,
+        "rotation": 0.0
+      },
+      "builtin": false,
+      "beautyItems": [],
+      "galleryPage": 0,
+      "rewardPanel": true
+    },
+    {
+      "id": "october_2026",
+      "name": "october_2026",
+      "title": "OCTOBER 2026",
+      "subtitle": "",
+      "label": "OCTOBER 2026",
+      "assetLinks": [
+        "https://msp2-content.mspcdns.com/blindv2/webgl/1.0.0/1/msp2_login_oktober_2026_dressg_dsn_asset.bundle",
+        "https://msp2-content.mspcdns.com/blindv2/webgl/1.0.0/1/msp2_login_oktober_2026_topb_dsn_asset.bundle",
+        "https://msp2-content.mspcdns.com/blindv2/webgl/1.0.0/1/msp2_login_oktober_2026_socksg_dsn_asset.bundle",
+        "https://msp2-content.mspcdns.com/blindv2/webgl/1.0.0/1/msp2_login_oktober_2026_pantsb_dsn_asset.bundle",
+        "https://msp2-content.mspcdns.com/blindv2/webgl/1.0.0/1/msp2_login_oktober_2026_shoesg_dsn_asset.bundle",
+        "https://msp2-content.mspcdns.com/blindv2/webgl/1.0.0/1/msp2_login_oktober_2026_shoesb_dsn_asset.bundle",
+        "https://msp2-content.mspcdns.com/blindv2/webgl/1.0.0/1/msp2_login_oktober_2026_hairg_dsn_asset.bundle",
+        "https://msp2-content.mspcdns.com/blindv2/webgl/1.0.0/1/msp2_login_oktober_2026_hairb_dsn_asset.bundle"
+      ],
+      "thumbnail": {
+        "items": [
+          {
+            "id": "msp2_login_oktober_2026_dressg_dsn",
+            "source": "https://msp2-content.mspcdns.com/blindv2/webgl/1.0.0/1/msp2_login_oktober_2026_dressg_dsn_asset.bundle",
+            "x": 16.35294117647061,
+            "y": -53.8235294117647,
+            "scale": 0.7298823529411764,
+            "rotation": 24.180502002364815,
+            "layer": 0,
+            "gender": "girl"
+          },
+          {
+            "id": "msp2_login_oktober_2026_topb_dsn",
+            "source": "https://msp2-content.mspcdns.com/blindv2/webgl/1.0.0/1/msp2_login_oktober_2026_topb_dsn_asset.bundle",
+            "x": -12.941176470588236,
+            "y": 1.1764705882352942,
+            "scale": 0.7687058823529411,
+            "rotation": 0.9000000000000004,
+            "layer": 1,
+            "gender": "boy"
+          },
+          {
+            "id": "msp2_login_oktober_2026_shoesg_dsn",
+            "source": "https://msp2-content.mspcdns.com/blindv2/webgl/1.0.0/1/msp2_login_oktober_2026_shoesg_dsn_asset.bundle",
+            "x": 22.705882352941174,
+            "y": 43.82352941176471,
+            "scale": 0.6448235294117648,
+            "rotation": -11.9,
+            "layer": 2,
+            "gender": "girl"
+          },
+          {
+            "id": "msp2_login_oktober_2026_pantsb_dsn",
+            "source": "https://msp2-content.mspcdns.com/blindv2/webgl/1.0.0/1/msp2_login_oktober_2026_pantsb_dsn_asset.bundle",
+            "x": -3.5294117647058822,
+            "y": 57.64705882352941,
+            "scale": 0.6811764705882353,
+            "rotation": 1.7,
+            "layer": 3,
+            "gender": "boy"
+          },
+          {
+            "id": "msp2_login_oktober_2026_hairg_dsn",
+            "source": "https://msp2-content.mspcdns.com/blindv2/webgl/1.0.0/1/msp2_login_oktober_2026_hairg_dsn_asset.bundle",
+            "x": -33.705882352941174,
+            "y": -74.35294117647058,
+            "scale": 0.6755424968698924,
+            "rotation": -22.46704901669783,
+            "layer": 4,
+            "gender": "girl"
+          },
+          {
+            "id": "msp2_login_oktober_2026_shoesb_dsn",
+            "source": "https://msp2-content.mspcdns.com/blindv2/webgl/1.0.0/1/msp2_login_oktober_2026_shoesb_dsn_asset.bundle",
+            "x": -30.58823529411765,
+            "y": 78.82352941176471,
+            "scale": 0.5971764705882354,
+            "rotation": -2.8,
+            "layer": 5,
+            "gender": "boy"
+          },
+          {
+            "id": "msp2_login_oktober_2026_socksg_dsn",
+            "source": "https://msp2-content.mspcdns.com/blindv2/webgl/1.0.0/1/msp2_login_oktober_2026_socksg_dsn_asset.bundle",
+            "x": -51.17647058823533,
+            "y": -16.882352941176435,
+            "scale": 0.8260341465938336,
+            "rotation": -21.5243363235599,
+            "layer": 6,
+            "gender": "girl"
+          },
+          {
+            "id": "msp2_login_oktober_2026_hairb_dsn",
+            "source": "https://msp2-content.mspcdns.com/blindv2/webgl/1.0.0/1/msp2_login_oktober_2026_hairb_dsn_asset.bundle",
+            "x": -11.764705882352942,
+            "y": -62.35294117647059,
+            "scale": 0.9543529411764706,
+            "rotation": -9.0,
+            "layer": 7,
+            "gender": "boy"
+          }
+        ],
+        "gender": "girl"
+      },
+      "pageTransform": {
+        "x": -44.0,
+        "y": -105.0,
+        "scale": 1.6846532839614972,
+        "rotation": 0.0
+      },
+      "builtin": false,
+      "beautyItems": [],
+      "galleryPage": 0,
+      "rewardPanel": true
+    },
+    {
+      "id": "september_2026",
+      "name": "september_2026",
+      "title": "SEPTEMBER_2026",
+      "subtitle": "",
+      "label": "SEPTEMBER_2026",
+      "assetLinks": [
+        "https://msp2-content.mspcdns.com/blindv2/webgl/1.0.0/1/msp2_login_september_2026_topg_dsn_asset.bundle",
+        "https://msp2-content.mspcdns.com/blindv2/webgl/1.0.0/1/msp2_login_september_2026_topb_dsn_asset.bundle",
+        "https://msp2-content.mspcdns.com/blindv2/webgl/1.0.0/1/msp2_login_september_2026_skirtg_dsn_asset.bundle",
+        "https://msp2-content.mspcdns.com/blindv2/webgl/1.0.0/1/msp2_login_september_2026_shortsb_dsn_asset.bundle",
+        "https://msp2-content.mspcdns.com/blindv2/webgl/1.0.0/1/msp2_login_september_2026_bootsg_dsn_asset.bundle",
+        "https://msp2-content.mspcdns.com/blindv2/webgl/1.0.0/1/msp2_login_september_2026_bootsb_dsn_asset.bundle",
+        "https://msp2-content.mspcdns.com/blindv2/webgl/1.0.0/1/msp2_pet_loginsept_2026_squirrel_dg_prop.bundle"
+      ],
+      "thumbnail": {
+        "items": [
+          {
+            "id": "msp2_login_september_2026_topg_dsn",
+            "source": "https://msp2-content.mspcdns.com/blindv2/webgl/1.0.0/1/msp2_login_september_2026_topg_dsn_asset.bundle",
+            "x": -41.64705882352941,
+            "y": -35.823529411764724,
+            "scale": 0.7703937770682898,
+            "rotation": -17.282130774283424,
+            "layer": 0,
+            "gender": "girl"
+          },
+          {
+            "id": "msp2_login_september_2026_topb_dsn",
+            "source": "https://msp2-content.mspcdns.com/blindv2/webgl/1.0.0/1/msp2_login_september_2026_topb_dsn_asset.bundle",
+            "x": -12.941176470588236,
+            "y": 1.1764705882352942,
+            "scale": 0.7687058823529411,
+            "rotation": 0.9000000000000004,
+            "layer": 1,
+            "gender": "boy"
+          },
+          {
+            "id": "msp2_login_september_2026_skirtg_dsn",
+            "source": "https://msp2-content.mspcdns.com/blindv2/webgl/1.0.0/1/msp2_login_september_2026_skirtg_dsn_asset.bundle",
+            "x": 46.529411764705856,
+            "y": 4.647058823529413,
+            "scale": 0.8045919830505255,
+            "rotation": 4.3,
+            "layer": 2,
+            "gender": "girl"
+          },
+          {
+            "id": "msp2_login_september_2026_shortsb_dsn",
+            "source": "https://msp2-content.mspcdns.com/blindv2/webgl/1.0.0/1/msp2_login_september_2026_shortsb_dsn_asset.bundle",
+            "x": -3.5294117647058822,
+            "y": 57.64705882352941,
+            "scale": 0.6811764705882353,
+            "rotation": 1.7,
+            "layer": 3,
+            "gender": "boy"
+          },
+          {
+            "id": "msp2_login_september_2026_bootsg_dsn",
+            "source": "https://msp2-content.mspcdns.com/blindv2/webgl/1.0.0/1/msp2_login_september_2026_bootsg_dsn_asset.bundle",
+            "x": -39.29411764705884,
+            "y": 20.82352941176468,
+            "scale": 0.6448235294117648,
+            "rotation": -11.9,
+            "layer": 4,
+            "gender": "girl"
+          },
+          {
+            "id": "msp2_login_september_2026_bootsb_dsn",
+            "source": "https://msp2-content.mspcdns.com/blindv2/webgl/1.0.0/1/msp2_login_september_2026_bootsb_dsn_asset.bundle",
+            "x": -30.58823529411765,
+            "y": 78.82352941176471,
+            "scale": 0.5971764705882354,
+            "rotation": -2.8,
+            "layer": 5,
+            "gender": "boy"
+          },
+          {
+            "id": "msp2_pet_loginsept_2026_squirrel_dg",
+            "source": "https://msp2-content.mspcdns.com/blindv2/webgl/1.0.0/1/msp2_pet_loginsept_2026_squirrel_dg_prop.bundle",
+            "x": 72.23529411764702,
+            "y": 28.8823529411765,
+            "scale": 1.0359685960947391,
+            "rotation": 4.6,
+            "layer": 6,
+            "gender": "unisex"
+          }
+        ],
+        "gender": "girl"
+      },
+      "pageTransform": {
+        "x": -54.0,
+        "y": -121.0,
+        "scale": 1.5588506294253375,
+        "rotation": 0.0
+      },
+      "builtin": false,
+      "beautyItems": [],
+      "galleryPage": 0,
+      "rewardPanel": true
+    }
+  ]
+}

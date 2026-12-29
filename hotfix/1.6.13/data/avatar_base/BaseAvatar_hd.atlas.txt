@@ -1,0 +1,986 @@
+
+BaseAvatar_hd.png
+size: 1876,524
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Boy/head_front_skincol1
+  rotate: false
+  xy: 2, 306
+  size: 204, 216
+  orig: 204, 216
+  offset: 0, 0
+  index: -1
+Boy/hips_skincol1
+  rotate: false
+  xy: 386, 46
+  size: 148, 190
+  orig: 148, 190
+  offset: 0, 0
+  index: -1
+Boy/leftfootside_skincol1
+  rotate: false
+  xy: 1296, 302
+  size: 114, 80
+  orig: 114, 80
+  offset: 0, 0
+  index: -1
+Boy/lefthand_Lshape_skincol1
+  rotate: true
+  xy: 484, 238
+  size: 74, 102
+  orig: 74, 102
+  offset: 0, 0
+  index: -1
+Boy/lefthand_Lshape_skincol2
+  rotate: false
+  xy: 1708, 194
+  size: 62, 60
+  orig: 62, 60
+  offset: 0, 0
+  index: -1
+Boy/lefthand_claw_skincol1
+  rotate: false
+  xy: 1626, 372
+  size: 64, 80
+  orig: 64, 80
+  offset: 0, 0
+  index: -1
+Boy/lefthand_claw_skincol2
+  rotate: false
+  xy: 1288, 246
+  size: 2, 6
+  orig: 2, 6
+  offset: 0, 0
+  index: -1
+Boy/lefthand_closed_skincol1
+  rotate: true
+  xy: 1634, 168
+  size: 46, 72
+  orig: 46, 72
+  offset: 0, 0
+  index: -1
+Boy/lefthand_closed_skincol2
+  rotate: false
+  xy: 1604, 2
+  size: 16, 10
+  orig: 16, 10
+  offset: 0, 0
+  index: -1
+Boy/lefthand_cupped_skincol1
+  rotate: false
+  xy: 1394, 222
+  size: 64, 76
+  orig: 64, 76
+  offset: 0, 0
+  index: -1
+Boy/lefthand_cupped_skincol2
+  rotate: false
+  xy: 1830, 80
+  size: 24, 32
+  orig: 24, 32
+  offset: 0, 0
+  index: -1
+Boy/lefthand_default_skincol1
+  rotate: false
+  xy: 1194, 2
+  size: 38, 90
+  orig: 38, 90
+  offset: 0, 0
+  index: -1
+Boy/lefthand_default_skincol2
+  rotate: false
+  xy: 1540, 270
+  size: 8, 8
+  orig: 8, 8
+  offset: 0, 0
+  index: -1
+Boy/lefthand_fist1_skincol1
+  rotate: true
+  xy: 1762, 80
+  size: 50, 66
+  orig: 50, 66
+  offset: 0, 0
+  index: -1
+Boy/lefthand_fist1_skincol2
+  rotate: false
+  xy: 1762, 186
+  size: 8, 6
+  orig: 8, 6
+  offset: 0, 0
+  index: -1
+Boy/lefthand_fist2_skincol1
+  rotate: false
+  xy: 1772, 186
+  size: 52, 68
+  orig: 52, 68
+  offset: 0, 0
+  index: -1
+Boy/lefthand_flat1_skincol1
+  rotate: true
+  xy: 1460, 222
+  size: 46, 88
+  orig: 46, 88
+  offset: 0, 0
+  index: -1
+Boy/lefthand_flat1_skincol2
+  rotate: true
+  xy: 1830, 114
+  size: 34, 28
+  orig: 34, 28
+  offset: 0, 0
+  index: -1
+Boy/lefthand_flat2_skincol1
+  rotate: false
+  xy: 1234, 4
+  size: 36, 88
+  orig: 36, 88
+  offset: 0, 0
+  index: -1
+Boy/lefthand_flat2_skincol2
+  rotate: true
+  xy: 1302, 184
+  size: 8, 6
+  orig: 8, 6
+  offset: 0, 0
+  index: -1
+Boy/lefthand_flat3_skincol1
+  rotate: false
+  xy: 246, 2
+  size: 70, 92
+  orig: 70, 92
+  offset: 0, 0
+  index: -1
+Boy/lefthand_peace_skincol1
+  rotate: true
+  xy: 1276, 194
+  size: 50, 88
+  orig: 50, 88
+  offset: 0, 0
+  index: -1
+Boy/lefthand_peace_skincol2
+  rotate: true
+  xy: 528, 36
+  size: 8, 6
+  orig: 8, 6
+  offset: 0, 0
+  index: -1
+Boy/lefthand_point1_skincol1
+  rotate: true
+  xy: 654, 78
+  size: 48, 90
+  orig: 48, 90
+  offset: 0, 0
+  index: -1
+Boy/lefthand_point1_skincol2
+  rotate: false
+  xy: 1868, 428
+  size: 6, 8
+  orig: 6, 8
+  offset: 0, 0
+  index: -1
+Boy/lefthand_point2_skincol1
+  rotate: false
+  xy: 1360, 12
+  size: 46, 86
+  orig: 46, 86
+  offset: 0, 0
+  index: -1
+Boy/lefthand_point2_skincol2
+  rotate: false
+  xy: 492, 36
+  size: 10, 8
+  orig: 10, 8
+  offset: 0, 0
+  index: -1
+Boy/lefthand_splayed_skincol1
+  rotate: true
+  xy: 604, 2
+  size: 74, 90
+  orig: 74, 90
+  offset: 0, 0
+  index: -1
+Boy/lefthand_splayed_skincol2
+  rotate: true
+  xy: 1708, 122
+  size: 70, 52
+  orig: 70, 52
+  offset: 0, 0
+  index: -1
+Boy/lefthand_thumbs_skincol1
+  rotate: false
+  xy: 1460, 270
+  size: 78, 68
+  orig: 78, 68
+  offset: 0, 0
+  index: -1
+Boy/lefthand_thumbs_skincol2
+  rotate: true
+  xy: 1868, 418
+  size: 8, 6
+  orig: 8, 6
+  offset: 0, 0
+  index: -1
+Boy/leftlowerarm_skincol1
+  rotate: true
+  xy: 656, 216
+  size: 52, 150
+  orig: 52, 150
+  offset: 0, 0
+  index: -1
+Boy/leftlowerleg_skincol1
+  rotate: true
+  xy: 656, 270
+  size: 68, 242
+  orig: 68, 242
+  offset: 0, 0
+  index: -1
+Boy/leftupperarm_skincol1
+  rotate: false
+  xy: 536, 36
+  size: 66, 200
+  orig: 66, 200
+  offset: 0, 0
+  index: -1
+Boy/leftupperleg_skincol1
+  rotate: true
+  xy: 656, 432
+  size: 90, 278
+  orig: 90, 278
+  offset: 0, 0
+  index: -1
+Boy/neck_skincol1
+  rotate: true
+  xy: 808, 190
+  size: 78, 90
+  orig: 78, 90
+  offset: 0, 0
+  index: -1
+Boy/rightfootside_skincol1
+  rotate: false
+  xy: 654, 128
+  size: 120, 86
+  orig: 120, 86
+  offset: 0, 0
+  index: -1
+Boy/righthand_Lshape_skincol1
+  rotate: true
+  xy: 900, 180
+  size: 80, 106
+  orig: 80, 106
+  offset: 0, 0
+  index: -1
+Boy/righthand_Lshape_skincol2
+  rotate: false
+  xy: 1550, 216
+  size: 72, 62
+  orig: 72, 62
+  offset: 0, 0
+  index: -1
+Boy/righthand_claw_skincol1
+  rotate: true
+  xy: 808, 116
+  size: 72, 90
+  orig: 72, 90
+  offset: 0, 0
+  index: -1
+Boy/righthand_claw_skincol2
+  rotate: false
+  xy: 1292, 320
+  size: 2, 6
+  orig: 2, 6
+  offset: 0, 0
+  index: -1
+Boy/righthand_closed_skincol1
+  rotate: true
+  xy: 1466, 170
+  size: 50, 82
+  orig: 50, 82
+  offset: 0, 0
+  index: -1
+Boy/righthand_cupped_skincol1
+  rotate: true
+  xy: 1624, 216
+  size: 60, 78
+  orig: 60, 78
+  offset: 0, 0
+  index: -1
+Boy/righthand_default_skincol1
+  rotate: true
+  xy: 1732, 310
+  size: 60, 100
+  orig: 60, 100
+  offset: 0, 0
+  index: -1
+Boy/righthand_default_skincol2
+  rotate: true
+  xy: 1830, 150
+  size: 46, 30
+  orig: 46, 30
+  offset: 0, 0
+  index: -1
+Boy/righthand_fist1_skincol1
+  rotate: false
+  xy: 696, 2
+  size: 50, 74
+  orig: 50, 74
+  offset: 0, 0
+  index: -1
+Boy/righthand_fist1_skincol2
+  rotate: false
+  xy: 1360, 2
+  size: 8, 8
+  orig: 8, 8
+  offset: 0, 0
+  index: -1
+Boy/righthand_fist2_skincol1
+  rotate: false
+  xy: 1408, 68
+  size: 56, 72
+  orig: 56, 72
+  offset: 0, 0
+  index: -1
+Boy/righthand_flat1_skincol1
+  rotate: false
+  xy: 1074, 2
+  size: 50, 96
+  orig: 50, 96
+  offset: 0, 0
+  index: -1
+Boy/righthand_flat1_skincol2
+  rotate: false
+  xy: 1604, 14
+  size: 16, 32
+  orig: 16, 32
+  offset: 0, 0
+  index: -1
+Boy/righthand_flat2_skincol1
+  rotate: true
+  xy: 478, 2
+  size: 32, 102
+  orig: 32, 102
+  offset: 0, 0
+  index: -1
+Boy/righthand_flat2_skincol2
+  rotate: true
+  xy: 478, 36
+  size: 8, 12
+  orig: 8, 12
+  offset: 0, 0
+  index: -1
+Boy/righthand_flat3_skincol1
+  rotate: false
+  xy: 1006, 2
+  size: 66, 96
+  orig: 66, 96
+  offset: 0, 0
+  index: -1
+Boy/righthand_peace_skincol1
+  rotate: false
+  xy: 818, 2
+  size: 60, 98
+  orig: 60, 98
+  offset: 0, 0
+  index: -1
+Boy/righthand_peace_skincol2
+  rotate: false
+  xy: 1276, 246
+  size: 10, 6
+  orig: 10, 6
+  offset: 0, 0
+  index: -1
+Boy/righthand_point1_skincol1
+  rotate: true
+  xy: 1626, 310
+  size: 60, 104
+  orig: 60, 104
+  offset: 0, 0
+  index: -1
+Boy/righthand_point1_skincol2
+  rotate: true
+  xy: 1290, 184
+  size: 8, 10
+  orig: 8, 10
+  offset: 0, 0
+  index: -1
+Boy/righthand_point2_skincol1
+  rotate: true
+  xy: 1106, 272
+  size: 54, 102
+  orig: 54, 102
+  offset: 0, 0
+  index: -1
+Boy/righthand_point2_skincol2
+  rotate: true
+  xy: 504, 36
+  size: 8, 10
+  orig: 8, 10
+  offset: 0, 0
+  index: -1
+Boy/righthand_splayed_skincol1
+  rotate: true
+  xy: 1008, 180
+  size: 80, 98
+  orig: 80, 98
+  offset: 0, 0
+  index: -1
+Boy/righthand_splayed_skincol2
+  rotate: false
+  xy: 1628, 110
+  size: 76, 56
+  orig: 76, 56
+  offset: 0, 0
+  index: -1
+Boy/righthand_thumbs_skincol1
+  rotate: false
+  xy: 1110, 100
+  size: 88, 78
+  orig: 88, 78
+  offset: 0, 0
+  index: -1
+Boy/righthand_thumbs_skincol2
+  rotate: false
+  xy: 220, 88
+  size: 10, 6
+  orig: 10, 6
+  offset: 0, 0
+  index: -1
+Boy/rightlowerarm_skincol1
+  rotate: false
+  xy: 604, 78
+  size: 48, 160
+  orig: 48, 160
+  offset: 0, 0
+  index: -1
+Boy/rightlowerleg_skincol1
+  rotate: true
+  xy: 936, 452
+  size: 70, 250
+  orig: 70, 250
+  offset: 0, 0
+  index: -1
+Boy/rightupperarm_skincol1
+  rotate: true
+  xy: 912, 314
+  size: 68, 192
+  orig: 68, 192
+  offset: 0, 0
+  index: -1
+Boy/rightupperleg_skincol1
+  rotate: true
+  xy: 2, 2
+  size: 84, 242
+  orig: 84, 242
+  offset: 0, 0
+  index: -1
+Boy/shadow
+  rotate: false
+  xy: 936, 384
+  size: 236, 66
+  orig: 236, 66
+  offset: 0, 0
+  index: -1
+Boy/torso_skincol1
+  rotate: false
+  xy: 208, 306
+  size: 176, 216
+  orig: 176, 216
+  offset: 0, 0
+  index: -1
+Girl/head_front_skincol1
+  rotate: false
+  xy: 2, 88
+  size: 202, 216
+  orig: 202, 216
+  offset: 0, 0
+  index: -1
+Girl/hips_skincol1
+  rotate: true
+  xy: 1692, 372
+  size: 150, 174
+  orig: 150, 174
+  offset: 0, 0
+  index: -1
+Girl/leftfootside_skincol1
+  rotate: false
+  xy: 1008, 108
+  size: 100, 70
+  orig: 100, 70
+  offset: 0, 0
+  index: -1
+Girl/lefthand_Lshape_skincol1
+  rotate: false
+  xy: 936, 4
+  size: 68, 96
+  orig: 68, 96
+  offset: 0, 0
+  index: -1
+Girl/lefthand_Lshape_skincol2
+  rotate: false
+  xy: 1762, 132
+  size: 66, 52
+  orig: 66, 52
+  offset: 0, 0
+  index: -1
+Girl/lefthand_claw_skincol1
+  rotate: true
+  xy: 1544, 48
+  size: 60, 76
+  orig: 60, 76
+  offset: 0, 0
+  index: -1
+Girl/lefthand_closed_skincol1
+  rotate: true
+  xy: 1532, 4
+  size: 42, 70
+  orig: 42, 70
+  offset: 0, 0
+  index: -1
+Girl/lefthand_closed_skincol2
+  rotate: false
+  xy: 1868, 498
+  size: 6, 10
+  orig: 6, 10
+  offset: 0, 0
+  index: -1
+Girl/lefthand_cupped_skincol1
+  rotate: true
+  xy: 1466, 68
+  size: 62, 76
+  orig: 62, 76
+  offset: 0, 0
+  index: -1
+Girl/lefthand_cupped_skincol2
+  rotate: true
+  xy: 1868, 408
+  size: 8, 6
+  orig: 8, 6
+  offset: 0, 0
+  index: -1
+Girl/lefthand_fist1_skincol2
+  rotate: true
+  xy: 1868, 408
+  size: 8, 6
+  orig: 8, 6
+  offset: 0, 0
+  index: -1
+Girl/lefthand_default_skincol1
+  rotate: true
+  xy: 1466, 132
+  size: 36, 80
+  orig: 36, 80
+  offset: 0, 0
+  index: -1
+Girl/lefthand_default_skincol2
+  rotate: false
+  xy: 1092, 280
+  size: 12, 32
+  orig: 12, 32
+  offset: 0, 0
+  index: -1
+Girl/lefthand_fist1_skincol1
+  rotate: true
+  xy: 318, 50
+  size: 44, 64
+  orig: 44, 64
+  offset: 0, 0
+  index: -1
+Girl/lefthand_fist2_skincol1
+  rotate: false
+  xy: 1480, 2
+  size: 50, 64
+  orig: 50, 64
+  offset: 0, 0
+  index: -1
+Girl/lefthand_fist2_skincol2
+  rotate: false
+  xy: 516, 36
+  size: 10, 8
+  orig: 10, 8
+  offset: 0, 0
+  index: -1
+Girl/lefthand_flat1_skincol1
+  rotate: false
+  xy: 1834, 284
+  size: 40, 86
+  orig: 40, 86
+  offset: 0, 0
+  index: -1
+Girl/lefthand_flat1_skincol2
+  rotate: true
+  xy: 1366, 214
+  size: 30, 26
+  orig: 30, 26
+  offset: 0, 0
+  index: -1
+Girl/lefthand_flat2_skincol1
+  rotate: false
+  xy: 776, 126
+  size: 30, 88
+  orig: 30, 88
+  offset: 0, 0
+  index: -1
+Girl/lefthand_flat2_skincol2
+  rotate: true
+  xy: 232, 88
+  size: 6, 10
+  orig: 6, 10
+  offset: 0, 0
+  index: -1
+Girl/lefthand_flat3_skincol1
+  rotate: false
+  xy: 1200, 94
+  size: 60, 88
+  orig: 60, 88
+  offset: 0, 0
+  index: -1
+Girl/lefthand_peace_skincol1
+  rotate: false
+  xy: 1310, 100
+  size: 44, 92
+  orig: 44, 92
+  offset: 0, 0
+  index: -1
+Girl/lefthand_peace_skincol2
+  rotate: true
+  xy: 1868, 486
+  size: 10, 6
+  orig: 10, 6
+  offset: 0, 0
+  index: -1
+Girl/lefthand_point1_skincol1
+  rotate: false
+  xy: 1262, 94
+  size: 46, 88
+  orig: 46, 88
+  offset: 0, 0
+  index: -1
+Girl/lefthand_point1_skincol2
+  rotate: false
+  xy: 1868, 474
+  size: 6, 10
+  orig: 6, 10
+  offset: 0, 0
+  index: -1
+Girl/lefthand_point2_skincol1
+  rotate: false
+  xy: 1272, 4
+  size: 42, 88
+  orig: 42, 88
+  offset: 0, 0
+  index: -1
+Girl/lefthand_point2_skincol2
+  rotate: false
+  xy: 1370, 2
+  size: 8, 8
+  orig: 8, 8
+  offset: 0, 0
+  index: -1
+Girl/lefthand_splayed_skincol1
+  rotate: false
+  xy: 1108, 180
+  size: 76, 90
+  orig: 76, 90
+  offset: 0, 0
+  index: -1
+Girl/lefthand_splayed_skincol2
+  rotate: false
+  xy: 1548, 110
+  size: 78, 58
+  orig: 78, 58
+  offset: 0, 0
+  index: -1
+Girl/lefthand_thumbs_skincol1
+  rotate: false
+  xy: 1408, 2
+  size: 70, 64
+  orig: 70, 64
+  offset: 0, 0
+  index: -1
+Girl/lefthand_thumbs_skincol2
+  rotate: true
+  xy: 1868, 462
+  size: 10, 6
+  orig: 10, 6
+  offset: 0, 0
+  index: -1
+Girl/leftlowerarm_skincol1
+  rotate: false
+  xy: 1412, 300
+  size: 46, 150
+  orig: 46, 150
+  offset: 0, 0
+  index: -1
+Girl/leftlowerleg_skincol1
+  rotate: true
+  xy: 1440, 454
+  size: 68, 250
+  orig: 68, 250
+  offset: 0, 0
+  index: -1
+Girl/leftupperarm_skincol1
+  rotate: true
+  xy: 900, 262
+  size: 50, 190
+  orig: 50, 190
+  offset: 0, 0
+  index: -1
+Girl/leftupperleg_skincol1
+  rotate: false
+  xy: 386, 238
+  size: 96, 284
+  orig: 96, 284
+  offset: 0, 0
+  index: -1
+Girl/neck_skincol1
+  rotate: false
+  xy: 1126, 4
+  size: 66, 94
+  orig: 66, 94
+  offset: 0, 0
+  index: -1
+Girl/rightfootside_skincol1
+  rotate: false
+  xy: 900, 102
+  size: 106, 76
+  orig: 106, 76
+  offset: 0, 0
+  index: -1
+Girl/righthand_Lshape_skincol1
+  rotate: false
+  xy: 1460, 340
+  size: 78, 112
+  orig: 78, 112
+  offset: 0, 0
+  index: -1
+Girl/righthand_Lshape_skincol2
+  rotate: false
+  xy: 588, 240
+  size: 66, 72
+  orig: 66, 72
+  offset: 0, 0
+  index: -1
+Girl/righthand_claw_skincol1
+  rotate: true
+  xy: 1540, 280
+  size: 66, 84
+  orig: 66, 84
+  offset: 0, 0
+  index: -1
+Girl/righthand_closed_skincol1
+  rotate: true
+  xy: 1550, 170
+  size: 44, 82
+  orig: 44, 82
+  offset: 0, 0
+  index: -1
+Girl/righthand_cupped_skincol1
+  rotate: false
+  xy: 1402, 142
+  size: 62, 78
+  orig: 62, 78
+  offset: 0, 0
+  index: -1
+Girl/righthand_cupped_skincol2
+  rotate: false
+  xy: 1402, 130
+  size: 4, 10
+  orig: 4, 10
+  offset: 0, 0
+  index: -1
+Girl/righthand_default_skincol1
+  rotate: false
+  xy: 1356, 100
+  size: 44, 92
+  orig: 44, 92
+  offset: 0, 0
+  index: -1
+Girl/righthand_default_skincol2
+  rotate: false
+  xy: 1834, 250
+  size: 40, 32
+  orig: 40, 32
+  offset: 0, 0
+  index: -1
+Girl/righthand_fist1_skincol1
+  rotate: true
+  xy: 1622, 58
+  size: 50, 74
+  orig: 50, 74
+  offset: 0, 0
+  index: -1
+Girl/righthand_fist1_skincol2
+  rotate: true
+  xy: 206, 88
+  size: 6, 12
+  orig: 6, 12
+  offset: 0, 0
+  index: -1
+Girl/righthand_fist2_skincol1
+  rotate: true
+  xy: 1622, 2
+  size: 54, 70
+  orig: 54, 70
+  offset: 0, 0
+  index: -1
+Girl/righthand_fist2_skincol2
+  rotate: true
+  xy: 1868, 398
+  size: 8, 6
+  orig: 8, 6
+  offset: 0, 0
+  index: -1
+Girl/righthand_flat1_skincol1
+  rotate: false
+  xy: 1316, 4
+  size: 42, 94
+  orig: 42, 94
+  offset: 0, 0
+  index: -1
+Girl/righthand_flat1_skincol2
+  rotate: false
+  xy: 1402, 118
+  size: 4, 10
+  orig: 4, 10
+  offset: 0, 0
+  index: -1
+Girl/righthand_flat2_skincol1
+  rotate: true
+  xy: 1626, 278
+  size: 30, 104
+  orig: 30, 104
+  offset: 0, 0
+  index: -1
+Girl/righthand_flat2_skincol2
+  rotate: true
+  xy: 1276, 184
+  size: 8, 12
+  orig: 8, 12
+  offset: 0, 0
+  index: -1
+Girl/righthand_flat3_skincol1
+  rotate: false
+  xy: 748, 2
+  size: 68, 98
+  orig: 68, 98
+  offset: 0, 0
+  index: -1
+Girl/righthand_peace_skincol1
+  rotate: true
+  xy: 1732, 256
+  size: 52, 100
+  orig: 52, 100
+  offset: 0, 0
+  index: -1
+Girl/righthand_peace_skincol2
+  rotate: true
+  xy: 1868, 450
+  size: 10, 6
+  orig: 10, 6
+  offset: 0, 0
+  index: -1
+Girl/righthand_point1_skincol1
+  rotate: true
+  xy: 1292, 246
+  size: 54, 100
+  orig: 54, 100
+  offset: 0, 0
+  index: -1
+Girl/righthand_point1_skincol2
+  rotate: false
+  xy: 1868, 510
+  size: 6, 12
+  orig: 6, 12
+  offset: 0, 0
+  index: -1
+Girl/righthand_point2_skincol1
+  rotate: false
+  xy: 880, 2
+  size: 54, 98
+  orig: 54, 98
+  offset: 0, 0
+  index: -1
+Girl/righthand_point2_skincol2
+  rotate: false
+  xy: 1826, 198
+  size: 46, 50
+  orig: 46, 50
+  offset: 0, 0
+  index: -1
+Girl/righthand_splayed_skincol1
+  rotate: false
+  xy: 1540, 348
+  size: 84, 104
+  orig: 84, 104
+  offset: 0, 0
+  index: -1
+Girl/righthand_splayed_skincol2
+  rotate: false
+  xy: 1186, 184
+  size: 88, 68
+  orig: 88, 68
+  offset: 0, 0
+  index: -1
+Girl/righthand_thumbs_skincol1
+  rotate: false
+  xy: 1210, 254
+  size: 80, 72
+  orig: 80, 72
+  offset: 0, 0
+  index: -1
+Girl/righthand_thumbs_skincol2
+  rotate: true
+  xy: 1868, 438
+  size: 10, 6
+  orig: 10, 6
+  offset: 0, 0
+  index: -1
+Girl/rightlowerarm_skincol1
+  rotate: true
+  xy: 318, 2
+  size: 42, 158
+  orig: 42, 158
+  offset: 0, 0
+  index: -1
+Girl/rightlowerleg_skincol1
+  rotate: true
+  xy: 1188, 452
+  size: 70, 250
+  orig: 70, 250
+  offset: 0, 0
+  index: -1
+Girl/rightupperarm_skincol1
+  rotate: true
+  xy: 1106, 328
+  size: 54, 188
+  orig: 54, 188
+  offset: 0, 0
+  index: -1
+Girl/rightupperleg_skincol1
+  rotate: true
+  xy: 656, 340
+  size: 90, 254
+  orig: 90, 254
+  offset: 0, 0
+  index: -1
+Girl/torso_boytop_skincol1
+  rotate: false
+  xy: 484, 314
+  size: 170, 208
+  orig: 170, 208
+  offset: 0, 0
+  index: -1
+Girl/torso_skincol1
+  rotate: false
+  xy: 206, 96
+  size: 178, 208
+  orig: 178, 208
+  offset: 0, 0
+  index: -1
+shadow
+  rotate: false
+  xy: 1174, 384
+  size: 236, 66
+  orig: 236, 66
+  offset: 0, 0
+  index: -1

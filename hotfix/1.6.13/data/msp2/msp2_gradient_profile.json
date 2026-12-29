@@ -1,0 +1,71 @@
+{
+  "source": "MSP2.data",
+  "sourceSha256": "6b0356f2ff4fba1eb81c105ef1e8fcf08283478fa9e4e6c445b27d8a01ccb6b9",
+  "extractedAt": "2026-05-12",
+  "textureUtilities": {
+    "class": "Client.Helper.TextureUtilities",
+    "gradientShader": "MSP/GradientColourableTexture",
+    "predefinedGradientTextureWidth": 64,
+    "defaultUiShader": "UI/Default",
+    "default3dShader": "Unlit/Transparent",
+    "colourableShaders": {
+      "MSP/ColourableTexture": 6,
+      "MSP/ColourableUnlitTexture": 6,
+      "MSP/ColourableTexture9Layers": 9,
+      "MSP/ColourableUnlitTexture9Layers": 9
+    }
+  },
+  "shaderProperties": {
+    "colors": [
+      "_Color1",
+      "_Color2",
+      "_Color3",
+      "_Color4",
+      "_Color5",
+      "_Color6",
+      "_Color7",
+      "_Color8",
+      "_Color9"
+    ],
+    "mainTexture": "_MainTex",
+    "colorMask": "_ColorMask",
+    "straightAlphaInput": "_StraightAlphaInput",
+    "cutoff": "_Cutoff",
+    "stencil": [
+      "_StencilComp",
+      "_Stencil",
+      "_StencilOp",
+      "_StencilWriteMask",
+      "_StencilReadMask"
+    ]
+  },
+  "gradientTypes": {
+    "None": 0,
+    "Horizontal": 1,
+    "Vertical": 2,
+    "Diagonal": 3
+  },
+  "spineRendering": {
+    "premultipliedAlphaInput": true,
+    "straightAlphaInputDefault": 0,
+    "blend": {
+      "src": "ONE",
+      "dst": "ONE_MINUS_SRC_ALPHA"
+    },
+    "slotTint": true,
+    "twoColorTint": true,
+    "colorTimelineAlpha": true,
+    "slotBlendModes": [
+      "normal",
+      "multiply",
+      "screen",
+      "additive"
+    ]
+  },
+  "implementationNotes": [
+    "MSP2 supports up to nine colourable layers through MSP/ColourableTexture9Layers.",
+    "Clothing Spine slots named col1..col9 must all be detected; stopping at col7 drops late mask layers and can make gradients look flat or incorrectly transparent.",
+    "Gradient direction metadata exists as GradientType None/Horizontal/Vertical/Diagonal for UGC/background data. Clothing bundles usually preserve visible gradients through the texture plus col-layer tinting.",
+    "PMA input with ONE / ONE_MINUS_SRC_ALPHA blending must be kept; straight-alpha drawing creates dark or dirty gradient edges."
+  ]
+}

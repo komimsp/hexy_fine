@@ -1,0 +1,184 @@
+{
+  "format": "HexyFineUserQuests1",
+  "pageCount": 1,
+  "removed": [],
+  "packs": [
+    {
+      "id": "halloween_2026",
+      "name": "halloween_2026",
+      "title": "halloween 2026",
+      "subtitle": "",
+      "label": "halloween 2026",
+      "assetLinks": [
+        "https://msp2-content.mspcdns.com/blind/addressables/webgl/1824/msp2_halloween_2026_qpiercingsg_mmj_asset.bundle",
+        "https://msp2-content.mspcdns.com/blind/addressables/webgl/1824/msp2_halloween_2026_qpiercingsb_mmj_asset.bundle",
+        "https://msp2-content.mspcdns.com/blind/addressables/webgl/1824/msp2_halloween_2026_qbootsg_mmj_asset.bundle",
+        "https://msp2-content.mspcdns.com/blind/addressables/webgl/1824/msp2_halloween_2026_qbootsb_mmj_asset.bundle",
+        "https://msp2-content.mspcdns.com/blind/addressables/webgl/1824/msp2_halloween_2026_qskirtg_mmj_asset.bundle",
+        "https://msp2-content.mspcdns.com/blind/addressables/webgl/1824/msp2_halloween_2026_qshortsb_mmj_asset.bundle",
+        "https://msp2-content.mspcdns.com/blind/addressables/webgl/1824/msp2_halloween_2026_questskullu_asj_asset.bundle",
+        "https://msp2-content.mspcdns.com/blind/addressables/webgl/1824/msp2_halloween_2026_qtopg_mmj_asset.bundle",
+        "https://msp2-content.mspcdns.com/blind/addressables/webgl/1824/msp2_halloween_2026_qtopb_mmj_asset.bundle",
+        "https://msp2-content.mspcdns.com/blind/addressables/webgl/1824/msp2_halloween_2026_qghosthairg_ecr_asset.bundle",
+        "https://msp2-content.mspcdns.com/blind/addressables/webgl/1824/msp2_halloween_2026_qghosthairb_ecr_asset.bundle",
+        "https://msp2-content.mspcdns.com/blind/addressables/webgl/1824/msp2_halloween_2026_questmouthg_asj_asset.bundle",
+        "https://msp2-content.mspcdns.com/blind/addressables/webgl/1824/msp2_halloween_2026_questmouthb_asj_asset.bundle",
+        "https://msp2-content.mspcdns.com/blind/addressables/webgl/1824/msp2_pet_halloween_2026_ghostcat_lsz_prop.bundle"
+      ],
+      "thumbnail": {
+        "items": [
+          {
+            "id": "msp2_halloween_2026_qpiercingsg_mmj",
+            "source": "https://msp2-content.mspcdns.com/blind/addressables/webgl/1824/msp2_halloween_2026_qpiercingsg_mmj_asset.bundle",
+            "x": -18.823529411764707,
+            "y": -5.882352941176471,
+            "scale": 0.6192941176470588,
+            "rotation": -5.2,
+            "layer": 0,
+            "gender": "boy"
+          },
+          {
+            "id": "msp2_halloween_2026_qpiercingsb_mmj",
+            "source": "https://msp2-content.mspcdns.com/blind/addressables/webgl/1824/msp2_halloween_2026_qpiercingsb_mmj_asset.bundle",
+            "x": 5.882352941176471,
+            "y": -5.882352941176471,
+            "scale": 0.6522352941176471,
+            "rotation": 3.9,
+            "layer": 1,
+            "gender": "girl"
+          },
+          {
+            "id": "msp2_halloween_2026_qbootsg_mmj",
+            "source": "https://msp2-content.mspcdns.com/blind/addressables/webgl/1824/msp2_halloween_2026_qbootsg_mmj_asset.bundle",
+            "x": -24.176470588235297,
+            "y": 85.68903844496784,
+            "scale": 0.6607058823529414,
+            "rotation": -6.7,
+            "layer": 2,
+            "gender": "girl"
+          },
+          {
+            "id": "msp2_halloween_2026_qbootsb_mmj",
+            "source": "https://msp2-content.mspcdns.com/blind/addressables/webgl/1824/msp2_halloween_2026_qbootsb_mmj_asset.bundle",
+            "x": -48.23529411764706,
+            "y": 78.82352941176471,
+            "scale": 0.6130588235294118,
+            "rotation": -9.3,
+            "layer": 3,
+            "gender": "boy"
+          },
+          {
+            "id": "msp2_halloween_2026_qskirtg_mmj",
+            "source": "https://msp2-content.mspcdns.com/blind/addressables/webgl/1824/msp2_halloween_2026_qskirtg_mmj_asset.bundle",
+            "x": -10.588235294117647,
+            "y": 57.64705882352941,
+            "scale": 0.716470588235294,
+            "rotation": -0.9,
+            "layer": 4,
+            "gender": "girl"
+          },
+          {
+            "id": "msp2_halloween_2026_qshortsb_mmj",
+            "source": "https://msp2-content.mspcdns.com/blind/addressables/webgl/1824/msp2_halloween_2026_qshortsb_mmj_asset.bundle",
+            "x": 14.117647058823529,
+            "y": 57.64705882352941,
+            "scale": 0.6635294117647058,
+            "rotation": 8.2,
+            "layer": 5,
+            "gender": "boy"
+          },
+          {
+            "id": "msp2_halloween_2026_questskullu_asj",
+            "source": "https://msp2-content.mspcdns.com/blind/addressables/webgl/1824/msp2_halloween_2026_questskullu_asj_asset.bundle",
+            "x": 17.06479420381433,
+            "y": -15.596037023207721,
+            "scale": 0.6522352941176471,
+            "rotation": 2.6,
+            "layer": 6,
+            "gender": "unisex"
+          },
+          {
+            "id": "msp2_halloween_2026_qtopg_mmj",
+            "source": "https://msp2-content.mspcdns.com/blind/addressables/webgl/1824/msp2_halloween_2026_qtopg_mmj_asset.bundle",
+            "x": 22.942328957950366,
+            "y": -21.99018590590532,
+            "scale": 0.8075294117647059,
+            "rotation": 6.646233825197191,
+            "layer": 7,
+            "gender": "girl"
+          },
+          {
+            "id": "msp2_halloween_2026_qtopb_mmj",
+            "source": "https://msp2-content.mspcdns.com/blind/addressables/webgl/1824/msp2_halloween_2026_qtopb_mmj_asset.bundle",
+            "x": -30.58823529411765,
+            "y": 1.1764705882352942,
+            "scale": 0.7492941176470589,
+            "rotation": -5.6,
+            "layer": 8,
+            "gender": "boy"
+          },
+          {
+            "id": "msp2_halloween_2026_qghosthairg_ecr",
+            "source": "https://msp2-content.mspcdns.com/blind/addressables/webgl/1824/msp2_halloween_2026_qghosthairg_ecr_asset.bundle",
+            "x": -65.56097232594212,
+            "y": -28.85570301729087,
+            "scale": 0.9314117647058824,
+            "rotation": -14.2,
+            "layer": 9,
+            "gender": "girl"
+          },
+          {
+            "id": "msp2_halloween_2026_qghosthairb_ecr",
+            "source": "https://msp2-content.mspcdns.com/blind/addressables/webgl/1824/msp2_halloween_2026_qghosthairb_ecr_asset.bundle",
+            "x": -1.1764705882352942,
+            "y": -62.35294117647059,
+            "scale": 0.8625882352941177,
+            "rotation": -5.1,
+            "layer": 10,
+            "gender": "boy"
+          },
+          {
+            "id": "msp2_halloween_2026_questmouthg_asj",
+            "source": "https://msp2-content.mspcdns.com/blind/addressables/webgl/1824/msp2_halloween_2026_questmouthg_asj_asset.bundle",
+            "x": 17.064779842601098,
+            "y": 55.23051991182214,
+            "scale": 0.4658823529411765,
+            "rotation": 8.3,
+            "layer": 11,
+            "gender": "girl"
+          },
+          {
+            "id": "msp2_halloween_2026_questmouthb_asj",
+            "source": "https://msp2-content.mspcdns.com/blind/addressables/webgl/1824/msp2_halloween_2026_questmouthb_asj_asset.bundle",
+            "x": -57.64705882352941,
+            "y": -17.647058823529413,
+            "scale": 0.48941176470588243,
+            "rotation": 5.7,
+            "layer": 12,
+            "gender": "boy"
+          },
+          {
+            "id": "msp2_pet_halloween_2026_ghostcat_lsz",
+            "source": "https://msp2-content.mspcdns.com/blind/addressables/webgl/1824/msp2_pet_halloween_2026_ghostcat_lsz_prop.bundle",
+            "x": 66.12952557732078,
+            "y": 8.204527013442096,
+            "scale": 0.6584705882352941,
+            "rotation": -1.9,
+            "layer": 13,
+            "gender": "unisex"
+          }
+        ],
+        "gender": "girl"
+      },
+      "pageTransform": {
+        "x": 0.0,
+        "y": 0.0,
+        "scale": 1.0,
+        "rotation": 0.0
+      },
+      "builtin": false,
+      "galleryPage": 0,
+      "questPanel": true
+    }
+  ]
+}

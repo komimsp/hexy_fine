@@ -1,0 +1,187 @@
+{
+  "cancelAnimationsBehaviour": 0,
+  "Layer": "TopTight",
+  "TesterGender": 0,
+  "UseSpineCarriableRotateTimeline": 0,
+  "Name": "basetop",
+  "bones": [],
+  "slots": [
+    {
+      "name": "basetop.basetop_Torso_col1",
+      "bone": "Torso",
+      "attachment": "basetop_Torso_col1",
+      "position": "BODY_UPPER",
+      "color1": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      },
+      "color2": {
+        "r": 0.0,
+        "g": 0.0,
+        "b": 0.0,
+        "a": 1.0
+      },
+      "blendMode": 0
+    },
+    {
+      "name": "basetop.basetop_Torso_nocol",
+      "bone": "Torso",
+      "attachment": "basetop_Torso_nocol",
+      "position": "basetop.basetop_Torso_col1",
+      "color1": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      },
+      "color2": {
+        "r": 0.0,
+        "g": 0.0,
+        "b": 0.0,
+        "a": 1.0
+      },
+      "blendMode": 0
+    }
+  ],
+  "slotOrder": [],
+  "iks": [],
+  "transforms": [],
+  "paths": [],
+  "skins": [
+    {
+      "name": "default",
+      "slots": [
+        {
+          "name": "basetop.basetop_Torso_nocol",
+          "attachments": [
+            {
+              "name": "basetop_torso_nocol",
+              "key": "basetop_Torso_nocol",
+              "path": "basetop/basetop_torso_nocol",
+              "bakeGroupName": "basetop|Torso",
+              "attachmentType": 0,
+              "x": 56.849998474121094,
+              "y": -4.949999809265137,
+              "scaleX": 0.20000000298023224,
+              "scaleY": 0.20000000298023224,
+              "rotation": -94.16999816894531,
+              "width": 385.0,
+              "height": 385.0,
+              "attachmentColor": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+              },
+              "parent": "",
+              "deform": 0,
+              "uvs": [],
+              "vertices": [],
+              "triangles": [],
+              "hull": 0,
+              "edges": []
+            }
+          ]
+        },
+        {
+          "name": "basetop.basetop_Torso_col1",
+          "attachments": [
+            {
+              "name": "basetop_torso_col1",
+              "key": "basetop_Torso_col1",
+              "path": "basetop/basetop_torso_col1",
+              "bakeGroupName": "basetop|Torso",
+              "attachmentType": 0,
+              "x": 56.849998474121094,
+              "y": -4.949999809265137,
+              "scaleX": 0.20000000298023224,
+              "scaleY": 0.20000000298023224,
+              "rotation": -94.16999816894531,
+              "width": 385.0,
+              "height": 385.0,
+              "attachmentColor": {
+                "r": 0.800000011920929,
+                "g": 0.800000011920929,
+                "b": 0.800000011920929,
+                "a": 1.0
+              },
+              "parent": "",
+              "deform": 0,
+              "uvs": [],
+              "vertices": [],
+              "triangles": [],
+              "hull": 0,
+              "edges": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "events": [],
+  "animations": [],
+  "MovementSpeedScaler": 1.0,
+  "slotGroups": [],
+  "atlasPages": [
+    {
+      "name": "basetop_hd.png",
+      "format": 6,
+      "minFilter": 1,
+      "magFilter": 1,
+      "uWrap": 1,
+      "vWrap": 1,
+      "width": 217,
+      "height": 310
+    }
+  ],
+  "atlasRegions": [
+    {
+      "pageIndex": 0,
+      "name": "basetop/basetop_torso_col1",
+      "x": 0,
+      "y": 0,
+      "width": 154,
+      "height": 154,
+      "u": 0.0,
+      "v": 1.0,
+      "u2": 0.7096773982048035,
+      "v2": 0.5032258033752441,
+      "offsetX": 0.0,
+      "offsetY": 0.0,
+      "originalWidth": 154,
+      "originalHeight": 154,
+      "index": -1,
+      "rotate": 0,
+      "splits": [],
+      "pads": []
+    },
+    {
+      "pageIndex": 0,
+      "name": "basetop/basetop_torso_nocol",
+      "x": 0,
+      "y": 156,
+      "width": 154,
+      "height": 154,
+      "u": 0.0,
+      "v": 0.49677419662475586,
+      "u2": 0.7096773982048035,
+      "v2": 0.0,
+      "offsetX": 0.0,
+      "offsetY": 0.0,
+      "originalWidth": 154,
+      "originalHeight": 154,
+      "index": -1,
+      "rotate": 0,
+      "splits": [],
+      "pads": []
+    }
+  ],
+  "material": {
+    "m_FileID": 0,
+    "m_PathID": 45
+  },
+  "m_Name": "basetop_asset",
+  "scriptName": "SpineAttachmentAsset"
+}
