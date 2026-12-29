@@ -1,0 +1,103 @@
+{
+  "sklep": {
+    "id": 13,
+    "strona": 1,
+    "liczba_wynikow_na_strone": 100
+  },
+  "cdn": {
+    "base": "https://msp2-content.mspcdns.com/blind/addressables/webgl/1764"
+  },
+  "mapowanie_tagow": {
+    "154": { "id": "all", "tag": "CategoryTagAllBeauty", "label": "Wszystko" },
+    "146": { "id": "eyes", "tag": "CategoryTagEyes", "label": "Oczy" },
+    "147": { "id": "brows", "tag": "CategoryTagEyeBrows", "label": "Brwi" },
+    "143": { "id": "nose", "tag": "CategoryTagNose", "label": "Nos" },
+    "144": { "id": "mouth", "tag": "CategoryTagMouth", "label": "Usta" },
+    "145": { "id": "jaw", "tag": "CategoryTagJaw", "label": "Twarz" },
+    "64": { "id": "skin", "tag": "CategoryTagSkinColor", "label": "Skóra" },
+    "149": { "id": "makeup", "tag": "CategoryTagMakeUp", "label": "Makijaż" },
+    "383": { "id": "nails", "tag": "CategoryTagNailColor", "label": "Paznokcie" }
+  },
+  "chlopak": {
+    "tag_plci": 60,
+    "kategorie": {
+      "tag_64": {
+        "tag_kategorii": 64,
+        "url": "https://eu.mspapis.com/shopinventory/v1/shops/13/listings?&page=1&pageSize=100&tag=64&tag=60"
+      },
+      "tag_143": {
+        "tag_kategorii": 143,
+        "url": "https://eu.mspapis.com/shopinventory/v1/shops/13/listings?&page=1&pageSize=100&tag=143&tag=60"
+      },
+      "tag_144": {
+        "tag_kategorii": 144,
+        "url": "https://eu.mspapis.com/shopinventory/v1/shops/13/listings?&page=1&pageSize=100&tag=144&tag=60"
+      },
+      "tag_145": {
+        "tag_kategorii": 145,
+        "url": "https://eu.mspapis.com/shopinventory/v1/shops/13/listings?&page=1&pageSize=100&tag=145&tag=60"
+      },
+      "tag_146": {
+        "tag_kategorii": 146,
+        "url": "https://eu.mspapis.com/shopinventory/v1/shops/13/listings?&page=1&pageSize=100&tag=146&tag=60"
+      },
+      "tag_147": {
+        "tag_kategorii": 147,
+        "url": "https://eu.mspapis.com/shopinventory/v1/shops/13/listings?&page=1&pageSize=100&tag=147&tag=60"
+      },
+      "tag_149": {
+        "tag_kategorii": 149,
+        "url": "https://eu.mspapis.com/shopinventory/v1/shops/13/listings?&page=1&pageSize=100&tag=149&tag=60"
+      },
+      "tag_154": {
+        "tag_kategorii": 154,
+        "url": "https://eu.mspapis.com/shopinventory/v1/shops/13/listings?&page=1&pageSize=100&tag=154&tag=60"
+      },
+      "tag_383": {
+        "tag_kategorii": 383,
+        "url": "https://eu.mspapis.com/shopinventory/v1/shops/13/listings?&page=1&pageSize=100&tag=383&tag=60"
+      }
+    }
+  },
+  "dziewczyna": {
+    "tag_plci": 61,
+    "kategorie": {
+      "tag_64": {
+        "tag_kategorii": 64,
+        "url": "https://eu.mspapis.com/shopinventory/v1/shops/13/listings?&page=1&pageSize=100&tag=64&tag=61"
+      },
+      "tag_143": {
+        "tag_kategorii": 143,
+        "url": "https://eu.mspapis.com/shopinventory/v1/shops/13/listings?&page=1&pageSize=100&tag=143&tag=61"
+      },
+      "tag_144": {
+        "tag_kategorii": 144,
+        "url": "https://eu.mspapis.com/shopinventory/v1/shops/13/listings?&page=1&pageSize=100&tag=144&tag=61"
+      },
+      "tag_145": {
+        "tag_kategorii": 145,
+        "url": "https://eu.mspapis.com/shopinventory/v1/shops/13/listings?&page=1&pageSize=100&tag=145&tag=61"
+      },
+      "tag_146": {
+        "tag_kategorii": 146,
+        "url": "https://eu.mspapis.com/shopinventory/v1/shops/13/listings?&page=1&pageSize=100&tag=146&tag=61"
+      },
+      "tag_147": {
+        "tag_kategorii": 147,
+        "url": "https://eu.mspapis.com/shopinventory/v1/shops/13/listings?&page=1&pageSize=100&tag=147&tag=61"
+      },
+      "tag_149": {
+        "tag_kategorii": 149,
+        "url": "https://eu.mspapis.com/shopinventory/v1/shops/13/listings?&page=1&pageSize=100&tag=149&tag=61"
+      },
+      "tag_154": {
+        "tag_kategorii": 154,
+        "url": "https://eu.mspapis.com/shopinventory/v1/shops/13/listings?&page=1&pageSize=100&tag=154&tag=61"
+      },
+      "tag_383": {
+        "tag_kategorii": 383,
+        "url": "https://eu.mspapis.com/shopinventory/v1/shops/13/listings?&page=1&pageSize=100&tag=383&tag=61"
+      }
+    }
+  }
+}

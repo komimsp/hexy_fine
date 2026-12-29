@@ -1,0 +1,210 @@
+<svg class="brand-logo-svg" aria-hidden="true" viewBox="0 0 1200 720" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient id="hf-hexyFill" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#FFE3F2"/>
+          <stop offset="42%" stop-color="#FFB4DA"/>
+          <stop offset="100%" stop-color="#EF8BC7"/>
+        </linearGradient>
+
+        <linearGradient id="hf-fineFill" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#F2E8FF"/>
+          <stop offset="46%" stop-color="#D2BEFF"/>
+          <stop offset="100%" stop-color="#A887EF"/>
+        </linearGradient>
+
+        <linearGradient id="hf-pinkStar" x1="0" y1="-48" x2="0" y2="55" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#FFD5E9"/>
+          <stop offset="28%" stop-color="#FFB3D8"/>
+          <stop offset="68%" stop-color="#FF8FC6"/>
+          <stop offset="100%" stop-color="#EA69AC"/>
+        </linearGradient>
+
+        <linearGradient id="hf-purpleStar" x1="0" y1="-48" x2="0" y2="55" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#E5D7FF"/>
+          <stop offset="28%" stop-color="#CBB2FF"/>
+          <stop offset="68%" stop-color="#AA82EC"/>
+          <stop offset="100%" stop-color="#865BCB"/>
+        </linearGradient>
+
+        <linearGradient id="hf-blueStar" x1="0" y1="-48" x2="0" y2="55" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#D6EEFF"/>
+          <stop offset="28%" stop-color="#A9D9FF"/>
+          <stop offset="68%" stop-color="#72B7FA"/>
+          <stop offset="100%" stop-color="#4D94DF"/>
+        </linearGradient>
+
+        <linearGradient id="hf-pinkStarDepth" x1="0" y1="-42" x2="0" y2="58" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#E76FAF"/>
+          <stop offset="58%" stop-color="#C84D91"/>
+          <stop offset="100%" stop-color="#9F326E"/>
+        </linearGradient>
+
+        <linearGradient id="hf-purpleStarDepth" x1="0" y1="-42" x2="0" y2="58" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#9A76DB"/>
+          <stop offset="58%" stop-color="#7651B8"/>
+          <stop offset="100%" stop-color="#57378F"/>
+        </linearGradient>
+
+        <linearGradient id="hf-blueStarDepth" x1="0" y1="-42" x2="0" y2="58" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#66ACEB"/>
+          <stop offset="58%" stop-color="#3E82CA"/>
+          <stop offset="100%" stop-color="#2863A7"/>
+        </linearGradient>
+
+        <radialGradient id="hf-starGlow" cx="31%" cy="18%" r="76%">
+          <stop offset="0%" stop-color="#FFFFFF" stop-opacity=".72"/>
+          <stop offset="38%" stop-color="#FFFFFF" stop-opacity=".24"/>
+          <stop offset="78%" stop-color="#FFFFFF" stop-opacity="0"/>
+        </radialGradient>
+
+        <radialGradient id="hf-starShade" cx="-11" cy="-17" r="73" gradientUnits="userSpaceOnUse">
+          <stop offset="40%" stop-color="#4B286F" stop-opacity="0"/>
+          <stop offset="70%" stop-color="#4B286F" stop-opacity=".07"/>
+          <stop offset="88%" stop-color="#4B286F" stop-opacity=".2"/>
+          <stop offset="100%" stop-color="#3D205F" stop-opacity=".38"/>
+        </radialGradient>
+
+        <filter id="hf-starSoftShadow" x="-35%" y="-35%" width="170%" height="185%" color-interpolation-filters="sRGB">
+          <feDropShadow dx="0" dy="7" stdDeviation="4.2" flood-color="#684B91" flood-opacity=".3"/>
+          <feDropShadow dx="0" dy="2" stdDeviation="1.2" flood-color="#FFFFFF" flood-opacity=".22"/>
+        </filter>
+
+        <filter id="hf-starPlasticBevel" x="-18%" y="-18%" width="136%" height="142%" color-interpolation-filters="sRGB">
+          <feGaussianBlur in="SourceAlpha" stdDeviation="2.1" result="softSurface"/>
+          <feSpecularLighting
+            in="softSurface"
+            surfaceScale="4.8"
+            specularConstant=".58"
+            specularExponent="22"
+            lighting-color="#FFFFFF"
+            result="specular"
+          >
+            <fePointLight x="-36" y="-52" z="72"/>
+          </feSpecularLighting>
+          <feComposite in="specular" in2="SourceAlpha" operator="in" result="clippedSpecular"/>
+          <feBlend in="SourceGraphic" in2="clippedSpecular" mode="screen"/>
+        </filter>
+
+        <filter id="hf-starHighlightGlow" x="-45%" y="-45%" width="190%" height="190%" color-interpolation-filters="sRGB">
+          <feGaussianBlur in="SourceGraphic" stdDeviation="1.6" result="softGlow"/>
+          <feMerge>
+            <feMergeNode in="softGlow"/>
+            <feMergeNode in="SourceGraphic"/>
+          </feMerge>
+        </filter>
+
+        <filter id="hf-shadow" x="-20%" y="-20%" width="140%" height="140%">
+          <feDropShadow dx="0" dy="16" stdDeviation="6" flood-color="#4B3F72" flood-opacity=".25"/>
+        </filter>
+
+        <!-- Symetryczna, miękko zaokrąglona gwiazda narysowana krzywymi -->
+        <path id="hf-star" d="M0,-47 C6,-47 10,-40 13,-32 L18,-21 C20,-16 24,-13 30,-12 L42,-10 C51,-9 55,-1 50,6 L41,18 C37,23 36,27 37,33 L39,43 C41,52 32,58 24,53 L10,44 C4,40 -4,40 -10,44 L-24,53 C-32,58 -41,52 -39,43 L-37,33 C-36,27 -37,23 -41,18 L-50,6 C-55,-1 -51,-9 -42,-10 L-30,-12 C-24,-13 -20,-16 -18,-21 L-13,-32 C-10,-40 -6,-47 0,-47 Z"/>
+        <path id="hf-spark" d="M0,-20 C2,-7 7,-2 20,0 C7,2 2,7 0,20 C-2,7 -7,2 -20,0 C-7,-2 -2,-7 0,-20Z"/>
+      </defs>
+
+      <!-- Gwiazdki ROZRZUCONE dookoła (poprawiony konflikt transformacji) -->
+      <g transform="translate(180, 200) rotate(-12) scale(0.85)">
+        <g class="anim-inner-1">
+          <g class="kstar pink">
+            <use class="kstar-depth" href="#hf-star"/><use class="kstar-border" href="#hf-star"/><use class="kstar-body" href="#hf-star"/>
+            <use class="kstar-glow" href="#hf-star"/><use class="kstar-shade" href="#hf-star"/>
+            <path class="kstar-shine" d="M-27,-9 C-21,-25 -10,-35 4,-37"/>
+            <path class="face-eye" d="M-20 2 C-16 -4 -9 -4 -5 2"/><path class="face-eye" d="M5 2 C9 -4 16 -4 20 2"/><path class="face-mouth" d="M-9 13 C-4 20 4 20 9 13"/>
+            <ellipse class="face-blush" cx="-24" cy="14" rx="6" ry="4"/><ellipse class="face-blush" cx="24" cy="14" rx="6" ry="4"/>
+          </g>
+        </g>
+      </g>
+
+      <g transform="translate(310, 110) rotate(5) scale(0.6)">
+        <g class="anim-inner-2">
+          <g class="kstar blue">
+            <use class="kstar-depth" href="#hf-star"/><use class="kstar-border" href="#hf-star"/><use class="kstar-body" href="#hf-star"/>
+            <use class="kstar-glow" href="#hf-star"/><use class="kstar-shade" href="#hf-star"/>
+            <path class="kstar-shine" d="M-27,-9 C-21,-25 -10,-35 4,-37"/>
+            <path class="face-eye" d="M-20 2 C-16 -4 -9 -4 -5 2"/><path class="face-eye" d="M5 2 C9 -4 16 -4 20 2"/><path class="face-mouth" d="M-9 13 C-4 20 4 20 9 13"/>
+            <ellipse class="face-blush" cx="-24" cy="14" rx="6" ry="4"/><ellipse class="face-blush" cx="24" cy="14" rx="6" ry="4"/>
+          </g>
+        </g>
+      </g>
+
+      <g transform="translate(1000, 180) rotate(15) scale(0.7)">
+        <g class="anim-inner-3">
+          <g class="kstar purple">
+            <use class="kstar-depth" href="#hf-star"/><use class="kstar-border" href="#hf-star"/><use class="kstar-body" href="#hf-star"/>
+            <use class="kstar-glow" href="#hf-star"/><use class="kstar-shade" href="#hf-star"/>
+            <path class="kstar-shine" d="M-27,-9 C-21,-25 -10,-35 4,-37"/>
+            <path class="face-eye" d="M-20 2 C-16 -4 -9 -4 -5 2"/><path class="face-eye" d="M5 2 C9 -4 16 -4 20 2"/><path class="face-mouth" d="M-9 13 C-4 20 4 20 9 13"/>
+            <ellipse class="face-blush" cx="-24" cy="14" rx="6" ry="4"/><ellipse class="face-blush" cx="24" cy="14" rx="6" ry="4"/>
+          </g>
+        </g>
+      </g>
+
+      <g transform="translate(220, 560) rotate(-8) scale(0.65)">
+        <g class="anim-inner-1">
+          <g class="kstar purple">
+            <use class="kstar-depth" href="#hf-star"/><use class="kstar-border" href="#hf-star"/><use class="kstar-body" href="#hf-star"/>
+            <use class="kstar-glow" href="#hf-star"/><use class="kstar-shade" href="#hf-star"/>
+            <path class="kstar-shine" d="M-27,-9 C-21,-25 -10,-35 4,-37"/>
+            <path class="face-eye" d="M-20 2 C-16 -4 -9 -4 -5 2"/><path class="face-eye" d="M5 2 C9 -4 16 -4 20 2"/><path class="face-mouth" d="M-9 13 C-4 20 4 20 9 13"/>
+            <ellipse class="face-blush" cx="-24" cy="14" rx="6" ry="4"/><ellipse class="face-blush" cx="24" cy="14" rx="6" ry="4"/>
+          </g>
+        </g>
+      </g>
+
+      <g transform="translate(930, 560) rotate(-5) scale(0.8)">
+        <g class="anim-inner-2">
+          <g class="kstar pink">
+            <use class="kstar-depth" href="#hf-star"/><use class="kstar-border" href="#hf-star"/><use class="kstar-body" href="#hf-star"/>
+            <use class="kstar-glow" href="#hf-star"/><use class="kstar-shade" href="#hf-star"/>
+            <path class="kstar-shine" d="M-27,-9 C-21,-25 -10,-35 4,-37"/>
+            <path class="face-eye" d="M-20 2 C-16 -4 -9 -4 -5 2"/><path class="face-eye" d="M5 2 C9 -4 16 -4 20 2"/><path class="face-mouth" d="M-9 13 C-4 20 4 20 9 13"/>
+            <ellipse class="face-blush" cx="-24" cy="14" rx="6" ry="4"/><ellipse class="face-blush" cx="24" cy="14" rx="6" ry="4"/>
+          </g>
+        </g>
+      </g>
+
+      <!-- Białe iskry: zewnętrzna grupa ustala pozycję, wewnętrzna tylko animuje -->
+      <g transform="translate(105 48) scale(.34)"><use class="spark-motion spark-a" href="#hf-spark" fill="#FFF"/></g>
+      <g transform="translate(245 250) scale(.28)"><use class="spark-motion spark-b" href="#hf-spark" fill="#FFF"/></g>
+      <g transform="translate(445 150) scale(.22)"><use class="spark-motion spark-c" href="#hf-spark" fill="#FFF"/></g>
+      <g transform="translate(865 100) scale(.27)"><use class="spark-motion spark-b" href="#hf-spark" fill="#FFF"/></g>
+      <g transform="translate(1080 350) scale(.23)"><use class="spark-motion spark-a" href="#hf-spark" fill="#FFF"/></g>
+      <g transform="translate(985 640) scale(.25)"><use class="spark-motion spark-c" href="#hf-spark" fill="#FFF"/></g>
+
+      <!-- GŁÓWNE LOGO -->
+      <g filter="url(#hf-shadow)">
+        
+        <!-- HEXY -->
+        <g id="hf-hexy-word">
+          <text class="hexy txt-depth" x="600" y="325" transform="translate(0, 14)">hexy</text> <!-- Przesunięcie warstwy = efekt 3D! -->
+          <text class="hexy txt-blue" x="600" y="325">hexy</text>
+          <text class="hexy txt-purple" x="600" y="325">hexy</text>
+          <text class="hexy txt-white" x="600" y="325">hexy</text>
+          <text class="hexy txt-fill" x="600" y="325">hexy</text>
+        </g>
+
+        <!-- FINE: serce uczestniczy w każdej warstwie napisu. -->
+        <g id="hf-fine-word">
+          <g transform="translate(0 14)">
+            <text class="fine txt-depth" x="600" y="520">fine</text>
+            <path data-fine-heart class="heart-depth" transform="translate(545 375) scale(.58)" d="M0 55 C-7 49 -35 33 -36 15 C-37 -4 -13 -12 0 5 C13 -12 37 -4 36 15 C35 33 7 49 0 55Z"/>
+          </g>
+
+          <text class="fine txt-blue" x="600" y="520">fine</text>
+          <path data-fine-heart class="heart-blue" transform="translate(545 375) scale(.58)" d="M0 55 C-7 49 -35 33 -36 15 C-37 -4 -13 -12 0 5 C13 -12 37 -4 36 15 C35 33 7 49 0 55Z"/>
+
+          <text class="fine txt-purple" x="600" y="520">fine</text>
+          <path data-fine-heart class="heart-purple" transform="translate(545 375) scale(.58)" d="M0 55 C-7 49 -35 33 -36 15 C-37 -4 -13 -12 0 5 C13 -12 37 -4 36 15 C35 33 7 49 0 55Z"/>
+
+          <text class="fine txt-white" x="600" y="520">fine</text>
+          <path data-fine-heart class="heart-white" transform="translate(545 375) scale(.58)" d="M0 55 C-7 49 -35 33 -36 15 C-37 -4 -13 -12 0 5 C13 -12 37 -4 36 15 C35 33 7 49 0 55Z"/>
+
+          <text id="hf-fine-fill-text" class="fine txt-fill" x="600" y="520">fine</text>
+          <path data-fine-heart class="heart-main" transform="translate(545 375) scale(.58)" d="M0 55 C-7 49 -35 33 -36 15 C-37 -4 -13 -12 0 5 C13 -12 37 -4 36 15 C35 33 7 49 0 55Z"/>
+          <g data-fine-heart transform="translate(545 375) scale(.58)">
+            <ellipse class="heart-gloss" cx="-13" cy="5" rx="5" ry="9" transform="rotate(-28 -13 5)"/>
+          </g>
+        </g>
+
+      </g>
+    </svg>

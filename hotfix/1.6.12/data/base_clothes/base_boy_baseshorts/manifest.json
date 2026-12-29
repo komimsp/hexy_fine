@@ -1,0 +1,44 @@
+{
+  "app": "app_MSPalette_msp2",
+  "mode": "clothing",
+  "type": "clothing",
+  "itemId": "base_boy_baseshorts",
+  "label": "boy_baseshorts",
+  "gender": "boy",
+  "category": "bottom",
+  "layer": "BottomsTight",
+  "types": [
+    "bottom",
+    "tights"
+  ],
+  "baseGarment": true,
+  "bundleName": "boy_baseshorts_asset.bundle",
+  "structureName": "boy_baseshorts",
+  "structureFile": "structure.json",
+  "baseAvatarFile": "/data/avatar_base/BaseAvatar.json",
+  "mainTexture": "texture_hd.png",
+  "textures": [
+    {
+      "file": "texture_0.png",
+      "assetName": "boy_baseshorts_hd",
+      "pathId": "167",
+      "width": 300,
+      "height": 466
+    }
+  ],
+  "colors": [],
+  "slotCount": 6,
+  "skinCount": 1,
+  "atlasRegionCount": 6,
+  "animationNames": [],
+  "animationCount": 0,
+  "transform": {
+    "x": 0,
+    "y": 0,
+    "z": 0,
+    "scale": 1,
+    "scaleX": 1,
+    "scaleY": 1,
+    "rotation": 0
+  }
+}

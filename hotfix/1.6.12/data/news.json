@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "activePage": 0,
+  "selectedId": null,
+  "pages": [
+    {"id": "published-news-page-1", "title": "Strona 1", "objects": []},
+    {"id": "published-news-page-2", "title": "Strona 2", "objects": []},
+    {"id": "published-news-page-3", "title": "Strona 3", "objects": []},
+    {"id": "published-news-page-4", "title": "Strona 4", "objects": []},
+    {"id": "published-news-page-5", "title": "Strona 5", "objects": []}
+  ]
+}

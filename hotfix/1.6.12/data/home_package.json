@@ -1,0 +1,194 @@
+{
+  "id": "frostedcamp_2026",
+  "label": "Frosted Camp 2026",
+  "title": "Frosted Camp 2026",
+  "subtitle": "CAMPAIGN",
+  "items": [
+    {
+      "id": "msp2_frostedcamp_2026_bodyglitg_asj",
+      "url": "https://msp2-content.mspcdns.com/blindv2/webgl/1.0.0/1/msp2_frostedcamp_2026_bodyglitg_asj_asset.bundle",
+      "previewUrl": "https://msp2-content.mspcdns.com/blindv2/webgl/1.0.0/1/msp2_frostedcamp_2026_bodyglitg_asj_preview.bundle",
+      "gender": "girl",
+      "genderOverride": "girl",
+      "category": "asset",
+      "label": "Asset G",
+      "defaultColors": []
+    },
+    {
+      "id": "msp2_frostedcamp_2026_crowng_asj",
+      "url": "https://msp2-content.mspcdns.com/blindv2/webgl/1.0.0/1/msp2_frostedcamp_2026_crowng_asj_asset.bundle",
+      "previewUrl": "https://msp2-content.mspcdns.com/blindv2/webgl/1.0.0/1/msp2_frostedcamp_2026_crowng_asj_preview.bundle",
+      "gender": "girl",
+      "genderOverride": "girl",
+      "category": "asset",
+      "label": "Asset G",
+      "defaultColors": []
+    },
+    {
+      "id": "msp2_frostedcamp_2026_dressg_asj",
+      "url": "https://msp2-content.mspcdns.com/blindv2/webgl/1.0.0/1/msp2_frostedcamp_2026_dressg_asj_asset.bundle",
+      "previewUrl": "https://msp2-content.mspcdns.com/blindv2/webgl/1.0.0/1/msp2_frostedcamp_2026_dressg_asj_preview.bundle",
+      "gender": "girl",
+      "genderOverride": "girl",
+      "category": "dress",
+      "label": "Sukienka G",
+      "defaultColors": []
+    },
+    {
+      "id": "msp2_frostedcamp_2026_eyesb_asj",
+      "url": "https://msp2-content.mspcdns.com/blindv2/webgl/1.0.0/1/msp2_frostedcamp_2026_eyesb_asj_asset.bundle",
+      "previewUrl": "https://msp2-content.mspcdns.com/blindv2/webgl/1.0.0/1/msp2_frostedcamp_2026_eyesb_asj_preview.bundle",
+      "gender": "boy",
+      "genderOverride": "boy",
+      "category": "eyes",
+      "label": "Eyes B",
+      "defaultColors": []
+    },
+    {
+      "id": "msp2_frostedcamp_2026_eyesg_asj",
+      "url": "https://msp2-content.mspcdns.com/blindv2/webgl/1.0.0/1/msp2_frostedcamp_2026_eyesg_asj_asset.bundle",
+      "previewUrl": "https://msp2-content.mspcdns.com/blindv2/webgl/1.0.0/1/msp2_frostedcamp_2026_eyesg_asj_preview.bundle",
+      "gender": "girl",
+      "genderOverride": "girl",
+      "category": "eyes",
+      "label": "Eyes G",
+      "defaultColors": []
+    },
+    {
+      "id": "msp2_frostedcamp_2026_hairb_asj",
+      "url": "https://msp2-content.mspcdns.com/blindv2/webgl/1.0.0/1/msp2_frostedcamp_2026_hairb_asj_asset.bundle",
+      "previewUrl": "https://msp2-content.mspcdns.com/blindv2/webgl/1.0.0/1/msp2_frostedcamp_2026_hairb_asj_preview.bundle",
+      "gender": "boy",
+      "genderOverride": "boy",
+      "category": "hair",
+      "label": "Włosy B",
+      "defaultColors": []
+    },
+    {
+      "id": "msp2_frostedcamp_2026_hairg_asj",
+      "url": "https://msp2-content.mspcdns.com/blindv2/webgl/1.0.0/1/msp2_frostedcamp_2026_hairg_asj_asset.bundle",
+      "previewUrl": "https://msp2-content.mspcdns.com/blindv2/webgl/1.0.0/1/msp2_frostedcamp_2026_hairg_asj_preview.bundle",
+      "gender": "girl",
+      "genderOverride": "girl",
+      "category": "hair",
+      "label": "Włosy G",
+      "defaultColors": []
+    },
+    {
+      "id": "msp2_frostedcamp_2026_jeansb_asj",
+      "url": "https://msp2-content.mspcdns.com/blindv2/webgl/1.0.0/1/msp2_frostedcamp_2026_jeansb_asj_asset.bundle",
+      "previewUrl": "https://msp2-content.mspcdns.com/blindv2/webgl/1.0.0/1/msp2_frostedcamp_2026_jeansb_asj_preview.bundle",
+      "gender": "boy",
+      "genderOverride": "boy",
+      "category": "pants",
+      "label": "Spodnie B",
+      "defaultColors": []
+    },
+    {
+      "id": "msp2_frostedcamp_2026_shoesb_asj",
+      "url": "https://msp2-content.mspcdns.com/blindv2/webgl/1.0.0/1/msp2_frostedcamp_2026_shoesb_asj_asset.bundle",
+      "previewUrl": "https://msp2-content.mspcdns.com/blindv2/webgl/1.0.0/1/msp2_frostedcamp_2026_shoesb_asj_preview.bundle",
+      "gender": "boy",
+      "genderOverride": "boy",
+      "category": "shoes",
+      "label": "Buty B",
+      "defaultColors": []
+    },
+    {
+      "id": "msp2_frostedcamp_2026_topb_asj",
+      "url": "https://msp2-content.mspcdns.com/blindv2/webgl/1.0.0/1/msp2_frostedcamp_2026_topb_asj_asset.bundle",
+      "previewUrl": "https://msp2-content.mspcdns.com/blindv2/webgl/1.0.0/1/msp2_frostedcamp_2026_topb_asj_preview.bundle",
+      "gender": "boy",
+      "genderOverride": "boy",
+      "category": "top",
+      "label": "Top B",
+      "defaultColors": []
+    },
+    {
+      "id": "msp2_frostedcamp_2026_wings2u_asj",
+      "url": "https://msp2-content.mspcdns.com/blindv2/webgl/1.0.0/1/msp2_frostedcamp_2026_wings2u_asj_asset.bundle",
+      "previewUrl": "https://msp2-content.mspcdns.com/blindv2/webgl/1.0.0/1/msp2_frostedcamp_2026_wings2u_asj_preview.bundle",
+      "gender": "boy",
+      "genderOverride": "boy",
+      "category": "wings",
+      "label": "Skrzydła B",
+      "defaultColors": []
+    },
+    {
+      "id": "msp2_frostedcamp_2026_wingsu_asj",
+      "url": "https://msp2-content.mspcdns.com/blindv2/webgl/1.0.0/1/msp2_frostedcamp_2026_wingsu_asj_asset.bundle",
+      "previewUrl": "https://msp2-content.mspcdns.com/blindv2/webgl/1.0.0/1/msp2_frostedcamp_2026_wingsu_asj_preview.bundle",
+      "gender": "girl",
+      "genderOverride": "girl",
+      "category": "wings",
+      "label": "Skrzydła G",
+      "defaultColors": []
+    },
+    {
+      "id": "msp2_pet_frostedcamp_2026_lynx_dg",
+      "url": "https://msp2-content.mspcdns.com/blindv2/webgl/1.0.0/1/msp2_pet_frostedcamp_2026_lynx_dg_prop.bundle",
+      "previewUrl": "",
+      "gender": "unisex",
+      "genderOverride": "unisex",
+      "category": "pet",
+      "label": "Pet U",
+      "defaultColors": []
+    }
+  ],
+  "thumbnail": {
+    "items": [
+      {
+        "id": "msp2_frostedcamp_2026_bodyglitg_asj",
+        "gender": "girl"
+      },
+      {
+        "id": "msp2_frostedcamp_2026_crowng_asj",
+        "gender": "girl"
+      },
+      {
+        "id": "msp2_frostedcamp_2026_dressg_asj",
+        "gender": "girl"
+      },
+      {
+        "id": "msp2_frostedcamp_2026_eyesb_asj",
+        "gender": "boy"
+      },
+      {
+        "id": "msp2_frostedcamp_2026_eyesg_asj",
+        "gender": "girl"
+      },
+      {
+        "id": "msp2_frostedcamp_2026_hairb_asj",
+        "gender": "boy"
+      },
+      {
+        "id": "msp2_frostedcamp_2026_hairg_asj",
+        "gender": "girl"
+      },
+      {
+        "id": "msp2_frostedcamp_2026_jeansb_asj",
+        "gender": "boy"
+      },
+      {
+        "id": "msp2_frostedcamp_2026_shoesb_asj",
+        "gender": "boy"
+      },
+      {
+        "id": "msp2_frostedcamp_2026_topb_asj",
+        "gender": "boy"
+      },
+      {
+        "id": "msp2_frostedcamp_2026_wings2u_asj",
+        "gender": "boy"
+      },
+      {
+        "id": "msp2_frostedcamp_2026_wingsu_asj",
+        "gender": "girl"
+      },
+      {
+        "id": "msp2_pet_frostedcamp_2026_lynx_dg",
+        "gender": "unisex"
+      }
+    ]
+  }
+}

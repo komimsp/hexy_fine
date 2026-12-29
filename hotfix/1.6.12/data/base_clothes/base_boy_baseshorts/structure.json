@@ -1,0 +1,471 @@
+{
+  "cancelAnimationsBehaviour": 0,
+  "Layer": "BottomsTight",
+  "TesterGender": 0,
+  "UseSpineCarriableRotateTimeline": 0,
+  "Name": "boy_baseshorts",
+  "bones": [],
+  "slots": [
+    {
+      "name": "boy_baseshorts.box_LeftUpperLeg_col1",
+      "bone": "LeftUpperLeg",
+      "attachment": "box_LeftUpperLeg_col1",
+      "position": "LEFT_UPPER_LEG",
+      "color1": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      },
+      "color2": {
+        "r": 0.0,
+        "g": 0.0,
+        "b": 0.0,
+        "a": 1.0
+      },
+      "blendMode": 0
+    },
+    {
+      "name": "boy_baseshorts.box_LeftUpperLeg_nocol",
+      "bone": "LeftUpperLeg",
+      "attachment": "box_LeftUpperLeg_nocol",
+      "position": "boy_baseshorts.box_LeftUpperLeg_col1",
+      "color1": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      },
+      "color2": {
+        "r": 0.0,
+        "g": 0.0,
+        "b": 0.0,
+        "a": 1.0
+      },
+      "blendMode": 0
+    },
+    {
+      "name": "boy_baseshorts.box_Hips_col1",
+      "bone": "Hips",
+      "attachment": "box_Hips_col1",
+      "position": "BODY_LOWER",
+      "color1": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      },
+      "color2": {
+        "r": 0.0,
+        "g": 0.0,
+        "b": 0.0,
+        "a": 1.0
+      },
+      "blendMode": 0
+    },
+    {
+      "name": "boy_baseshorts.box_Hips_nocol",
+      "bone": "Hips",
+      "attachment": "box_Hips_nocol",
+      "position": "boy_baseshorts.box_Hips_col1",
+      "color1": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      },
+      "color2": {
+        "r": 0.0,
+        "g": 0.0,
+        "b": 0.0,
+        "a": 1.0
+      },
+      "blendMode": 0
+    },
+    {
+      "name": "boy_baseshorts.box_RightUpperLeg_col1",
+      "bone": "RightUpperLeg",
+      "attachment": "box_RightUpperLeg_col1",
+      "position": "RIGHT_UPPER_LEG",
+      "color1": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      },
+      "color2": {
+        "r": 0.0,
+        "g": 0.0,
+        "b": 0.0,
+        "a": 1.0
+      },
+      "blendMode": 0
+    },
+    {
+      "name": "boy_baseshorts.box_RightUpperLeg_nocol",
+      "bone": "RightUpperLeg",
+      "attachment": "box_RightUpperLeg_nocol",
+      "position": "boy_baseshorts.box_RightUpperLeg_col1",
+      "color1": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      },
+      "color2": {
+        "r": 0.0,
+        "g": 0.0,
+        "b": 0.0,
+        "a": 1.0
+      },
+      "blendMode": 0
+    }
+  ],
+  "slotOrder": [],
+  "iks": [],
+  "transforms": [],
+  "paths": [],
+  "skins": [
+    {
+      "name": "default",
+      "slots": [
+        {
+          "name": "boy_baseshorts.box_Hips_col1",
+          "attachments": [
+            {
+              "name": "Symbol 26",
+              "key": "box_Hips_col1",
+              "path": "boy_baseshorts/Symbol 26",
+              "bakeGroupName": "boy_baseshorts|Hips",
+              "attachmentType": 0,
+              "x": -2.25,
+              "y": 2.109999895095825,
+              "scaleX": 0.20000000298023224,
+              "scaleY": 0.20000000298023224,
+              "rotation": -82.01000213623047,
+              "width": 385.0,
+              "height": 270.0,
+              "attachmentColor": {
+                "r": 0.800000011920929,
+                "g": 0.800000011920929,
+                "b": 0.800000011920929,
+                "a": 1.0
+              },
+              "parent": "",
+              "deform": 0,
+              "uvs": [],
+              "vertices": [],
+              "triangles": [],
+              "hull": 0,
+              "edges": []
+            }
+          ]
+        },
+        {
+          "name": "boy_baseshorts.box_LeftUpperLeg_nocol",
+          "attachments": [
+            {
+              "name": "Symbol 17",
+              "key": "box_LeftUpperLeg_nocol",
+              "path": "boy_baseshorts/Symbol 17",
+              "bakeGroupName": "boy_baseshorts|LeftUpperLeg",
+              "attachmentType": 0,
+              "x": 19.1299991607666,
+              "y": -0.05000000074505806,
+              "scaleX": 0.20000000298023224,
+              "scaleY": 0.20000000298023224,
+              "rotation": 90.27999877929688,
+              "width": 240.0,
+              "height": 410.0,
+              "attachmentColor": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+              },
+              "parent": "",
+              "deform": 0,
+              "uvs": [],
+              "vertices": [],
+              "triangles": [],
+              "hull": 0,
+              "edges": []
+            }
+          ]
+        },
+        {
+          "name": "boy_baseshorts.box_Hips_nocol",
+          "attachments": [
+            {
+              "name": "Symbol 27",
+              "key": "box_Hips_nocol",
+              "path": "boy_baseshorts/Symbol 27",
+              "bakeGroupName": "boy_baseshorts|Hips",
+              "attachmentType": 0,
+              "x": -2.25,
+              "y": 2.109999895095825,
+              "scaleX": 0.20000000298023224,
+              "scaleY": 0.20000000298023224,
+              "rotation": -82.01000213623047,
+              "width": 385.0,
+              "height": 270.0,
+              "attachmentColor": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+              },
+              "parent": "",
+              "deform": 0,
+              "uvs": [],
+              "vertices": [],
+              "triangles": [],
+              "hull": 0,
+              "edges": []
+            }
+          ]
+        },
+        {
+          "name": "boy_baseshorts.box_LeftUpperLeg_col1",
+          "attachments": [
+            {
+              "name": "Symbol 16",
+              "key": "box_LeftUpperLeg_col1",
+              "path": "boy_baseshorts/Symbol 16",
+              "bakeGroupName": "boy_baseshorts|LeftUpperLeg",
+              "attachmentType": 0,
+              "x": 19.1299991607666,
+              "y": -0.05000000074505806,
+              "scaleX": 0.20000000298023224,
+              "scaleY": 0.20000000298023224,
+              "rotation": 90.27999877929688,
+              "width": 240.0,
+              "height": 410.0,
+              "attachmentColor": {
+                "r": 0.800000011920929,
+                "g": 0.800000011920929,
+                "b": 0.800000011920929,
+                "a": 1.0
+              },
+              "parent": "",
+              "deform": 0,
+              "uvs": [],
+              "vertices": [],
+              "triangles": [],
+              "hull": 0,
+              "edges": []
+            }
+          ]
+        },
+        {
+          "name": "boy_baseshorts.box_RightUpperLeg_nocol",
+          "attachments": [
+            {
+              "name": "Symbol 23",
+              "key": "box_RightUpperLeg_nocol",
+              "path": "boy_baseshorts/Symbol 23",
+              "bakeGroupName": "boy_baseshorts|RightUpperLeg",
+              "attachmentType": 0,
+              "x": 23.389999389648438,
+              "y": -2.5,
+              "scaleX": 0.20000000298023224,
+              "scaleY": 0.20000000298023224,
+              "rotation": 89.30999755859375,
+              "width": 240.0,
+              "height": 335.0,
+              "attachmentColor": {
+                "r": 1.0,
+                "g": 1.0,
+                "b": 1.0,
+                "a": 1.0
+              },
+              "parent": "",
+              "deform": 0,
+              "uvs": [],
+              "vertices": [],
+              "triangles": [],
+              "hull": 0,
+              "edges": []
+            }
+          ]
+        },
+        {
+          "name": "boy_baseshorts.box_RightUpperLeg_col1",
+          "attachments": [
+            {
+              "name": "Symbol 22",
+              "key": "box_RightUpperLeg_col1",
+              "path": "boy_baseshorts/Symbol 22",
+              "bakeGroupName": "boy_baseshorts|RightUpperLeg",
+              "attachmentType": 0,
+              "x": 23.389999389648438,
+              "y": -2.5,
+              "scaleX": 0.20000000298023224,
+              "scaleY": 0.20000000298023224,
+              "rotation": 89.30999755859375,
+              "width": 240.0,
+              "height": 335.0,
+              "attachmentColor": {
+                "r": 0.800000011920929,
+                "g": 0.800000011920929,
+                "b": 0.800000011920929,
+                "a": 1.0
+              },
+              "parent": "",
+              "deform": 0,
+              "uvs": [],
+              "vertices": [],
+              "triangles": [],
+              "hull": 0,
+              "edges": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "events": [],
+  "animations": [],
+  "MovementSpeedScaler": 1.0,
+  "slotGroups": [],
+  "atlasPages": [
+    {
+      "name": "boy_baseshorts_hd.png",
+      "format": 6,
+      "minFilter": 1,
+      "magFilter": 1,
+      "uWrap": 1,
+      "vWrap": 1,
+      "width": 300,
+      "height": 466
+    }
+  ],
+  "atlasRegions": [
+    {
+      "pageIndex": 0,
+      "name": "boy_baseshorts/Symbol 16",
+      "x": 156,
+      "y": 166,
+      "width": 96,
+      "height": 164,
+      "u": 0.5199999809265137,
+      "v": 0.6437768340110779,
+      "u2": 0.8399999737739563,
+      "v2": 0.29184550046920776,
+      "offsetX": 0.0,
+      "offsetY": 0.0,
+      "originalWidth": 96,
+      "originalHeight": 164,
+      "index": -1,
+      "rotate": 0,
+      "splits": [],
+      "pads": []
+    },
+    {
+      "pageIndex": 0,
+      "name": "boy_baseshorts/Symbol 17",
+      "x": 156,
+      "y": 0,
+      "width": 96,
+      "height": 164,
+      "u": 0.5199999809265137,
+      "v": 1.0,
+      "u2": 0.8399999737739563,
+      "v2": 0.6480686664581299,
+      "offsetX": 0.0,
+      "offsetY": 0.0,
+      "originalWidth": 96,
+      "originalHeight": 164,
+      "index": -1,
+      "rotate": 0,
+      "splits": [],
+      "pads": []
+    },
+    {
+      "pageIndex": 0,
+      "name": "boy_baseshorts/Symbol 26",
+      "x": 0,
+      "y": 110,
+      "width": 154,
+      "height": 108,
+      "u": 0.0,
+      "v": 0.7639485001564026,
+      "u2": 0.5133333206176758,
+      "v2": 0.5321888327598572,
+      "offsetX": 0.0,
+      "offsetY": 0.0,
+      "originalWidth": 154,
+      "originalHeight": 108,
+      "index": -1,
+      "rotate": 0,
+      "splits": [],
+      "pads": []
+    },
+    {
+      "pageIndex": 0,
+      "name": "boy_baseshorts/Symbol 27",
+      "x": 0,
+      "y": 0,
+      "width": 154,
+      "height": 108,
+      "u": 0.0,
+      "v": 1.0,
+      "u2": 0.5133333206176758,
+      "v2": 0.7682403326034546,
+      "offsetX": 0.0,
+      "offsetY": 0.0,
+      "originalWidth": 154,
+      "originalHeight": 108,
+      "index": -1,
+      "rotate": 0,
+      "splits": [],
+      "pads": []
+    },
+    {
+      "pageIndex": 0,
+      "name": "boy_baseshorts/Symbol 22",
+      "x": 98,
+      "y": 332,
+      "width": 96,
+      "height": 134,
+      "u": 0.3266666531562805,
+      "v": 0.28755366802215576,
+      "u2": 0.6466666460037231,
+      "v2": 0.0,
+      "offsetX": 0.0,
+      "offsetY": 0.0,
+      "originalWidth": 96,
+      "originalHeight": 134,
+      "index": -1,
+      "rotate": 0,
+      "splits": [],
+      "pads": []
+    },
+    {
+      "pageIndex": 0,
+      "name": "boy_baseshorts/Symbol 23",
+      "x": 0,
+      "y": 220,
+      "width": 96,
+      "height": 134,
+      "u": 0.0,
+      "v": 0.5278970003128052,
+      "u2": 0.3199999928474426,
+      "v2": 0.24034333229064941,
+      "offsetX": 0.0,
+      "offsetY": 0.0,
+      "originalWidth": 96,
+      "originalHeight": 134,
+      "index": -1,
+      "rotate": 0,
+      "splits": [],
+      "pads": []
+    }
+  ],
+  "material": {
+    "m_FileID": 0,
+    "m_PathID": 46
+  },
+  "m_Name": "boy_baseshorts_asset",
+  "scriptName": "SpineAttachmentAsset"
+}
