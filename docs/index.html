@@ -1002,6 +1002,16 @@
 .dark-theme #hf-info :is(.highlight,.footer-pill){background:#323e71;color:#e3f3ff;border-color:#88cbff}
 .dark-theme #hf-info summary::after{border-color:#88cbff}
 @media(max-width:720px){.page{padding-bottom:100px}#hf-info .pinned-note{padding:24px 15px 16px}}
+  
+    .hf-actions23{display:flex;align-items:center;justify-content:center;gap:22px;width:100%;flex-wrap:wrap}
+    #webBtn .hexy-download-btn{font-size:clamp(16px,2.1vw,22px);padding:0 20px}
+    #webBtn .btn-content{gap:10px}
+    #webBtn .btn-icon{width:26px;height:26px}
+    @media(max-width:820px){
+      .hf-actions23{flex-direction:column;gap:14px}
+      #webBtn .hexy-download-btn{min-width:0;padding:0 12px;font-size:clamp(13px,4.2vw,18px)}
+      #webBtn .btn-content{gap:6px}
+    }
   </style>
 </head>
 <body>
@@ -1120,6 +1130,7 @@
       </svg>
     </div>
 
+    <div class="hf-actions23">
     <form class="beta-gate" id="betaGate" autocomplete="off">
       <label id="betaLabel" for="betaCode">Wpisz kod beta testera</label>
       <div class="beta-row">
@@ -1142,6 +1153,18 @@
         </span>
       </span>
     </a>
+    <a class="btn-outer-bezel" id="webBtn" href="https://app.hexyfine.cc/">
+      <span class="btn-inner-rim">
+        <span class="hexy-download-btn">
+          <span class="btn-content">
+            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg>
+            <span id="webLabel">Uruchom w przeglądarce</span>
+          </span>
+        </span>
+      </span>
+    </a>
+    </div>
     <div class="download-badge">
       <p class="download-note" id="downloadNote">Instalator Hexy Fine 1.6.13</p>
       <div class="download-divider" aria-hidden="true">
@@ -1249,6 +1272,7 @@
       const betaSubmit = document.getElementById("betaSubmit");
       if (btn) btn.setAttribute("aria-label", copy.download);
       if (label) label.textContent = copy.download;
+      document.getElementById("webLabel").textContent=({pl:"Uruchom w przeglądarce",en:"Open in browser",de:"Im Browser öffnen"})[lang]||"Open in browser";
       if (note) note.textContent = copy.note;
       if (betaLabel) betaLabel.textContent = copy.codeLabel;
       if (betaSubmit) betaSubmit.textContent = copy.unlock;
